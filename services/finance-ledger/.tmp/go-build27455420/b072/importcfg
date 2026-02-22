@@ -1,0 +1,7 @@
+# import config
+packagefile crypto/internal/fips140=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b068\_pkg_.a
+packagefile crypto/internal/fips140/hmac=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b073\_pkg_.a
+packagefile crypto/internal/fips140/sha256=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b074\_pkg_.a
+packagefile crypto/internal/fips140deps/byteorder=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b075\_pkg_.a
+packagefile crypto/internal/fips140deps/godebug=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b069\_pkg_.a
+packagefile io=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b028\_pkg_.a

@@ -1,0 +1,5 @@
+# import config
+packagefile crypto/cipher=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b079\_pkg_.a
+packagefile crypto/internal/boring=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b077\_pkg_.a
+packagefile crypto/internal/fips140/aes=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b080\_pkg_.a
+packagefile strconv=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b036\_pkg_.a

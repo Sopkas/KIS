@@ -1,0 +1,6 @@
+# import config
+packagefile encoding/asn1=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b122\_pkg_.a
+packagefile encoding/hex=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b090\_pkg_.a
+packagefile fmt=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b042\_pkg_.a
+packagefile math/big=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b103\_pkg_.a
+packagefile time=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b049\_pkg_.a

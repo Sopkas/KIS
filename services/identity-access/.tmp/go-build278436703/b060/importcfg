@@ -1,0 +1,10 @@
+# import config
+packagefile encoding/json=D:\KIS\services\identity-access\.tmp\go-build278436703\b061\_pkg_.a
+packagefile fmt=D:\KIS\services\identity-access\.tmp\go-build278436703\b042\_pkg_.a
+packagefile log=D:\KIS\services\identity-access\.tmp\go-build278436703\b066\_pkg_.a
+packagefile net/http=D:\KIS\services\identity-access\.tmp\go-build278436703\b068\_pkg_.a
+packagefile sort=D:\KIS\services\identity-access\.tmp\go-build278436703\b072\_pkg_.a
+packagefile strconv=D:\KIS\services\identity-access\.tmp\go-build278436703\b037\_pkg_.a
+packagefile strings=D:\KIS\services\identity-access\.tmp\go-build278436703\b065\_pkg_.a
+packagefile sync=D:\KIS\services\identity-access\.tmp\go-build278436703\b029\_pkg_.a
+packagefile time=D:\KIS\services\identity-access\.tmp\go-build278436703\b049\_pkg_.a

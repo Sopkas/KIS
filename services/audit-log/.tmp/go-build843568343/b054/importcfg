@@ -1,0 +1,14 @@
+# import config
+packagefile errors=D:\KIS\services\audit-log\.tmp\go-build843568343\b003\_pkg_.a
+packagefile internal/asan=D:\KIS\services\audit-log\.tmp\go-build843568343\b022\_pkg_.a
+packagefile internal/bytealg=D:\KIS\services\audit-log\.tmp\go-build843568343\b010\_pkg_.a
+packagefile internal/itoa=D:\KIS\services\audit-log\.tmp\go-build843568343\b035\_pkg_.a
+packagefile internal/msan=D:\KIS\services\audit-log\.tmp\go-build843568343\b023\_pkg_.a
+packagefile internal/oserror=D:\KIS\services\audit-log\.tmp\go-build843568343\b047\_pkg_.a
+packagefile internal/race=D:\KIS\services\audit-log\.tmp\go-build843568343\b024\_pkg_.a
+packagefile internal/syscall/windows/sysdll=D:\KIS\services\audit-log\.tmp\go-build843568343\b053\_pkg_.a
+packagefile runtime=D:\KIS\services\audit-log\.tmp\go-build843568343\b009\_pkg_.a
+packagefile sync=D:\KIS\services\audit-log\.tmp\go-build843568343\b029\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\audit-log\.tmp\go-build843568343\b031\_pkg_.a
+packagefile unicode/utf16=D:\KIS\services\audit-log\.tmp\go-build843568343\b055\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\audit-log\.tmp\go-build843568343\b038\_pkg_.a

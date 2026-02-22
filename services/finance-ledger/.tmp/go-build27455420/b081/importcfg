@@ -1,0 +1,12 @@
+# import config
+packagefile crypto/internal/fips140=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b068\_pkg_.a
+packagefile crypto/internal/fips140/aes=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b067\_pkg_.a
+packagefile crypto/internal/fips140/alias=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b071\_pkg_.a
+packagefile crypto/internal/fips140/check=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b072\_pkg_.a
+packagefile crypto/internal/fips140/drbg=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b082\_pkg_.a
+packagefile crypto/internal/fips140/subtle=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b079\_pkg_.a
+packagefile crypto/internal/fips140deps/byteorder=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b075\_pkg_.a
+packagefile crypto/internal/fips140deps/cpu=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b076\_pkg_.a
+packagefile crypto/internal/impl=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b077\_pkg_.a
+packagefile errors=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b003\_pkg_.a
+packagefile math=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b032\_pkg_.a

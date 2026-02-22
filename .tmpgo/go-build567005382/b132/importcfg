@@ -1,0 +1,20 @@
+# import config
+importmap golang.org/x/crypto/cryptobyte=vendor/golang.org/x/crypto/cryptobyte
+importmap golang.org/x/crypto/cryptobyte/asn1=vendor/golang.org/x/crypto/cryptobyte/asn1
+packagefile crypto=D:\KIS\.tmpgo\go-build567005382\b075\_pkg_.a
+packagefile crypto/ecdh=D:\KIS\.tmpgo\go-build567005382\b127\_pkg_.a
+packagefile crypto/elliptic=D:\KIS\.tmpgo\go-build567005382\b133\_pkg_.a
+packagefile crypto/internal/boring=D:\KIS\.tmpgo\go-build567005382\b077\_pkg_.a
+packagefile crypto/internal/boring/bbig=D:\KIS\.tmpgo\go-build567005382\b134\_pkg_.a
+packagefile crypto/internal/fips140/ecdsa=D:\KIS\.tmpgo\go-build567005382\b135\_pkg_.a
+packagefile crypto/internal/fips140hash=D:\KIS\.tmpgo\go-build567005382\b137\_pkg_.a
+packagefile crypto/internal/fips140only=D:\KIS\.tmpgo\go-build567005382\b098\_pkg_.a
+packagefile crypto/internal/randutil=D:\KIS\.tmpgo\go-build567005382\b096\_pkg_.a
+packagefile crypto/sha512=D:\KIS\.tmpgo\go-build567005382\b139\_pkg_.a
+packagefile crypto/subtle=D:\KIS\.tmpgo\go-build567005382\b099\_pkg_.a
+packagefile errors=D:\KIS\.tmpgo\go-build567005382\b004\_pkg_.a
+packagefile vendor/golang.org/x/crypto/cryptobyte=D:\KIS\.tmpgo\go-build567005382\b140\_pkg_.a
+packagefile vendor/golang.org/x/crypto/cryptobyte/asn1=D:\KIS\.tmpgo\go-build567005382\b142\_pkg_.a
+packagefile io=D:\KIS\.tmpgo\go-build567005382\b032\_pkg_.a
+packagefile math/big=D:\KIS\.tmpgo\go-build567005382\b123\_pkg_.a
+packagefile math/rand/v2=D:\KIS\.tmpgo\go-build567005382\b097\_pkg_.a

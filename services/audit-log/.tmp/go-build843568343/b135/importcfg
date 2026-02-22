@@ -1,0 +1,12 @@
+# import config
+importmap golang.org/x/crypto/chacha20=vendor/golang.org/x/crypto/chacha20
+importmap golang.org/x/crypto/internal/alias=vendor/golang.org/x/crypto/internal/alias
+importmap golang.org/x/crypto/internal/poly1305=vendor/golang.org/x/crypto/internal/poly1305
+importmap golang.org/x/sys/cpu=vendor/golang.org/x/sys/cpu
+packagefile crypto/cipher=D:\KIS\services\audit-log\.tmp\go-build843568343\b065\_pkg_.a
+packagefile encoding/binary=D:\KIS\services\audit-log\.tmp\go-build843568343\b002\_pkg_.a
+packagefile errors=D:\KIS\services\audit-log\.tmp\go-build843568343\b003\_pkg_.a
+packagefile vendor/golang.org/x/crypto/chacha20=D:\KIS\services\audit-log\.tmp\go-build843568343\b136\_pkg_.a
+packagefile vendor/golang.org/x/crypto/internal/alias=D:\KIS\services\audit-log\.tmp\go-build843568343\b137\_pkg_.a
+packagefile vendor/golang.org/x/crypto/internal/poly1305=D:\KIS\services\audit-log\.tmp\go-build843568343\b138\_pkg_.a
+packagefile vendor/golang.org/x/sys/cpu=D:\KIS\services\audit-log\.tmp\go-build843568343\b139\_pkg_.a

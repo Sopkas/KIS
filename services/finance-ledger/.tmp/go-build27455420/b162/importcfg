@@ -1,0 +1,9 @@
+# import config
+packagefile fmt=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b042\_pkg_.a
+packagefile io=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b028\_pkg_.a
+packagefile log/internal=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b163\_pkg_.a
+packagefile os=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b044\_pkg_.a
+packagefile runtime=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b009\_pkg_.a
+packagefile sync=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b029\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b031\_pkg_.a
+packagefile time=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b049\_pkg_.a

@@ -1,0 +1,5 @@
+# import config
+packagefile internal/abi=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b005\_pkg_.a
+packagefile internal/goarch=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b006\_pkg_.a
+packagefile internal/unsafeheader=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b008\_pkg_.a
+packagefile runtime=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b009\_pkg_.a

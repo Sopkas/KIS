@@ -1,0 +1,7 @@
+# import config
+packagefile slices=D:\KIS\.tmpgo\go-build567005382\b038\_pkg_.a
+packagefile sort=D:\KIS\.tmpgo\go-build567005382\b107\_pkg_.a
+packagefile strconv=D:\KIS\.tmpgo\go-build567005382\b056\_pkg_.a
+packagefile strings=D:\KIS\.tmpgo\go-build567005382\b065\_pkg_.a
+packagefile unicode=D:\KIS\.tmpgo\go-build567005382\b057\_pkg_.a
+packagefile unicode/utf8=D:\KIS\.tmpgo\go-build567005382\b037\_pkg_.a

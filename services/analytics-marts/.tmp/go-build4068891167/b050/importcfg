@@ -1,0 +1,5 @@
+# import config
+packagefile internal/bisect=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b051\_pkg_.a
+packagefile internal/godebugs=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b016\_pkg_.a
+packagefile sync=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b038\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b040\_pkg_.a

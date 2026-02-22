@@ -1,0 +1,7 @@
+# import config
+packagefile bytes=D:\KIS\.tmpgo\go-build567005382\b059\_pkg_.a
+packagefile container/list=D:\KIS\.tmpgo\go-build567005382\b121\_pkg_.a
+packagefile fmt=D:\KIS\.tmpgo\go-build567005382\b063\_pkg_.a
+packagefile log=D:\KIS\.tmpgo\go-build567005382\b182\_pkg_.a
+packagefile sort=D:\KIS\.tmpgo\go-build567005382\b107\_pkg_.a
+packagefile unicode/utf8=D:\KIS\.tmpgo\go-build567005382\b037\_pkg_.a

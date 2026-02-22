@@ -1,0 +1,10 @@
+# import config
+packagefile bytes=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b062\_pkg_.a
+packagefile crypto/internal/fips140/aes=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b079\_pkg_.a
+packagefile crypto/internal/fips140/aes/gcm=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b092\_pkg_.a
+packagefile crypto/internal/fips140/alias=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b082\_pkg_.a
+packagefile crypto/internal/fips140only=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b098\_pkg_.a
+packagefile crypto/subtle=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b099\_pkg_.a
+packagefile errors=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b003\_pkg_.a
+packagefile internal/byteorder=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b012\_pkg_.a
+packagefile io=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b028\_pkg_.a

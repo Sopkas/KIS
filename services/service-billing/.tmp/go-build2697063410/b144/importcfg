@@ -1,0 +1,6 @@
+# import config
+packagefile crypto/internal/fips140only=D:\KIS\services\service-billing\.tmp\go-build2697063410\b098\_pkg_.a
+packagefile crypto/internal/randutil=D:\KIS\services\service-billing\.tmp\go-build2697063410\b096\_pkg_.a
+packagefile errors=D:\KIS\services\service-billing\.tmp\go-build2697063410\b003\_pkg_.a
+packagefile io=D:\KIS\services\service-billing\.tmp\go-build2697063410\b028\_pkg_.a
+packagefile math/big=D:\KIS\services\service-billing\.tmp\go-build2697063410\b101\_pkg_.a

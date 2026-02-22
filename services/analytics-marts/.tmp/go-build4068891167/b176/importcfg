@@ -1,0 +1,21 @@
+# import config
+importmap golang.org/x/net/http/httpguts=vendor/golang.org/x/net/http/httpguts
+packagefile bufio=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b068\_pkg_.a
+packagefile bytes=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b062\_pkg_.a
+packagefile context=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b075\_pkg_.a
+packagefile crypto/tls=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b104\_pkg_.a
+packagefile crypto/x509=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b144\_pkg_.a
+packagefile flag=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b177\_pkg_.a
+packagefile fmt=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b003\_pkg_.a
+packagefile vendor/golang.org/x/net/http/httpguts=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b158\_pkg_.a
+packagefile io=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b043\_pkg_.a
+packagefile log=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b163\_pkg_.a
+packagefile net=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b150\_pkg_.a
+packagefile net/http=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b067\_pkg_.a
+packagefile net/http/internal/testcert=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b178\_pkg_.a
+packagefile net/textproto=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b166\_pkg_.a
+packagefile os=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b044\_pkg_.a
+packagefile strconv=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b036\_pkg_.a
+packagefile strings=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b066\_pkg_.a
+packagefile sync=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b038\_pkg_.a
+packagefile time=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b049\_pkg_.a

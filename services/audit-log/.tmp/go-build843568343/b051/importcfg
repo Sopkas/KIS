@@ -1,0 +1,4 @@
+# import config
+packagefile runtime=D:\KIS\services\audit-log\.tmp\go-build843568343\b009\_pkg_.a
+packagefile sync=D:\KIS\services\audit-log\.tmp\go-build843568343\b029\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\audit-log\.tmp\go-build843568343\b031\_pkg_.a

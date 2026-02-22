@@ -1,0 +1,8 @@
+# import config
+packagefile internal/abi=D:\KIS\services\notification\.tmp\go-build1455611454\b005\_pkg_.a
+packagefile internal/asan=D:\KIS\services\notification\.tmp\go-build1455611454\b022\_pkg_.a
+packagefile internal/goarch=D:\KIS\services\notification\.tmp\go-build1455611454\b006\_pkg_.a
+packagefile internal/msan=D:\KIS\services\notification\.tmp\go-build1455611454\b023\_pkg_.a
+packagefile internal/race=D:\KIS\services\notification\.tmp\go-build1455611454\b024\_pkg_.a
+packagefile internal/runtime/math=D:\KIS\services\notification\.tmp\go-build1455611454\b025\_pkg_.a
+packagefile internal/runtime/sys=D:\KIS\services\notification\.tmp\go-build1455611454\b026\_pkg_.a

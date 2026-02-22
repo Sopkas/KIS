@@ -1,0 +1,14 @@
+# import config
+packagefile errors=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b003\_pkg_.a
+packagefile internal/asan=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b022\_pkg_.a
+packagefile internal/bytealg=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b010\_pkg_.a
+packagefile internal/itoa=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b035\_pkg_.a
+packagefile internal/msan=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b023\_pkg_.a
+packagefile internal/oserror=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b047\_pkg_.a
+packagefile internal/race=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b024\_pkg_.a
+packagefile internal/syscall/windows/sysdll=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b053\_pkg_.a
+packagefile runtime=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b009\_pkg_.a
+packagefile sync=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b029\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b031\_pkg_.a
+packagefile unicode/utf16=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b055\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b038\_pkg_.a

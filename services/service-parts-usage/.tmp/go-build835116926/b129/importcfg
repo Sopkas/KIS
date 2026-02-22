@@ -1,0 +1,8 @@
+# import config
+packagefile bytes=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b062\_pkg_.a
+packagefile crypto/internal/fips140=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b080\_pkg_.a
+packagefile crypto/internal/fips140/check=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b083\_pkg_.a
+packagefile crypto/internal/fips140/hkdf=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b126\_pkg_.a
+packagefile crypto/internal/fips140/sha256=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b085\_pkg_.a
+packagefile crypto/internal/fips140deps/byteorder=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b086\_pkg_.a
+packagefile errors=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b003\_pkg_.a

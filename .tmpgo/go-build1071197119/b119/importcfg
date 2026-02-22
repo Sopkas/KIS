@@ -1,0 +1,13 @@
+# import config
+packagefile encoding/json=D:\KIS\.gocache\0e\0ed0025b044eae7b34cc5403e1068529630e9fdd1f211bedccb5629fc72dad35-d
+packagefile net/http=D:\KIS\.gocache\90\90a7c1f510c0bb3c07077cdf50c4a36e841f6f60585e9fe9f2150fa6beb5ba41-d
+packagefile net/http/httptest=D:\KIS\.gocache\db\db82e30ebab67d29975d04e11edfc65adccf452f9e1c642114174cb2ab17224f-d
+packagefile strings=D:\KIS\.gocache\a0\a019e9bc6099d3baa5ec1ae2b3d5d478e273ea19cab579d698b714eace587304-d
+packagefile testing=D:\KIS\.gocache\27\276f5ae39fa5e95fda7c973a966d508fb5903a4e6fb51c4277cd9574582ed1c7-d
+packagefile encoding/json=D:\KIS\.gocache\0e\0ed0025b044eae7b34cc5403e1068529630e9fdd1f211bedccb5629fc72dad35-d
+packagefile fmt=D:\KIS\.gocache\76\7682397e85e51550dfe03761a7774528bbb6cae778ab319f1c4eaa61d21805ea-d
+packagefile net/http=D:\KIS\.gocache\90\90a7c1f510c0bb3c07077cdf50c4a36e841f6f60585e9fe9f2150fa6beb5ba41-d
+packagefile sort=D:\KIS\.gocache\da\da5c77c0a32ad5297aa29a7029c80a7d8ccc87565592812fe6ed75e81b8c7135-d
+packagefile strings=D:\KIS\.gocache\a0\a019e9bc6099d3baa5ec1ae2b3d5d478e273ea19cab579d698b714eace587304-d
+packagefile sync=D:\KIS\.gocache\df\df94acb6c5d99f5d507da285f78e9af505b19e921f0c6a03f3f42c043fa0e344-d
+packagefile time=D:\KIS\.gocache\92\92f8435f3c80149dd1ff5770c45d98d787008c2d138fb02c713b7b45d2b86fa8-d

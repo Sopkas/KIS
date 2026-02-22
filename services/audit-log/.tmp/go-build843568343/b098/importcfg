@@ -1,0 +1,9 @@
+# import config
+packagefile bufio=D:\KIS\services\audit-log\.tmp\go-build843568343\b097\_pkg_.a
+packagefile compress/flate=D:\KIS\services\audit-log\.tmp\go-build843568343\b099\_pkg_.a
+packagefile encoding/binary=D:\KIS\services\audit-log\.tmp\go-build843568343\b002\_pkg_.a
+packagefile errors=D:\KIS\services\audit-log\.tmp\go-build843568343\b003\_pkg_.a
+packagefile fmt=D:\KIS\services\audit-log\.tmp\go-build843568343\b042\_pkg_.a
+packagefile hash/crc32=D:\KIS\services\audit-log\.tmp\go-build843568343\b101\_pkg_.a
+packagefile io=D:\KIS\services\audit-log\.tmp\go-build843568343\b028\_pkg_.a
+packagefile time=D:\KIS\services\audit-log\.tmp\go-build843568343\b049\_pkg_.a

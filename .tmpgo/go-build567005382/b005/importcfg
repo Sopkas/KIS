@@ -1,0 +1,5 @@
+# import config
+packagefile internal/abi=D:\KIS\.tmpgo\go-build567005382\b006\_pkg_.a
+packagefile internal/goarch=D:\KIS\.tmpgo\go-build567005382\b007\_pkg_.a
+packagefile internal/unsafeheader=D:\KIS\.tmpgo\go-build567005382\b009\_pkg_.a
+packagefile runtime=D:\KIS\.tmpgo\go-build567005382\b010\_pkg_.a

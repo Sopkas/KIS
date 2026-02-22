@@ -1,0 +1,8 @@
+# import config
+packagefile context=D:\KIS\.tmpgo\go-build567005382\b060\_pkg_.a
+packagefile crypto/tls=D:\KIS\.tmpgo\go-build567005382\b124\_pkg_.a
+packagefile internal/nettrace=D:\KIS\.tmpgo\go-build567005382\b171\_pkg_.a
+packagefile net=D:\KIS\.tmpgo\go-build567005382\b169\_pkg_.a
+packagefile net/textproto=D:\KIS\.tmpgo\go-build567005382\b185\_pkg_.a
+packagefile reflect=D:\KIS\.tmpgo\go-build567005382\b054\_pkg_.a
+packagefile time=D:\KIS\.tmpgo\go-build567005382\b042\_pkg_.a

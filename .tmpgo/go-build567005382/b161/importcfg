@@ -1,0 +1,9 @@
+# import config
+packagefile crypto=D:\KIS\.tmpgo\go-build567005382\b075\_pkg_.a
+packagefile crypto/internal/boring=D:\KIS\.tmpgo\go-build567005382\b077\_pkg_.a
+packagefile crypto/internal/fips140only=D:\KIS\.tmpgo\go-build567005382\b098\_pkg_.a
+packagefile errors=D:\KIS\.tmpgo\go-build567005382\b004\_pkg_.a
+packagefile hash=D:\KIS\.tmpgo\go-build567005382\b076\_pkg_.a
+packagefile internal/byteorder=D:\KIS\.tmpgo\go-build567005382\b013\_pkg_.a
+packagefile internal/cpu=D:\KIS\.tmpgo\go-build567005382\b012\_pkg_.a
+packagefile math/bits=D:\KIS\.tmpgo\go-build567005382\b041\_pkg_.a

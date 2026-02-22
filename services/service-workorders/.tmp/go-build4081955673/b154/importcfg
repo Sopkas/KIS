@@ -1,0 +1,7 @@
+# import config
+packagefile internal/abi=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b005\_pkg_.a
+packagefile internal/stringslite=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b027\_pkg_.a
+packagefile internal/sync=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b030\_pkg_.a
+packagefile runtime=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b009\_pkg_.a
+packagefile sync=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b029\_pkg_.a
+packagefile weak=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b155\_pkg_.a

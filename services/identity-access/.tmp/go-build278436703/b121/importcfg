@@ -1,0 +1,9 @@
+# import config
+importmap golang.org/x/crypto/cryptobyte/asn1=vendor/golang.org/x/crypto/cryptobyte/asn1
+packagefile encoding/asn1=D:\KIS\services\identity-access\.tmp\go-build278436703\b122\_pkg_.a
+packagefile errors=D:\KIS\services\identity-access\.tmp\go-build278436703\b003\_pkg_.a
+packagefile fmt=D:\KIS\services\identity-access\.tmp\go-build278436703\b042\_pkg_.a
+packagefile vendor/golang.org/x/crypto/cryptobyte/asn1=D:\KIS\services\identity-access\.tmp\go-build278436703\b123\_pkg_.a
+packagefile math/big=D:\KIS\services\identity-access\.tmp\go-build278436703\b103\_pkg_.a
+packagefile reflect=D:\KIS\services\identity-access\.tmp\go-build278436703\b034\_pkg_.a
+packagefile time=D:\KIS\services\identity-access\.tmp\go-build278436703\b049\_pkg_.a

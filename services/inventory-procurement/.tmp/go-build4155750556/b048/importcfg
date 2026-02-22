@@ -1,0 +1,4 @@
+# import config
+packagefile errors=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b003\_pkg_.a
+packagefile internal/bytealg=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b010\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b038\_pkg_.a

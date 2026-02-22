@@ -1,0 +1,11 @@
+# import config
+importmap golang.org/x/net/idna=vendor/golang.org/x/net/idna
+packagefile errors=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b003\_pkg_.a
+packagefile fmt=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b042\_pkg_.a
+packagefile vendor/golang.org/x/net/idna=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b158\_pkg_.a
+packagefile net=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b149\_pkg_.a
+packagefile net/netip=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b153\_pkg_.a
+packagefile net/url=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b156\_pkg_.a
+packagefile os=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b044\_pkg_.a
+packagefile strings=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b065\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b038\_pkg_.a

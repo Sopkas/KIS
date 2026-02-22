@@ -1,0 +1,8 @@
+# import config
+packagefile errors=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b004\_pkg_.a
+packagefile internal/bytealg=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b011\_pkg_.a
+packagefile io=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b043\_pkg_.a
+packagefile iter=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b033\_pkg_.a
+packagefile math/bits=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b035\_pkg_.a
+packagefile unicode=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b041\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b037\_pkg_.a

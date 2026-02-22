@@ -1,0 +1,18 @@
+# import config
+packagefile internal/abi=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b006\_pkg_.a
+packagefile internal/bytealg=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b011\_pkg_.a
+packagefile internal/byteorder=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b013\_pkg_.a
+packagefile internal/chacha8rand=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b014\_pkg_.a
+packagefile internal/coverage/rtcov=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b015\_pkg_.a
+packagefile internal/cpu=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b012\_pkg_.a
+packagefile internal/goarch=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b007\_pkg_.a
+packagefile internal/godebugs=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b016\_pkg_.a
+packagefile internal/goexperiment=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b017\_pkg_.a
+packagefile internal/goos=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b018\_pkg_.a
+packagefile internal/profilerecord=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b019\_pkg_.a
+packagefile internal/runtime/atomic=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b020\_pkg_.a
+packagefile internal/runtime/exithook=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b021\_pkg_.a
+packagefile internal/runtime/maps=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b022\_pkg_.a
+packagefile internal/runtime/math=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b026\_pkg_.a
+packagefile internal/runtime/sys=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b027\_pkg_.a
+packagefile internal/stringslite=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b028\_pkg_.a

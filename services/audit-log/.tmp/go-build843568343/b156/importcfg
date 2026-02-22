@@ -1,0 +1,7 @@
+# import config
+packagefile internal/abi=D:\KIS\services\audit-log\.tmp\go-build843568343\b005\_pkg_.a
+packagefile internal/stringslite=D:\KIS\services\audit-log\.tmp\go-build843568343\b027\_pkg_.a
+packagefile internal/sync=D:\KIS\services\audit-log\.tmp\go-build843568343\b030\_pkg_.a
+packagefile runtime=D:\KIS\services\audit-log\.tmp\go-build843568343\b009\_pkg_.a
+packagefile sync=D:\KIS\services\audit-log\.tmp\go-build843568343\b029\_pkg_.a
+packagefile weak=D:\KIS\services\audit-log\.tmp\go-build843568343\b157\_pkg_.a

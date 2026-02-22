@@ -1,0 +1,5 @@
+# import config
+packagefile encoding/binary=D:\KIS\services\service-billing\.tmp\go-build2697063410\b002\_pkg_.a
+packagefile io=D:\KIS\services\service-billing\.tmp\go-build2697063410\b028\_pkg_.a
+packagefile slices=D:\KIS\services\service-billing\.tmp\go-build2697063410\b040\_pkg_.a
+packagefile strconv=D:\KIS\services\service-billing\.tmp\go-build2697063410\b037\_pkg_.a

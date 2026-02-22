@@ -1,0 +1,10 @@
+# import config
+packagefile bytes=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b062\_pkg_.a
+packagefile crypto/internal/fips140/aes=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b079\_pkg_.a
+packagefile crypto/internal/fips140/aes/gcm=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b092\_pkg_.a
+packagefile crypto/internal/fips140/alias=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b082\_pkg_.a
+packagefile crypto/internal/fips140only=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b098\_pkg_.a
+packagefile crypto/subtle=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b099\_pkg_.a
+packagefile errors=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b003\_pkg_.a
+packagefile internal/byteorder=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b012\_pkg_.a
+packagefile io=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b028\_pkg_.a

@@ -1,0 +1,7 @@
+# import config
+packagefile bytes=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b066\_pkg_.a
+packagefile container/list=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b100\_pkg_.a
+packagefile fmt=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b042\_pkg_.a
+packagefile log=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b162\_pkg_.a
+packagefile sort=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b098\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b038\_pkg_.a

@@ -1,0 +1,21 @@
+# import config
+importmap golang.org/x/net/http/httpguts=vendor/golang.org/x/net/http/httpguts
+packagefile bufio=D:\KIS\services\audit-log\.tmp\go-build843568343\b097\_pkg_.a
+packagefile bytes=D:\KIS\services\audit-log\.tmp\go-build843568343\b066\_pkg_.a
+packagefile context=D:\KIS\services\audit-log\.tmp\go-build843568343\b103\_pkg_.a
+packagefile crypto/tls=D:\KIS\services\audit-log\.tmp\go-build843568343\b107\_pkg_.a
+packagefile crypto/x509=D:\KIS\services\audit-log\.tmp\go-build843568343\b146\_pkg_.a
+packagefile flag=D:\KIS\services\audit-log\.tmp\go-build843568343\b180\_pkg_.a
+packagefile fmt=D:\KIS\services\audit-log\.tmp\go-build843568343\b042\_pkg_.a
+packagefile vendor/golang.org/x/net/http/httpguts=D:\KIS\services\audit-log\.tmp\go-build843568343\b159\_pkg_.a
+packagefile io=D:\KIS\services\audit-log\.tmp\go-build843568343\b028\_pkg_.a
+packagefile log=D:\KIS\services\audit-log\.tmp\go-build843568343\b094\_pkg_.a
+packagefile net=D:\KIS\services\audit-log\.tmp\go-build843568343\b151\_pkg_.a
+packagefile net/http=D:\KIS\services\audit-log\.tmp\go-build843568343\b096\_pkg_.a
+packagefile net/http/internal/testcert=D:\KIS\services\audit-log\.tmp\go-build843568343\b181\_pkg_.a
+packagefile net/textproto=D:\KIS\services\audit-log\.tmp\go-build843568343\b165\_pkg_.a
+packagefile os=D:\KIS\services\audit-log\.tmp\go-build843568343\b044\_pkg_.a
+packagefile strconv=D:\KIS\services\audit-log\.tmp\go-build843568343\b037\_pkg_.a
+packagefile strings=D:\KIS\services\audit-log\.tmp\go-build843568343\b070\_pkg_.a
+packagefile sync=D:\KIS\services\audit-log\.tmp\go-build843568343\b029\_pkg_.a
+packagefile time=D:\KIS\services\audit-log\.tmp\go-build843568343\b049\_pkg_.a

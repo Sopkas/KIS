@@ -1,0 +1,17 @@
+# import config
+packagefile bytes=D:\KIS\services\audit-log\.tmp\go-build843568343\b066\_pkg_.a
+packagefile cmp=D:\KIS\services\audit-log\.tmp\go-build843568343\b041\_pkg_.a
+packagefile encoding=D:\KIS\services\audit-log\.tmp\go-build843568343\b092\_pkg_.a
+packagefile encoding/base64=D:\KIS\services\audit-log\.tmp\go-build843568343\b093\_pkg_.a
+packagefile errors=D:\KIS\services\audit-log\.tmp\go-build843568343\b003\_pkg_.a
+packagefile fmt=D:\KIS\services\audit-log\.tmp\go-build843568343\b042\_pkg_.a
+packagefile io=D:\KIS\services\audit-log\.tmp\go-build843568343\b028\_pkg_.a
+packagefile math=D:\KIS\services\audit-log\.tmp\go-build843568343\b032\_pkg_.a
+packagefile reflect=D:\KIS\services\audit-log\.tmp\go-build843568343\b034\_pkg_.a
+packagefile slices=D:\KIS\services\audit-log\.tmp\go-build843568343\b040\_pkg_.a
+packagefile strconv=D:\KIS\services\audit-log\.tmp\go-build843568343\b037\_pkg_.a
+packagefile strings=D:\KIS\services\audit-log\.tmp\go-build843568343\b070\_pkg_.a
+packagefile sync=D:\KIS\services\audit-log\.tmp\go-build843568343\b029\_pkg_.a
+packagefile unicode=D:\KIS\services\audit-log\.tmp\go-build843568343\b039\_pkg_.a
+packagefile unicode/utf16=D:\KIS\services\audit-log\.tmp\go-build843568343\b055\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\audit-log\.tmp\go-build843568343\b038\_pkg_.a

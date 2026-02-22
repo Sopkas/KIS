@@ -1,0 +1,13 @@
+# import config
+packagefile bytes=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b062\_pkg_.a
+packagefile errors=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b004\_pkg_.a
+packagefile fmt=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b003\_pkg_.a
+packagefile internal/byteorder=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b013\_pkg_.a
+packagefile internal/cpu=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b012\_pkg_.a
+packagefile io=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b043\_pkg_.a
+packagefile math=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b034\_pkg_.a
+packagefile math/bits=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b035\_pkg_.a
+packagefile math/rand=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b103\_pkg_.a
+packagefile strconv=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b036\_pkg_.a
+packagefile strings=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b066\_pkg_.a
+packagefile sync=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b038\_pkg_.a

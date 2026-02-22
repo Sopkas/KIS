@@ -1,0 +1,7 @@
+# import config
+packagefile errors=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b004\_pkg_.a
+packagefile internal/bytealg=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b011\_pkg_.a
+packagefile internal/stringslite=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b028\_pkg_.a
+packagefile io/fs=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b046\_pkg_.a
+packagefile slices=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b042\_pkg_.a
+packagefile syscall=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b054\_pkg_.a

@@ -1,0 +1,7 @@
+# import config
+packagefile internal/abi=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b005\_pkg_.a
+packagefile internal/stringslite=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b027\_pkg_.a
+packagefile internal/sync=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b030\_pkg_.a
+packagefile runtime=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b009\_pkg_.a
+packagefile sync=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b029\_pkg_.a
+packagefile weak=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b155\_pkg_.a

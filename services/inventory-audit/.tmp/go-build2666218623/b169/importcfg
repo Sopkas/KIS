@@ -1,0 +1,18 @@
+# import config
+packagefile bufio=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b067\_pkg_.a
+packagefile bytes=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b062\_pkg_.a
+packagefile crypto/rand=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b075\_pkg_.a
+packagefile errors=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b003\_pkg_.a
+packagefile fmt=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b042\_pkg_.a
+packagefile internal/godebug=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b050\_pkg_.a
+packagefile io=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b028\_pkg_.a
+packagefile maps=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b148\_pkg_.a
+packagefile math=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b032\_pkg_.a
+packagefile mime=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b168\_pkg_.a
+packagefile mime/quotedprintable=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b170\_pkg_.a
+packagefile net/textproto=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b165\_pkg_.a
+packagefile os=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b044\_pkg_.a
+packagefile path/filepath=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b171\_pkg_.a
+packagefile slices=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b040\_pkg_.a
+packagefile strconv=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b037\_pkg_.a
+packagefile strings=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b065\_pkg_.a

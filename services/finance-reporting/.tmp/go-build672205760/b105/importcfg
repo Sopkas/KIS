@@ -1,0 +1,8 @@
+# import config
+packagefile crypto/cipher=D:\KIS\services\finance-reporting\.tmp\go-build672205760\b078\_pkg_.a
+packagefile crypto/internal/fips140/alias=D:\KIS\services\finance-reporting\.tmp\go-build672205760\b082\_pkg_.a
+packagefile crypto/internal/fips140only=D:\KIS\services\finance-reporting\.tmp\go-build672205760\b098\_pkg_.a
+packagefile errors=D:\KIS\services\finance-reporting\.tmp\go-build672205760\b003\_pkg_.a
+packagefile internal/byteorder=D:\KIS\services\finance-reporting\.tmp\go-build672205760\b012\_pkg_.a
+packagefile strconv=D:\KIS\services\finance-reporting\.tmp\go-build672205760\b037\_pkg_.a
+packagefile sync=D:\KIS\services\finance-reporting\.tmp\go-build672205760\b029\_pkg_.a

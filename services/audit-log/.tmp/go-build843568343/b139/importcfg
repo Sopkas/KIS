@@ -1,0 +1,5 @@
+# import config
+packagefile os=D:\KIS\services\audit-log\.tmp\go-build843568343\b044\_pkg_.a
+packagefile runtime=D:\KIS\services\audit-log\.tmp\go-build843568343\b009\_pkg_.a
+packagefile strconv=D:\KIS\services\audit-log\.tmp\go-build843568343\b037\_pkg_.a
+packagefile strings=D:\KIS\services\audit-log\.tmp\go-build843568343\b070\_pkg_.a

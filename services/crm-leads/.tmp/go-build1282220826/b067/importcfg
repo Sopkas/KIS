@@ -1,0 +1,6 @@
+# import config
+packagefile bytes=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b062\_pkg_.a
+packagefile errors=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b003\_pkg_.a
+packagefile io=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b028\_pkg_.a
+packagefile strings=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b065\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b038\_pkg_.a

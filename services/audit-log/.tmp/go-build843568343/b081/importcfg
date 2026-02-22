@@ -1,0 +1,12 @@
+# import config
+packagefile crypto/internal/fips140=D:\KIS\services\audit-log\.tmp\go-build843568343\b068\_pkg_.a
+packagefile crypto/internal/fips140/aes=D:\KIS\services\audit-log\.tmp\go-build843568343\b067\_pkg_.a
+packagefile crypto/internal/fips140/alias=D:\KIS\services\audit-log\.tmp\go-build843568343\b071\_pkg_.a
+packagefile crypto/internal/fips140/check=D:\KIS\services\audit-log\.tmp\go-build843568343\b072\_pkg_.a
+packagefile crypto/internal/fips140/drbg=D:\KIS\services\audit-log\.tmp\go-build843568343\b082\_pkg_.a
+packagefile crypto/internal/fips140/subtle=D:\KIS\services\audit-log\.tmp\go-build843568343\b079\_pkg_.a
+packagefile crypto/internal/fips140deps/byteorder=D:\KIS\services\audit-log\.tmp\go-build843568343\b075\_pkg_.a
+packagefile crypto/internal/fips140deps/cpu=D:\KIS\services\audit-log\.tmp\go-build843568343\b076\_pkg_.a
+packagefile crypto/internal/impl=D:\KIS\services\audit-log\.tmp\go-build843568343\b077\_pkg_.a
+packagefile errors=D:\KIS\services\audit-log\.tmp\go-build843568343\b003\_pkg_.a
+packagefile math=D:\KIS\services\audit-log\.tmp\go-build843568343\b032\_pkg_.a

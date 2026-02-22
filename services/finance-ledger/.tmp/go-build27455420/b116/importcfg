@@ -1,0 +1,12 @@
+# import config
+packagefile bytes=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b066\_pkg_.a
+packagefile crypto/internal/fips140=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b068\_pkg_.a
+packagefile crypto/internal/fips140/bigmod=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b117\_pkg_.a
+packagefile crypto/internal/fips140/check=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b072\_pkg_.a
+packagefile crypto/internal/fips140/drbg=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b082\_pkg_.a
+packagefile crypto/internal/fips140/hmac=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b073\_pkg_.a
+packagefile crypto/internal/fips140/nistec=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b110\_pkg_.a
+packagefile crypto/internal/fips140/sha512=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b080\_pkg_.a
+packagefile errors=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b003\_pkg_.a
+packagefile io=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b028\_pkg_.a
+packagefile sync=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b029\_pkg_.a

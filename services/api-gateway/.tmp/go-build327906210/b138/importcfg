@@ -1,0 +1,18 @@
+# import config
+packagefile crypto=D:\KIS\services\api-gateway\.tmp\go-build327906210\b077\_pkg_.a
+packagefile crypto/internal/boring=D:\KIS\services\api-gateway\.tmp\go-build327906210\b076\_pkg_.a
+packagefile crypto/internal/boring/bbig=D:\KIS\services\api-gateway\.tmp\go-build327906210\b113\_pkg_.a
+packagefile crypto/internal/fips140/bigmod=D:\KIS\services\api-gateway\.tmp\go-build327906210\b115\_pkg_.a
+packagefile crypto/internal/fips140/rsa=D:\KIS\services\api-gateway\.tmp\go-build327906210\b139\_pkg_.a
+packagefile crypto/internal/fips140hash=D:\KIS\services\api-gateway\.tmp\go-build327906210\b116\_pkg_.a
+packagefile crypto/internal/fips140only=D:\KIS\services\api-gateway\.tmp\go-build327906210\b098\_pkg_.a
+packagefile crypto/internal/randutil=D:\KIS\services\api-gateway\.tmp\go-build327906210\b096\_pkg_.a
+packagefile crypto/rand=D:\KIS\services\api-gateway\.tmp\go-build327906210\b075\_pkg_.a
+packagefile crypto/subtle=D:\KIS\services\api-gateway\.tmp\go-build327906210\b099\_pkg_.a
+packagefile errors=D:\KIS\services\api-gateway\.tmp\go-build327906210\b003\_pkg_.a
+packagefile fmt=D:\KIS\services\api-gateway\.tmp\go-build327906210\b042\_pkg_.a
+packagefile hash=D:\KIS\services\api-gateway\.tmp\go-build327906210\b072\_pkg_.a
+packagefile internal/godebug=D:\KIS\services\api-gateway\.tmp\go-build327906210\b050\_pkg_.a
+packagefile io=D:\KIS\services\api-gateway\.tmp\go-build327906210\b028\_pkg_.a
+packagefile math=D:\KIS\services\api-gateway\.tmp\go-build327906210\b032\_pkg_.a
+packagefile math/big=D:\KIS\services\api-gateway\.tmp\go-build327906210\b101\_pkg_.a

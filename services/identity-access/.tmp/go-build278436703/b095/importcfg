@@ -1,0 +1,14 @@
+# import config
+packagefile bytes=D:\KIS\services\identity-access\.tmp\go-build278436703\b062\_pkg_.a
+packagefile crypto/internal/entropy=D:\KIS\services\identity-access\.tmp\go-build278436703\b096\_pkg_.a
+packagefile crypto/internal/fips140=D:\KIS\services\identity-access\.tmp\go-build278436703\b082\_pkg_.a
+packagefile crypto/internal/fips140/aes=D:\KIS\services\identity-access\.tmp\go-build278436703\b081\_pkg_.a
+packagefile crypto/internal/fips140/check=D:\KIS\services\identity-access\.tmp\go-build278436703\b085\_pkg_.a
+packagefile crypto/internal/fips140/subtle=D:\KIS\services\identity-access\.tmp\go-build278436703\b092\_pkg_.a
+packagefile crypto/internal/fips140deps/byteorder=D:\KIS\services\identity-access\.tmp\go-build278436703\b088\_pkg_.a
+packagefile crypto/internal/randutil=D:\KIS\services\identity-access\.tmp\go-build278436703\b098\_pkg_.a
+packagefile crypto/internal/sysrand=D:\KIS\services\identity-access\.tmp\go-build278436703\b097\_pkg_.a
+packagefile errors=D:\KIS\services\identity-access\.tmp\go-build278436703\b003\_pkg_.a
+packagefile io=D:\KIS\services\identity-access\.tmp\go-build278436703\b028\_pkg_.a
+packagefile math/bits=D:\KIS\services\identity-access\.tmp\go-build278436703\b033\_pkg_.a
+packagefile sync=D:\KIS\services\identity-access\.tmp\go-build278436703\b029\_pkg_.a

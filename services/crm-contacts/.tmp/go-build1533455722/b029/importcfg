@@ -1,0 +1,5 @@
+# import config
+packagefile internal/race=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b024\_pkg_.a
+packagefile internal/sync=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b030\_pkg_.a
+packagefile runtime=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b009\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b031\_pkg_.a

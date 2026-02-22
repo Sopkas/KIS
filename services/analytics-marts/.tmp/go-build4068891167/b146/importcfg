@@ -1,0 +1,6 @@
+# import config
+packagefile encoding/asn1=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b121\_pkg_.a
+packagefile encoding/hex=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b147\_pkg_.a
+packagefile fmt=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b003\_pkg_.a
+packagefile math/big=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b102\_pkg_.a
+packagefile time=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b049\_pkg_.a

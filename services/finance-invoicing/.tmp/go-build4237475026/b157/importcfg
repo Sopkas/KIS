@@ -1,0 +1,7 @@
+# import config
+importmap golang.org/x/net/idna=vendor/golang.org/x/net/idna
+packagefile vendor/golang.org/x/net/idna=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b158\_pkg_.a
+packagefile net=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b149\_pkg_.a
+packagefile net/textproto=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b165\_pkg_.a
+packagefile strings=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b065\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b038\_pkg_.a

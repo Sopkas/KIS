@@ -1,0 +1,13 @@
+# import config
+packagefile bytes=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b062\_pkg_.a
+packagefile crypto/internal/fips140=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b080\_pkg_.a
+packagefile crypto/internal/fips140/bigmod=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b115\_pkg_.a
+packagefile crypto/internal/fips140/check=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b083\_pkg_.a
+packagefile crypto/internal/fips140/drbg=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b093\_pkg_.a
+packagefile crypto/internal/fips140/sha256=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b085\_pkg_.a
+packagefile crypto/internal/fips140/sha3=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b089\_pkg_.a
+packagefile crypto/internal/fips140/sha512=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b091\_pkg_.a
+packagefile crypto/internal/fips140/subtle=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b090\_pkg_.a
+packagefile errors=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b003\_pkg_.a
+packagefile io=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b028\_pkg_.a
+packagefile sync=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b029\_pkg_.a

@@ -1,0 +1,20 @@
+# import config
+importmap golang.org/x/crypto/cryptobyte=vendor/golang.org/x/crypto/cryptobyte
+importmap golang.org/x/crypto/cryptobyte/asn1=vendor/golang.org/x/crypto/cryptobyte/asn1
+packagefile crypto=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b062\_pkg_.a
+packagefile crypto/ecdh=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b108\_pkg_.a
+packagefile crypto/elliptic=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b114\_pkg_.a
+packagefile crypto/internal/boring=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b064\_pkg_.a
+packagefile crypto/internal/boring/bbig=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b115\_pkg_.a
+packagefile crypto/internal/fips140/ecdsa=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b116\_pkg_.a
+packagefile crypto/internal/fips140hash=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b118\_pkg_.a
+packagefile crypto/internal/fips140only=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b087\_pkg_.a
+packagefile crypto/internal/randutil=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b085\_pkg_.a
+packagefile crypto/sha512=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b120\_pkg_.a
+packagefile crypto/subtle=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b088\_pkg_.a
+packagefile errors=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b003\_pkg_.a
+packagefile vendor/golang.org/x/crypto/cryptobyte=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b121\_pkg_.a
+packagefile vendor/golang.org/x/crypto/cryptobyte/asn1=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b123\_pkg_.a
+packagefile io=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b028\_pkg_.a
+packagefile math/big=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b103\_pkg_.a
+packagefile math/rand/v2=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b086\_pkg_.a

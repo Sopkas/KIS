@@ -1,0 +1,9 @@
+# import config
+packagefile crypto=D:\KIS\services\identity-access\.tmp\go-build278436703\b079\_pkg_.a
+packagefile crypto/internal/fips140/ed25519=D:\KIS\services\identity-access\.tmp\go-build278436703\b125\_pkg_.a
+packagefile crypto/internal/fips140only=D:\KIS\services\identity-access\.tmp\go-build278436703\b100\_pkg_.a
+packagefile crypto/rand=D:\KIS\services\identity-access\.tmp\go-build278436703\b077\_pkg_.a
+packagefile crypto/subtle=D:\KIS\services\identity-access\.tmp\go-build278436703\b101\_pkg_.a
+packagefile errors=D:\KIS\services\identity-access\.tmp\go-build278436703\b003\_pkg_.a
+packagefile io=D:\KIS\services\identity-access\.tmp\go-build278436703\b028\_pkg_.a
+packagefile strconv=D:\KIS\services\identity-access\.tmp\go-build278436703\b037\_pkg_.a

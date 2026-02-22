@@ -1,0 +1,18 @@
+# import config
+packagefile crypto=D:\KIS\services\identity-access\.tmp\go-build278436703\b079\_pkg_.a
+packagefile crypto/internal/boring=D:\KIS\services\identity-access\.tmp\go-build278436703\b078\_pkg_.a
+packagefile crypto/internal/boring/bbig=D:\KIS\services\identity-access\.tmp\go-build278436703\b115\_pkg_.a
+packagefile crypto/internal/fips140/bigmod=D:\KIS\services\identity-access\.tmp\go-build278436703\b117\_pkg_.a
+packagefile crypto/internal/fips140/rsa=D:\KIS\services\identity-access\.tmp\go-build278436703\b141\_pkg_.a
+packagefile crypto/internal/fips140hash=D:\KIS\services\identity-access\.tmp\go-build278436703\b118\_pkg_.a
+packagefile crypto/internal/fips140only=D:\KIS\services\identity-access\.tmp\go-build278436703\b100\_pkg_.a
+packagefile crypto/internal/randutil=D:\KIS\services\identity-access\.tmp\go-build278436703\b098\_pkg_.a
+packagefile crypto/rand=D:\KIS\services\identity-access\.tmp\go-build278436703\b077\_pkg_.a
+packagefile crypto/subtle=D:\KIS\services\identity-access\.tmp\go-build278436703\b101\_pkg_.a
+packagefile errors=D:\KIS\services\identity-access\.tmp\go-build278436703\b003\_pkg_.a
+packagefile fmt=D:\KIS\services\identity-access\.tmp\go-build278436703\b042\_pkg_.a
+packagefile hash=D:\KIS\services\identity-access\.tmp\go-build278436703\b074\_pkg_.a
+packagefile internal/godebug=D:\KIS\services\identity-access\.tmp\go-build278436703\b050\_pkg_.a
+packagefile io=D:\KIS\services\identity-access\.tmp\go-build278436703\b028\_pkg_.a
+packagefile math=D:\KIS\services\identity-access\.tmp\go-build278436703\b032\_pkg_.a
+packagefile math/big=D:\KIS\services\identity-access\.tmp\go-build278436703\b103\_pkg_.a

@@ -1,0 +1,4 @@
+# import config
+packagefile internal/reflectlite=D:\KIS\services\finance-costing\.tmp\go-build2875647370\b004\_pkg_.a
+packagefile math/bits=D:\KIS\services\finance-costing\.tmp\go-build2875647370\b033\_pkg_.a
+packagefile slices=D:\KIS\services\finance-costing\.tmp\go-build2875647370\b040\_pkg_.a

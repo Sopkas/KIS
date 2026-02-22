@@ -1,0 +1,24 @@
+# import config
+importmap golang.org/x/net/dns/dnsmessage=vendor/golang.org/x/net/dns/dnsmessage
+packagefile cmp=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b041\_pkg_.a
+packagefile context=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b074\_pkg_.a
+packagefile errors=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b003\_pkg_.a
+packagefile vendor/golang.org/x/net/dns/dnsmessage=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b150\_pkg_.a
+packagefile internal/bytealg=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b010\_pkg_.a
+packagefile internal/godebug=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b050\_pkg_.a
+packagefile internal/itoa=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b035\_pkg_.a
+packagefile internal/nettrace=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b151\_pkg_.a
+packagefile internal/poll=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b056\_pkg_.a
+packagefile internal/singleflight=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b152\_pkg_.a
+packagefile internal/stringslite=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b027\_pkg_.a
+packagefile internal/syscall/windows=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b057\_pkg_.a
+packagefile io=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b028\_pkg_.a
+packagefile io/fs=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b046\_pkg_.a
+packagefile net/netip=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b153\_pkg_.a
+packagefile os=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b044\_pkg_.a
+packagefile runtime=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b009\_pkg_.a
+packagefile slices=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b040\_pkg_.a
+packagefile sync=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b029\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b031\_pkg_.a
+packagefile syscall=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b054\_pkg_.a
+packagefile time=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b049\_pkg_.a

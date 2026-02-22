@@ -1,0 +1,5 @@
+# import config
+packagefile internal/bisect=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b051\_pkg_.a
+packagefile internal/godebugs=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b015\_pkg_.a
+packagefile sync=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b029\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b031\_pkg_.a

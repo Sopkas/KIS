@@ -1,0 +1,7 @@
+# import config
+packagefile slices=D:\KIS\services\api-gateway\.tmp\go-build327906210\b040\_pkg_.a
+packagefile sort=D:\KIS\services\api-gateway\.tmp\go-build327906210\b070\_pkg_.a
+packagefile strconv=D:\KIS\services\api-gateway\.tmp\go-build327906210\b037\_pkg_.a
+packagefile strings=D:\KIS\services\api-gateway\.tmp\go-build327906210\b065\_pkg_.a
+packagefile unicode=D:\KIS\services\api-gateway\.tmp\go-build327906210\b039\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\api-gateway\.tmp\go-build327906210\b038\_pkg_.a

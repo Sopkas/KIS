@@ -1,0 +1,6 @@
+# import config
+packagefile errors=D:\KIS\services\pricing\.tmp\go-build2802337457\b003\_pkg_.a
+packagefile internal/byteorder=D:\KIS\services\pricing\.tmp\go-build2802337457\b012\_pkg_.a
+packagefile internal/chacha8rand=D:\KIS\services\pricing\.tmp\go-build2802337457\b013\_pkg_.a
+packagefile math=D:\KIS\services\pricing\.tmp\go-build2802337457\b032\_pkg_.a
+packagefile math/bits=D:\KIS\services\pricing\.tmp\go-build2802337457\b033\_pkg_.a

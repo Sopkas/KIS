@@ -1,0 +1,24 @@
+# import config
+importmap golang.org/x/net/dns/dnsmessage=vendor/golang.org/x/net/dns/dnsmessage
+packagefile cmp=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b041\_pkg_.a
+packagefile context=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b074\_pkg_.a
+packagefile errors=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b003\_pkg_.a
+packagefile vendor/golang.org/x/net/dns/dnsmessage=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b150\_pkg_.a
+packagefile internal/bytealg=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b010\_pkg_.a
+packagefile internal/godebug=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b050\_pkg_.a
+packagefile internal/itoa=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b035\_pkg_.a
+packagefile internal/nettrace=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b151\_pkg_.a
+packagefile internal/poll=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b056\_pkg_.a
+packagefile internal/singleflight=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b152\_pkg_.a
+packagefile internal/stringslite=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b027\_pkg_.a
+packagefile internal/syscall/windows=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b057\_pkg_.a
+packagefile io=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b028\_pkg_.a
+packagefile io/fs=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b046\_pkg_.a
+packagefile net/netip=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b153\_pkg_.a
+packagefile os=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b044\_pkg_.a
+packagefile runtime=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b009\_pkg_.a
+packagefile slices=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b040\_pkg_.a
+packagefile sync=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b029\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b031\_pkg_.a
+packagefile syscall=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b054\_pkg_.a
+packagefile time=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b049\_pkg_.a

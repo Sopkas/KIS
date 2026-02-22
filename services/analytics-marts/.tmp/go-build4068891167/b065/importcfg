@@ -1,0 +1,7 @@
+# import config
+packagefile errors=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b004\_pkg_.a
+packagefile io=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b043\_pkg_.a
+packagefile math=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b034\_pkg_.a
+packagefile reflect=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b031\_pkg_.a
+packagefile slices=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b042\_pkg_.a
+packagefile sync=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b038\_pkg_.a

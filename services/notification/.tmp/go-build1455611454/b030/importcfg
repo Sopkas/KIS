@@ -1,0 +1,5 @@
+# import config
+packagefile internal/abi=D:\KIS\services\notification\.tmp\go-build1455611454\b005\_pkg_.a
+packagefile internal/goarch=D:\KIS\services\notification\.tmp\go-build1455611454\b006\_pkg_.a
+packagefile internal/race=D:\KIS\services\notification\.tmp\go-build1455611454\b024\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\notification\.tmp\go-build1455611454\b031\_pkg_.a

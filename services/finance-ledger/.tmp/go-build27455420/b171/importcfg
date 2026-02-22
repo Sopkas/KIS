@@ -1,0 +1,11 @@
+# import config
+packagefile errors=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b003\_pkg_.a
+packagefile internal/bytealg=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b010\_pkg_.a
+packagefile internal/filepathlite=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b045\_pkg_.a
+packagefile io/fs=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b046\_pkg_.a
+packagefile os=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b044\_pkg_.a
+packagefile runtime=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b009\_pkg_.a
+packagefile slices=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b040\_pkg_.a
+packagefile strings=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b070\_pkg_.a
+packagefile syscall=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b054\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b038\_pkg_.a

@@ -1,0 +1,5 @@
+# import config
+packagefile crypto/cipher=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b078\_pkg_.a
+packagefile crypto/internal/boring=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b076\_pkg_.a
+packagefile crypto/internal/fips140/aes=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b079\_pkg_.a
+packagefile strconv=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b037\_pkg_.a

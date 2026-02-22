@@ -1,0 +1,7 @@
+# import config
+packagefile errors=D:\KIS\services\pricing\.tmp\go-build2802337457\b003\_pkg_.a
+packagefile internal/bytealg=D:\KIS\services\pricing\.tmp\go-build2802337457\b010\_pkg_.a
+packagefile internal/stringslite=D:\KIS\services\pricing\.tmp\go-build2802337457\b027\_pkg_.a
+packagefile io/fs=D:\KIS\services\pricing\.tmp\go-build2802337457\b046\_pkg_.a
+packagefile slices=D:\KIS\services\pricing\.tmp\go-build2802337457\b040\_pkg_.a
+packagefile syscall=D:\KIS\services\pricing\.tmp\go-build2802337457\b054\_pkg_.a

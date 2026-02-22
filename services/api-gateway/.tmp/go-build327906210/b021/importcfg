@@ -1,0 +1,8 @@
+# import config
+packagefile internal/abi=D:\KIS\services\api-gateway\.tmp\go-build327906210\b005\_pkg_.a
+packagefile internal/asan=D:\KIS\services\api-gateway\.tmp\go-build327906210\b022\_pkg_.a
+packagefile internal/goarch=D:\KIS\services\api-gateway\.tmp\go-build327906210\b006\_pkg_.a
+packagefile internal/msan=D:\KIS\services\api-gateway\.tmp\go-build327906210\b023\_pkg_.a
+packagefile internal/race=D:\KIS\services\api-gateway\.tmp\go-build327906210\b024\_pkg_.a
+packagefile internal/runtime/math=D:\KIS\services\api-gateway\.tmp\go-build327906210\b025\_pkg_.a
+packagefile internal/runtime/sys=D:\KIS\services\api-gateway\.tmp\go-build327906210\b026\_pkg_.a

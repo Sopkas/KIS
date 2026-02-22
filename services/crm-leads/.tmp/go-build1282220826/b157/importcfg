@@ -1,0 +1,7 @@
+# import config
+importmap golang.org/x/net/idna=vendor/golang.org/x/net/idna
+packagefile vendor/golang.org/x/net/idna=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b158\_pkg_.a
+packagefile net=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b149\_pkg_.a
+packagefile net/textproto=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b165\_pkg_.a
+packagefile strings=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b065\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b038\_pkg_.a

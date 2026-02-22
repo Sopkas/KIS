@@ -1,0 +1,8 @@
+# import config
+packagefile bytes=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b062\_pkg_.a
+packagefile crypto/internal/fips140=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b080\_pkg_.a
+packagefile crypto/internal/fips140/check=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b083\_pkg_.a
+packagefile crypto/internal/fips140/hmac=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b084\_pkg_.a
+packagefile crypto/internal/fips140/sha256=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b085\_pkg_.a
+packagefile crypto/internal/fips140/sha512=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b091\_pkg_.a
+packagefile errors=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b003\_pkg_.a

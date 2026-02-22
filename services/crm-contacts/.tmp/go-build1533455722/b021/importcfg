@@ -1,0 +1,8 @@
+# import config
+packagefile internal/abi=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b005\_pkg_.a
+packagefile internal/asan=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b022\_pkg_.a
+packagefile internal/goarch=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b006\_pkg_.a
+packagefile internal/msan=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b023\_pkg_.a
+packagefile internal/race=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b024\_pkg_.a
+packagefile internal/runtime/math=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b025\_pkg_.a
+packagefile internal/runtime/sys=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b026\_pkg_.a

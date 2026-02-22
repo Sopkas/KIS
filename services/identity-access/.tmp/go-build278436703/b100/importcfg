@@ -1,0 +1,8 @@
+# import config
+packagefile crypto/internal/fips140/drbg=D:\KIS\services\identity-access\.tmp\go-build278436703\b095\_pkg_.a
+packagefile crypto/internal/fips140/sha256=D:\KIS\services\identity-access\.tmp\go-build278436703\b087\_pkg_.a
+packagefile crypto/internal/fips140/sha3=D:\KIS\services\identity-access\.tmp\go-build278436703\b091\_pkg_.a
+packagefile crypto/internal/fips140/sha512=D:\KIS\services\identity-access\.tmp\go-build278436703\b093\_pkg_.a
+packagefile hash=D:\KIS\services\identity-access\.tmp\go-build278436703\b074\_pkg_.a
+packagefile internal/godebug=D:\KIS\services\identity-access\.tmp\go-build278436703\b050\_pkg_.a
+packagefile io=D:\KIS\services\identity-access\.tmp\go-build278436703\b028\_pkg_.a

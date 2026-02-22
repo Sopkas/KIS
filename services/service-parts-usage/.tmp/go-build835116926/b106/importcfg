@@ -1,0 +1,11 @@
+# import config
+packagefile bytes=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b062\_pkg_.a
+packagefile crypto=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b077\_pkg_.a
+packagefile crypto/internal/boring=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b076\_pkg_.a
+packagefile crypto/internal/fips140/ecdh=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b107\_pkg_.a
+packagefile crypto/internal/fips140/edwards25519/field=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b110\_pkg_.a
+packagefile crypto/internal/fips140only=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b098\_pkg_.a
+packagefile crypto/internal/randutil=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b096\_pkg_.a
+packagefile crypto/subtle=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b099\_pkg_.a
+packagefile errors=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b003\_pkg_.a
+packagefile io=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b028\_pkg_.a

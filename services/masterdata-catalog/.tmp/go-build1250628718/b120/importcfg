@@ -1,0 +1,13 @@
+# import config
+packagefile bytes=D:\KIS\services\masterdata-catalog\.tmp\go-build1250628718\b062\_pkg_.a
+packagefile errors=D:\KIS\services\masterdata-catalog\.tmp\go-build1250628718\b003\_pkg_.a
+packagefile fmt=D:\KIS\services\masterdata-catalog\.tmp\go-build1250628718\b042\_pkg_.a
+packagefile math=D:\KIS\services\masterdata-catalog\.tmp\go-build1250628718\b032\_pkg_.a
+packagefile math/big=D:\KIS\services\masterdata-catalog\.tmp\go-build1250628718\b101\_pkg_.a
+packagefile reflect=D:\KIS\services\masterdata-catalog\.tmp\go-build1250628718\b034\_pkg_.a
+packagefile slices=D:\KIS\services\masterdata-catalog\.tmp\go-build1250628718\b040\_pkg_.a
+packagefile strconv=D:\KIS\services\masterdata-catalog\.tmp\go-build1250628718\b037\_pkg_.a
+packagefile strings=D:\KIS\services\masterdata-catalog\.tmp\go-build1250628718\b065\_pkg_.a
+packagefile time=D:\KIS\services\masterdata-catalog\.tmp\go-build1250628718\b049\_pkg_.a
+packagefile unicode/utf16=D:\KIS\services\masterdata-catalog\.tmp\go-build1250628718\b055\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\masterdata-catalog\.tmp\go-build1250628718\b038\_pkg_.a

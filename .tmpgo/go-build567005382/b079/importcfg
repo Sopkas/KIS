@@ -1,0 +1,13 @@
+# import config
+packagefile bytes=D:\KIS\.tmpgo\go-build567005382\b059\_pkg_.a
+packagefile crypto/internal/fips140=D:\KIS\.tmpgo\go-build567005382\b080\_pkg_.a
+packagefile crypto/internal/fips140/alias=D:\KIS\.tmpgo\go-build567005382\b082\_pkg_.a
+packagefile crypto/internal/fips140/check=D:\KIS\.tmpgo\go-build567005382\b083\_pkg_.a
+packagefile crypto/internal/fips140/subtle=D:\KIS\.tmpgo\go-build567005382\b090\_pkg_.a
+packagefile crypto/internal/fips140deps/byteorder=D:\KIS\.tmpgo\go-build567005382\b086\_pkg_.a
+packagefile crypto/internal/fips140deps/cpu=D:\KIS\.tmpgo\go-build567005382\b087\_pkg_.a
+packagefile crypto/internal/fips140deps/godebug=D:\KIS\.tmpgo\go-build567005382\b081\_pkg_.a
+packagefile crypto/internal/impl=D:\KIS\.tmpgo\go-build567005382\b088\_pkg_.a
+packagefile errors=D:\KIS\.tmpgo\go-build567005382\b004\_pkg_.a
+packagefile math/bits=D:\KIS\.tmpgo\go-build567005382\b041\_pkg_.a
+packagefile strconv=D:\KIS\.tmpgo\go-build567005382\b056\_pkg_.a

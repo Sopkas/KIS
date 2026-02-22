@@ -1,0 +1,5 @@
+# import config
+packagefile internal/abi=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b006\_pkg_.a
+packagefile internal/goarch=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b007\_pkg_.a
+packagefile internal/race=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b025\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b040\_pkg_.a

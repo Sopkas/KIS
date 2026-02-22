@@ -1,0 +1,12 @@
+# import config
+packagefile bytes=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b062\_pkg_.a
+packagefile crypto/internal/fips140=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b080\_pkg_.a
+packagefile crypto/internal/fips140/bigmod=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b115\_pkg_.a
+packagefile crypto/internal/fips140/check=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b083\_pkg_.a
+packagefile crypto/internal/fips140/drbg=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b093\_pkg_.a
+packagefile crypto/internal/fips140/hmac=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b084\_pkg_.a
+packagefile crypto/internal/fips140/nistec=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b108\_pkg_.a
+packagefile crypto/internal/fips140/sha512=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b091\_pkg_.a
+packagefile errors=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b003\_pkg_.a
+packagefile io=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b028\_pkg_.a
+packagefile sync=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b029\_pkg_.a

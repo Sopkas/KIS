@@ -1,0 +1,4 @@
+# import config
+packagefile crypto/subtle=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b099\_pkg_.a
+packagefile encoding/binary=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b002\_pkg_.a
+packagefile math/bits=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b033\_pkg_.a

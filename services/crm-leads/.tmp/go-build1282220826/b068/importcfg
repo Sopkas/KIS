@@ -1,0 +1,9 @@
+# import config
+packagefile bufio=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b067\_pkg_.a
+packagefile compress/flate=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b069\_pkg_.a
+packagefile encoding/binary=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b002\_pkg_.a
+packagefile errors=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b003\_pkg_.a
+packagefile fmt=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b042\_pkg_.a
+packagefile hash/crc32=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b071\_pkg_.a
+packagefile io=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b028\_pkg_.a
+packagefile time=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b049\_pkg_.a

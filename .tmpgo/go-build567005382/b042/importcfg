@@ -1,0 +1,10 @@
+# import config
+packagefile errors=D:\KIS\.tmpgo\go-build567005382\b004\_pkg_.a
+packagefile internal/bytealg=D:\KIS\.tmpgo\go-build567005382\b011\_pkg_.a
+packagefile internal/godebug=D:\KIS\.tmpgo\go-build567005382\b043\_pkg_.a
+packagefile internal/stringslite=D:\KIS\.tmpgo\go-build567005382\b028\_pkg_.a
+packagefile internal/syscall/windows/registry=D:\KIS\.tmpgo\go-build567005382\b045\_pkg_.a
+packagefile math/bits=D:\KIS\.tmpgo\go-build567005382\b041\_pkg_.a
+packagefile runtime=D:\KIS\.tmpgo\go-build567005382\b010\_pkg_.a
+packagefile sync=D:\KIS\.tmpgo\go-build567005382\b033\_pkg_.a
+packagefile syscall=D:\KIS\.tmpgo\go-build567005382\b047\_pkg_.a

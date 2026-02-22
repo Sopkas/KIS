@@ -1,0 +1,27 @@
+# import config
+packagefile bytes=D:\KIS\services\api-gateway\.tmp\go-build327906210\b062\_pkg_.a
+packagefile context=D:\KIS\services\api-gateway\.tmp\go-build327906210\b074\_pkg_.a
+packagefile crypto/sha256=D:\KIS\services\api-gateway\.tmp\go-build327906210\b141\_pkg_.a
+packagefile encoding/binary=D:\KIS\services\api-gateway\.tmp\go-build327906210\b002\_pkg_.a
+packagefile encoding/json=D:\KIS\services\api-gateway\.tmp\go-build327906210\b061\_pkg_.a
+packagefile errors=D:\KIS\services\api-gateway\.tmp\go-build327906210\b003\_pkg_.a
+packagefile fmt=D:\KIS\services\api-gateway\.tmp\go-build327906210\b042\_pkg_.a
+packagefile go/ast=D:\KIS\services\api-gateway\.tmp\go-build327906210\b190\_pkg_.a
+packagefile go/parser=D:\KIS\services\api-gateway\.tmp\go-build327906210\b193\_pkg_.a
+packagefile go/token=D:\KIS\services\api-gateway\.tmp\go-build327906210\b192\_pkg_.a
+packagefile internal/godebug=D:\KIS\services\api-gateway\.tmp\go-build327906210\b050\_pkg_.a
+packagefile io=D:\KIS\services\api-gateway\.tmp\go-build327906210\b028\_pkg_.a
+packagefile math=D:\KIS\services\api-gateway\.tmp\go-build327906210\b032\_pkg_.a
+packagefile math/bits=D:\KIS\services\api-gateway\.tmp\go-build327906210\b033\_pkg_.a
+packagefile os=D:\KIS\services\api-gateway\.tmp\go-build327906210\b044\_pkg_.a
+packagefile os/exec=D:\KIS\services\api-gateway\.tmp\go-build327906210\b195\_pkg_.a
+packagefile path/filepath=D:\KIS\services\api-gateway\.tmp\go-build327906210\b171\_pkg_.a
+packagefile reflect=D:\KIS\services\api-gateway\.tmp\go-build327906210\b034\_pkg_.a
+packagefile runtime=D:\KIS\services\api-gateway\.tmp\go-build327906210\b009\_pkg_.a
+packagefile strconv=D:\KIS\services\api-gateway\.tmp\go-build327906210\b037\_pkg_.a
+packagefile strings=D:\KIS\services\api-gateway\.tmp\go-build327906210\b065\_pkg_.a
+packagefile sync=D:\KIS\services\api-gateway\.tmp\go-build327906210\b029\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\api-gateway\.tmp\go-build327906210\b031\_pkg_.a
+packagefile syscall=D:\KIS\services\api-gateway\.tmp\go-build327906210\b054\_pkg_.a
+packagefile time=D:\KIS\services\api-gateway\.tmp\go-build327906210\b049\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\api-gateway\.tmp\go-build327906210\b038\_pkg_.a

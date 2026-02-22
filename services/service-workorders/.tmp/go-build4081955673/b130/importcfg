@@ -1,0 +1,12 @@
+# import config
+importmap golang.org/x/crypto/chacha20poly1305=vendor/golang.org/x/crypto/chacha20poly1305
+packagefile crypto=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b077\_pkg_.a
+packagefile crypto/aes=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b104\_pkg_.a
+packagefile crypto/cipher=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b078\_pkg_.a
+packagefile crypto/ecdh=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b106\_pkg_.a
+packagefile crypto/internal/fips140/hkdf=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b126\_pkg_.a
+packagefile crypto/rand=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b075\_pkg_.a
+packagefile errors=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b003\_pkg_.a
+packagefile vendor/golang.org/x/crypto/chacha20poly1305=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b131\_pkg_.a
+packagefile internal/byteorder=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b012\_pkg_.a
+packagefile math/bits=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b033\_pkg_.a

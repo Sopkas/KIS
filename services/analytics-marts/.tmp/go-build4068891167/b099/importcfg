@@ -1,0 +1,8 @@
+# import config
+packagefile crypto/internal/fips140/drbg=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b094\_pkg_.a
+packagefile crypto/internal/fips140/sha256=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b086\_pkg_.a
+packagefile crypto/internal/fips140/sha3=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b090\_pkg_.a
+packagefile crypto/internal/fips140/sha512=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b092\_pkg_.a
+packagefile hash=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b073\_pkg_.a
+packagefile internal/godebug=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b050\_pkg_.a
+packagefile io=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b043\_pkg_.a

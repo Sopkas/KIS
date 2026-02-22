@@ -1,0 +1,8 @@
+# import config
+packagefile crypto/cipher=D:\KIS\services\notification\.tmp\go-build1455611454\b080\_pkg_.a
+packagefile crypto/internal/fips140/alias=D:\KIS\services\notification\.tmp\go-build1455611454\b084\_pkg_.a
+packagefile crypto/internal/fips140only=D:\KIS\services\notification\.tmp\go-build1455611454\b100\_pkg_.a
+packagefile errors=D:\KIS\services\notification\.tmp\go-build1455611454\b003\_pkg_.a
+packagefile internal/byteorder=D:\KIS\services\notification\.tmp\go-build1455611454\b012\_pkg_.a
+packagefile strconv=D:\KIS\services\notification\.tmp\go-build1455611454\b037\_pkg_.a
+packagefile sync=D:\KIS\services\notification\.tmp\go-build1455611454\b029\_pkg_.a

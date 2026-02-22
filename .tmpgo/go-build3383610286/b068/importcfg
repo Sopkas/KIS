@@ -1,0 +1,16 @@
+# import config
+packagefile fmt=D:\KIS\.gocache\76\7682397e85e51550dfe03761a7774528bbb6cae778ab319f1c4eaa61d21805ea-d
+packagefile go/ast=D:\KIS\.gocache\73\73aa6ddcd3b29aef40babc9b947e6ba38c79209226f5241002d76ff0bd00fe24-d
+packagefile go/build/constraint=D:\KIS\.gocache\33\33267eb0ab9f53d61521b177bcdc117534883099e85ac82ee55befb9ff6dbbd2-d
+packagefile go/doc/comment=D:\KIS\.tmpgo\go-build3383610286\b069\_pkg_.a
+packagefile go/token=D:\KIS\.gocache\f0\f09267b1164e28baa797bbc2e0698bc55f42fb4f64665036e143c8694d17e629-d
+packagefile io=D:\KIS\.gocache\36\36bade4f40d1a31e3ce34a9b39fa37c841747439a318e81d8849611abae7a178-d
+packagefile math=D:\KIS\.gocache\b0\b07ce52251acffbccb325b2201cab64060e3c200bfaea659999f971391f4e54e-d
+packagefile os=D:\KIS\.gocache\30\303c2b6895c4c4ff9756249a702d8c9f8777ecb624d7be2ee184881914d2e57b-d
+packagefile slices=D:\KIS\.gocache\e3\e3115c42afff8240562d82d31d19a9520db68419a48036ba66c69da2abad8a53-d
+packagefile strconv=D:\KIS\.gocache\01\0189e9b4d536da87dbc5175b23373dcc6f3fafc14321191388e46de3dd67592b-d
+packagefile strings=D:\KIS\.gocache\a0\a019e9bc6099d3baa5ec1ae2b3d5d478e273ea19cab579d698b714eace587304-d
+packagefile sync=D:\KIS\.gocache\df\df94acb6c5d99f5d507da285f78e9af505b19e921f0c6a03f3f42c043fa0e344-d
+packagefile text/tabwriter=D:\KIS\.gocache\42\42474403217b72196ec4e30943d34c61999f85fb4fb601f54b4db859e57b3249-d
+packagefile unicode=D:\KIS\.gocache\26\26b37c92b40d540fcb177e0b1f0ad0681a668d982dd047946e6a153230618209-d
+packagefile unicode/utf8=D:\KIS\.gocache\4f\4ffe97125e4a5743d5c5efa87c3a411ab2471c949b6fe2e6722c8d4d4d937574-d

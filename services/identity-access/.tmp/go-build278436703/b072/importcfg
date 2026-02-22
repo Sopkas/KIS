@@ -1,0 +1,4 @@
+# import config
+packagefile internal/reflectlite=D:\KIS\services\identity-access\.tmp\go-build278436703\b004\_pkg_.a
+packagefile math/bits=D:\KIS\services\identity-access\.tmp\go-build278436703\b033\_pkg_.a
+packagefile slices=D:\KIS\services\identity-access\.tmp\go-build278436703\b040\_pkg_.a

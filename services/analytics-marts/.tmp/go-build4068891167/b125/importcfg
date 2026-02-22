@@ -1,0 +1,8 @@
+# import config
+packagefile crypto/internal/fips140/check=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b084\_pkg_.a
+packagefile crypto/internal/fips140/edwards25519/field=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b111\_pkg_.a
+packagefile crypto/internal/fips140/subtle=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b091\_pkg_.a
+packagefile crypto/internal/fips140deps/byteorder=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b087\_pkg_.a
+packagefile errors=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b004\_pkg_.a
+packagefile math/bits=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b035\_pkg_.a
+packagefile sync=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b038\_pkg_.a

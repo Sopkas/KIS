@@ -1,0 +1,4 @@
+# import config
+packagefile crypto/internal/fips140/sha3=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b078\_pkg_.a
+packagefile crypto/sha3=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b119\_pkg_.a
+packagefile hash=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b063\_pkg_.a

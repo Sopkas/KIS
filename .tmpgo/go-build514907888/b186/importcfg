@@ -1,0 +1,7 @@
+# import config
+packagefile os=D:\KIS\.gocache\30\303c2b6895c4c4ff9756249a702d8c9f8777ecb624d7be2ee184881914d2e57b-d
+packagefile reflect=D:\KIS\.gocache\c4\c4009934f00525113bb36a0535340eeab354799c92b835e20f742d3613cc5905-d
+packagefile testing=D:\KIS\.gocache\27\276f5ae39fa5e95fda7c973a966d508fb5903a4e6fb51c4277cd9574582ed1c7-d
+packagefile testing/internal/testdeps=D:\KIS\.gocache\0b\0bbdfddf16b0e06a7f9e094c916103f7a467846c3350d39676ea1587533f033e-d
+packagefile runtime=D:\KIS\.gocache\29\291f26a67aec2f67398ab6d639ca48ac5fbeb5b49d2cb185931d24ddbc0d774a-d
+packagefile github.com/nexus/kis/services/api-gateway/internal/transport/http=D:\KIS\.tmpgo\go-build514907888\b178\_pkg_.a

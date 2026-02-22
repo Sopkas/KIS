@@ -1,0 +1,5 @@
+# import config
+packagefile encoding/binary=D:\KIS\services\finance-reporting\.tmp\go-build672205760\b002\_pkg_.a
+packagefile io=D:\KIS\services\finance-reporting\.tmp\go-build672205760\b028\_pkg_.a
+packagefile slices=D:\KIS\services\finance-reporting\.tmp\go-build672205760\b040\_pkg_.a
+packagefile strconv=D:\KIS\services\finance-reporting\.tmp\go-build672205760\b037\_pkg_.a

@@ -1,0 +1,6 @@
+# import config
+packagefile crypto/internal/fips140deps/godebug=D:\KIS\services\finance-costing\.tmp\go-build2875647370\b081\_pkg_.a
+packagefile errors=D:\KIS\services\finance-costing\.tmp\go-build2875647370\b003\_pkg_.a
+packagefile io=D:\KIS\services\finance-costing\.tmp\go-build2875647370\b028\_pkg_.a
+packagefile runtime=D:\KIS\services\finance-costing\.tmp\go-build2875647370\b009\_pkg_.a
+packagefile strings=D:\KIS\services\finance-costing\.tmp\go-build2875647370\b065\_pkg_.a

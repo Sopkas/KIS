@@ -1,0 +1,13 @@
+# import config
+packagefile bytes=D:\KIS\services\identity-access\.tmp\go-build278436703\b062\_pkg_.a
+packagefile encoding/base64=D:\KIS\services\identity-access\.tmp\go-build278436703\b064\_pkg_.a
+packagefile errors=D:\KIS\services\identity-access\.tmp\go-build278436703\b003\_pkg_.a
+packagefile fmt=D:\KIS\services\identity-access\.tmp\go-build278436703\b042\_pkg_.a
+packagefile internal/syscall/windows/registry=D:\KIS\services\identity-access\.tmp\go-build278436703\b052\_pkg_.a
+packagefile io=D:\KIS\services\identity-access\.tmp\go-build278436703\b028\_pkg_.a
+packagefile maps=D:\KIS\services\identity-access\.tmp\go-build278436703\b150\_pkg_.a
+packagefile slices=D:\KIS\services\identity-access\.tmp\go-build278436703\b040\_pkg_.a
+packagefile strings=D:\KIS\services\identity-access\.tmp\go-build278436703\b065\_pkg_.a
+packagefile sync=D:\KIS\services\identity-access\.tmp\go-build278436703\b029\_pkg_.a
+packagefile unicode=D:\KIS\services\identity-access\.tmp\go-build278436703\b039\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\identity-access\.tmp\go-build278436703\b038\_pkg_.a

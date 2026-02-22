@@ -1,0 +1,4 @@
+# import config
+packagefile crypto/internal/fips140/sha3=D:\KIS\services\audit-log\.tmp\go-build843568343\b078\_pkg_.a
+packagefile crypto/sha3=D:\KIS\services\audit-log\.tmp\go-build843568343\b121\_pkg_.a
+packagefile hash=D:\KIS\services\audit-log\.tmp\go-build843568343\b063\_pkg_.a

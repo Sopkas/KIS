@@ -1,0 +1,15 @@
+# import config
+packagefile encoding/json=D:\KIS\services\api-gateway\.tmp\go-build327906210\b061\_pkg_.a
+packagefile net/http=D:\KIS\services\api-gateway\.tmp\go-build327906210\b066\_pkg_.a
+packagefile net/http/httptest=D:\KIS\services\api-gateway\.tmp\go-build327906210\b179\_pkg_.a
+packagefile strings=D:\KIS\services\api-gateway\.tmp\go-build327906210\b065\_pkg_.a
+packagefile testing=D:\KIS\services\api-gateway\.tmp\go-build327906210\b182\_pkg_.a
+packagefile time=D:\KIS\services\api-gateway\.tmp\go-build327906210\b049\_pkg_.a
+packagefile encoding/json=D:\KIS\services\api-gateway\.tmp\go-build327906210\b061\_pkg_.a
+packagefile fmt=D:\KIS\services\api-gateway\.tmp\go-build327906210\b042\_pkg_.a
+packagefile net/http=D:\KIS\services\api-gateway\.tmp\go-build327906210\b066\_pkg_.a
+packagefile sort=D:\KIS\services\api-gateway\.tmp\go-build327906210\b070\_pkg_.a
+packagefile strings=D:\KIS\services\api-gateway\.tmp\go-build327906210\b065\_pkg_.a
+packagefile sync=D:\KIS\services\api-gateway\.tmp\go-build327906210\b029\_pkg_.a
+packagefile time=D:\KIS\services\api-gateway\.tmp\go-build327906210\b049\_pkg_.a
+packagefile github.com/nexus/kis/services/api-gateway/internal/transport/http=D:\KIS\services\api-gateway\.tmp\go-build327906210\b060\_pkg_.a

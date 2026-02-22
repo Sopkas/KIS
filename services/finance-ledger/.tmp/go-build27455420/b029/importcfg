@@ -1,0 +1,5 @@
+# import config
+packagefile internal/race=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b024\_pkg_.a
+packagefile internal/sync=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b030\_pkg_.a
+packagefile runtime=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b009\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b031\_pkg_.a

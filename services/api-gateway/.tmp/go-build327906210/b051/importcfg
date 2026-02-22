@@ -1,0 +1,4 @@
+# import config
+packagefile runtime=D:\KIS\services\api-gateway\.tmp\go-build327906210\b009\_pkg_.a
+packagefile sync=D:\KIS\services\api-gateway\.tmp\go-build327906210\b029\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\api-gateway\.tmp\go-build327906210\b031\_pkg_.a

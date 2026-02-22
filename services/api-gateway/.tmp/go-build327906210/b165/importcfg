@@ -1,0 +1,11 @@
+# import config
+packagefile bufio=D:\KIS\services\api-gateway\.tmp\go-build327906210\b067\_pkg_.a
+packagefile bytes=D:\KIS\services\api-gateway\.tmp\go-build327906210\b062\_pkg_.a
+packagefile errors=D:\KIS\services\api-gateway\.tmp\go-build327906210\b003\_pkg_.a
+packagefile fmt=D:\KIS\services\api-gateway\.tmp\go-build327906210\b042\_pkg_.a
+packagefile io=D:\KIS\services\api-gateway\.tmp\go-build327906210\b028\_pkg_.a
+packagefile math=D:\KIS\services\api-gateway\.tmp\go-build327906210\b032\_pkg_.a
+packagefile net=D:\KIS\services\api-gateway\.tmp\go-build327906210\b149\_pkg_.a
+packagefile strconv=D:\KIS\services\api-gateway\.tmp\go-build327906210\b037\_pkg_.a
+packagefile strings=D:\KIS\services\api-gateway\.tmp\go-build327906210\b065\_pkg_.a
+packagefile sync=D:\KIS\services\api-gateway\.tmp\go-build327906210\b029\_pkg_.a

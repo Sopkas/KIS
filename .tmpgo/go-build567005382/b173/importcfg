@@ -1,0 +1,10 @@
+# import config
+packagefile cmp=D:\KIS\.tmpgo\go-build567005382\b039\_pkg_.a
+packagefile errors=D:\KIS\.tmpgo\go-build567005382\b004\_pkg_.a
+packagefile internal/bytealg=D:\KIS\.tmpgo\go-build567005382\b011\_pkg_.a
+packagefile internal/byteorder=D:\KIS\.tmpgo\go-build567005382\b013\_pkg_.a
+packagefile internal/itoa=D:\KIS\.tmpgo\go-build567005382\b048\_pkg_.a
+packagefile math=D:\KIS\.tmpgo\go-build567005382\b055\_pkg_.a
+packagefile math/bits=D:\KIS\.tmpgo\go-build567005382\b041\_pkg_.a
+packagefile strconv=D:\KIS\.tmpgo\go-build567005382\b056\_pkg_.a
+packagefile unique=D:\KIS\.tmpgo\go-build567005382\b174\_pkg_.a

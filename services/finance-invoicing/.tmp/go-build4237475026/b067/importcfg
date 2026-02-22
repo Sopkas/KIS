@@ -1,0 +1,6 @@
+# import config
+packagefile bytes=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b062\_pkg_.a
+packagefile errors=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b003\_pkg_.a
+packagefile io=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b028\_pkg_.a
+packagefile strings=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b065\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b038\_pkg_.a

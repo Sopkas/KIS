@@ -1,0 +1,7 @@
+# import config
+packagefile crypto=D:\KIS\services\identity-access\.tmp\go-build278436703\b079\_pkg_.a
+packagefile crypto/internal/fips140only=D:\KIS\services\identity-access\.tmp\go-build278436703\b100\_pkg_.a
+packagefile errors=D:\KIS\services\identity-access\.tmp\go-build278436703\b003\_pkg_.a
+packagefile hash=D:\KIS\services\identity-access\.tmp\go-build278436703\b074\_pkg_.a
+packagefile internal/byteorder=D:\KIS\services\identity-access\.tmp\go-build278436703\b012\_pkg_.a
+packagefile math/bits=D:\KIS\services\identity-access\.tmp\go-build278436703\b033\_pkg_.a

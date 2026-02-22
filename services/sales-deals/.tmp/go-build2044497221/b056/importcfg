@@ -1,0 +1,11 @@
+# import config
+packagefile errors=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b003\_pkg_.a
+packagefile internal/race=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b024\_pkg_.a
+packagefile internal/syscall/windows=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b057\_pkg_.a
+packagefile io=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b028\_pkg_.a
+packagefile sync=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b029\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b031\_pkg_.a
+packagefile syscall=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b054\_pkg_.a
+packagefile time=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b049\_pkg_.a
+packagefile unicode/utf16=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b055\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b038\_pkg_.a

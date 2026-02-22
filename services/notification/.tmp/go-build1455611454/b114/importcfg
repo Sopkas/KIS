@@ -1,0 +1,6 @@
+# import config
+packagefile crypto/internal/fips140/nistec=D:\KIS\services\notification\.tmp\go-build1455611454\b110\_pkg_.a
+packagefile errors=D:\KIS\services\notification\.tmp\go-build1455611454\b003\_pkg_.a
+packagefile io=D:\KIS\services\notification\.tmp\go-build1455611454\b028\_pkg_.a
+packagefile math/big=D:\KIS\services\notification\.tmp\go-build1455611454\b103\_pkg_.a
+packagefile sync=D:\KIS\services\notification\.tmp\go-build1455611454\b029\_pkg_.a

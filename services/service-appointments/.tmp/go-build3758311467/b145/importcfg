@@ -1,0 +1,6 @@
+# import config
+packagefile encoding/asn1=D:\KIS\services\service-appointments\.tmp\go-build3758311467\b120\_pkg_.a
+packagefile encoding/hex=D:\KIS\services\service-appointments\.tmp\go-build3758311467\b146\_pkg_.a
+packagefile fmt=D:\KIS\services\service-appointments\.tmp\go-build3758311467\b042\_pkg_.a
+packagefile math/big=D:\KIS\services\service-appointments\.tmp\go-build3758311467\b101\_pkg_.a
+packagefile time=D:\KIS\services\service-appointments\.tmp\go-build3758311467\b049\_pkg_.a

@@ -1,0 +1,18 @@
+# import config
+packagefile crypto=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b077\_pkg_.a
+packagefile crypto/internal/boring=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b076\_pkg_.a
+packagefile crypto/internal/boring/bbig=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b113\_pkg_.a
+packagefile crypto/internal/fips140/bigmod=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b115\_pkg_.a
+packagefile crypto/internal/fips140/rsa=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b139\_pkg_.a
+packagefile crypto/internal/fips140hash=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b116\_pkg_.a
+packagefile crypto/internal/fips140only=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b098\_pkg_.a
+packagefile crypto/internal/randutil=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b096\_pkg_.a
+packagefile crypto/rand=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b075\_pkg_.a
+packagefile crypto/subtle=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b099\_pkg_.a
+packagefile errors=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b003\_pkg_.a
+packagefile fmt=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b042\_pkg_.a
+packagefile hash=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b072\_pkg_.a
+packagefile internal/godebug=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b050\_pkg_.a
+packagefile io=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b028\_pkg_.a
+packagefile math=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b032\_pkg_.a
+packagefile math/big=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b101\_pkg_.a

@@ -1,0 +1,9 @@
+# import config
+packagefile crypto=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b077\_pkg_.a
+packagefile crypto/internal/boring=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b076\_pkg_.a
+packagefile crypto/internal/fips140only=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b098\_pkg_.a
+packagefile errors=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b003\_pkg_.a
+packagefile hash=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b072\_pkg_.a
+packagefile internal/byteorder=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b012\_pkg_.a
+packagefile internal/cpu=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b011\_pkg_.a
+packagefile math/bits=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b033\_pkg_.a

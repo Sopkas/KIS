@@ -1,0 +1,7 @@
+# import config
+packagefile errors=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b003\_pkg_.a
+packagefile hash=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b072\_pkg_.a
+packagefile internal/byteorder=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b012\_pkg_.a
+packagefile internal/cpu=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b011\_pkg_.a
+packagefile sync=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b029\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b031\_pkg_.a

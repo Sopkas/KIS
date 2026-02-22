@@ -1,0 +1,10 @@
+# import config
+packagefile encoding/json=D:\KIS\services\notification\.tmp\go-build1455611454\b061\_pkg_.a
+packagefile fmt=D:\KIS\services\notification\.tmp\go-build1455611454\b042\_pkg_.a
+packagefile log=D:\KIS\services\notification\.tmp\go-build1455611454\b066\_pkg_.a
+packagefile net/http=D:\KIS\services\notification\.tmp\go-build1455611454\b068\_pkg_.a
+packagefile sort=D:\KIS\services\notification\.tmp\go-build1455611454\b072\_pkg_.a
+packagefile strconv=D:\KIS\services\notification\.tmp\go-build1455611454\b037\_pkg_.a
+packagefile strings=D:\KIS\services\notification\.tmp\go-build1455611454\b065\_pkg_.a
+packagefile sync=D:\KIS\services\notification\.tmp\go-build1455611454\b029\_pkg_.a
+packagefile time=D:\KIS\services\notification\.tmp\go-build1455611454\b049\_pkg_.a

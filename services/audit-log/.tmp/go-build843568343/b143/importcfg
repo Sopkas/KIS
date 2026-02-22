@@ -1,0 +1,13 @@
+# import config
+packagefile bytes=D:\KIS\services\audit-log\.tmp\go-build843568343\b066\_pkg_.a
+packagefile crypto/internal/fips140=D:\KIS\services\audit-log\.tmp\go-build843568343\b068\_pkg_.a
+packagefile crypto/internal/fips140/bigmod=D:\KIS\services\audit-log\.tmp\go-build843568343\b119\_pkg_.a
+packagefile crypto/internal/fips140/check=D:\KIS\services\audit-log\.tmp\go-build843568343\b072\_pkg_.a
+packagefile crypto/internal/fips140/drbg=D:\KIS\services\audit-log\.tmp\go-build843568343\b082\_pkg_.a
+packagefile crypto/internal/fips140/sha256=D:\KIS\services\audit-log\.tmp\go-build843568343\b074\_pkg_.a
+packagefile crypto/internal/fips140/sha3=D:\KIS\services\audit-log\.tmp\go-build843568343\b078\_pkg_.a
+packagefile crypto/internal/fips140/sha512=D:\KIS\services\audit-log\.tmp\go-build843568343\b080\_pkg_.a
+packagefile crypto/internal/fips140/subtle=D:\KIS\services\audit-log\.tmp\go-build843568343\b079\_pkg_.a
+packagefile errors=D:\KIS\services\audit-log\.tmp\go-build843568343\b003\_pkg_.a
+packagefile io=D:\KIS\services\audit-log\.tmp\go-build843568343\b028\_pkg_.a
+packagefile sync=D:\KIS\services\audit-log\.tmp\go-build843568343\b029\_pkg_.a

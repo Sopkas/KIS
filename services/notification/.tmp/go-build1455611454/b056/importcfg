@@ -1,0 +1,11 @@
+# import config
+packagefile errors=D:\KIS\services\notification\.tmp\go-build1455611454\b003\_pkg_.a
+packagefile internal/race=D:\KIS\services\notification\.tmp\go-build1455611454\b024\_pkg_.a
+packagefile internal/syscall/windows=D:\KIS\services\notification\.tmp\go-build1455611454\b057\_pkg_.a
+packagefile io=D:\KIS\services\notification\.tmp\go-build1455611454\b028\_pkg_.a
+packagefile sync=D:\KIS\services\notification\.tmp\go-build1455611454\b029\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\notification\.tmp\go-build1455611454\b031\_pkg_.a
+packagefile syscall=D:\KIS\services\notification\.tmp\go-build1455611454\b054\_pkg_.a
+packagefile time=D:\KIS\services\notification\.tmp\go-build1455611454\b049\_pkg_.a
+packagefile unicode/utf16=D:\KIS\services\notification\.tmp\go-build1455611454\b055\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\notification\.tmp\go-build1455611454\b038\_pkg_.a

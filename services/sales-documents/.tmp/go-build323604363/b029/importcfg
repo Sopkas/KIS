@@ -1,0 +1,5 @@
+# import config
+packagefile internal/race=D:\KIS\services\sales-documents\.tmp\go-build323604363\b024\_pkg_.a
+packagefile internal/sync=D:\KIS\services\sales-documents\.tmp\go-build323604363\b030\_pkg_.a
+packagefile runtime=D:\KIS\services\sales-documents\.tmp\go-build323604363\b009\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\sales-documents\.tmp\go-build323604363\b031\_pkg_.a

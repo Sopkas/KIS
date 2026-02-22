@@ -1,0 +1,5 @@
+# import config
+packagefile internal/abi=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b005\_pkg_.a
+packagefile internal/goarch=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b006\_pkg_.a
+packagefile internal/unsafeheader=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b008\_pkg_.a
+packagefile runtime=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b009\_pkg_.a

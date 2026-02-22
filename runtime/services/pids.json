@@ -1,0 +1,236 @@
+[
+    {
+        "service":  "analytics-marts",
+        "pid":  31224,
+        "port":  19080,
+        "db":  "analytics_marts",
+        "url":  "http://localhost:19080",
+        "stdout":  "D:\\KIS\\runtime\\services\\analytics-marts.out.log",
+        "stderr":  "D:\\KIS\\runtime\\services\\analytics-marts.err.log"
+    },
+    {
+        "service":  "api-gateway",
+        "pid":  23860,
+        "port":  19081,
+        "db":  "api_gateway",
+        "url":  "http://localhost:19081",
+        "stdout":  "D:\\KIS\\runtime\\services\\api-gateway.out.log",
+        "stderr":  "D:\\KIS\\runtime\\services\\api-gateway.err.log"
+    },
+    {
+        "service":  "audit-log",
+        "pid":  26196,
+        "port":  19082,
+        "db":  "audit_log",
+        "url":  "http://localhost:19082",
+        "stdout":  "D:\\KIS\\runtime\\services\\audit-log.out.log",
+        "stderr":  "D:\\KIS\\runtime\\services\\audit-log.err.log"
+    },
+    {
+        "service":  "crm-contacts",
+        "pid":  9020,
+        "port":  19083,
+        "db":  "crm_contacts",
+        "url":  "http://localhost:19083",
+        "stdout":  "D:\\KIS\\runtime\\services\\crm-contacts.out.log",
+        "stderr":  "D:\\KIS\\runtime\\services\\crm-contacts.err.log"
+    },
+    {
+        "service":  "crm-leads",
+        "pid":  27440,
+        "port":  19084,
+        "db":  "crm_leads",
+        "url":  "http://localhost:19084",
+        "stdout":  "D:\\KIS\\runtime\\services\\crm-leads.out.log",
+        "stderr":  "D:\\KIS\\runtime\\services\\crm-leads.err.log"
+    },
+    {
+        "service":  "finance-costing",
+        "pid":  16212,
+        "port":  19085,
+        "db":  "finance_costing",
+        "url":  "http://localhost:19085",
+        "stdout":  "D:\\KIS\\runtime\\services\\finance-costing.out.log",
+        "stderr":  "D:\\KIS\\runtime\\services\\finance-costing.err.log"
+    },
+    {
+        "service":  "finance-invoicing",
+        "pid":  18776,
+        "port":  19086,
+        "db":  "finance_invoicing",
+        "url":  "http://localhost:19086",
+        "stdout":  "D:\\KIS\\runtime\\services\\finance-invoicing.out.log",
+        "stderr":  "D:\\KIS\\runtime\\services\\finance-invoicing.err.log"
+    },
+    {
+        "service":  "finance-ledger",
+        "pid":  19504,
+        "port":  19087,
+        "db":  "finance_ledger",
+        "url":  "http://localhost:19087",
+        "stdout":  "D:\\KIS\\runtime\\services\\finance-ledger.out.log",
+        "stderr":  "D:\\KIS\\runtime\\services\\finance-ledger.err.log"
+    },
+    {
+        "service":  "finance-reporting",
+        "pid":  4900,
+        "port":  19088,
+        "db":  "finance_reporting",
+        "url":  "http://localhost:19088",
+        "stdout":  "D:\\KIS\\runtime\\services\\finance-reporting.out.log",
+        "stderr":  "D:\\KIS\\runtime\\services\\finance-reporting.err.log"
+    },
+    {
+        "service":  "identity-access",
+        "pid":  14764,
+        "port":  19089,
+        "db":  "identity_access",
+        "url":  "http://localhost:19089",
+        "stdout":  "D:\\KIS\\runtime\\services\\identity-access.out.log",
+        "stderr":  "D:\\KIS\\runtime\\services\\identity-access.err.log"
+    },
+    {
+        "service":  "inventory-audit",
+        "pid":  22256,
+        "port":  19090,
+        "db":  "inventory_audit",
+        "url":  "http://localhost:19090",
+        "stdout":  "D:\\KIS\\runtime\\services\\inventory-audit.out.log",
+        "stderr":  "D:\\KIS\\runtime\\services\\inventory-audit.err.log"
+    },
+    {
+        "service":  "inventory-procurement",
+        "pid":  31836,
+        "port":  19091,
+        "db":  "inventory_procurement",
+        "url":  "http://localhost:19091",
+        "stdout":  "D:\\KIS\\runtime\\services\\inventory-procurement.out.log",
+        "stderr":  "D:\\KIS\\runtime\\services\\inventory-procurement.err.log"
+    },
+    {
+        "service":  "inventory-receiving",
+        "pid":  23740,
+        "port":  19092,
+        "db":  "inventory_receiving",
+        "url":  "http://localhost:19092",
+        "stdout":  "D:\\KIS\\runtime\\services\\inventory-receiving.out.log",
+        "stderr":  "D:\\KIS\\runtime\\services\\inventory-receiving.err.log"
+    },
+    {
+        "service":  "inventory-stock",
+        "pid":  31228,
+        "port":  19093,
+        "db":  "inventory_stock",
+        "url":  "http://localhost:19093",
+        "stdout":  "D:\\KIS\\runtime\\services\\inventory-stock.out.log",
+        "stderr":  "D:\\KIS\\runtime\\services\\inventory-stock.err.log"
+    },
+    {
+        "service":  "masterdata-catalog",
+        "pid":  33288,
+        "port":  19094,
+        "db":  "masterdata_catalog",
+        "url":  "http://localhost:19094",
+        "stdout":  "D:\\KIS\\runtime\\services\\masterdata-catalog.out.log",
+        "stderr":  "D:\\KIS\\runtime\\services\\masterdata-catalog.err.log"
+    },
+    {
+        "service":  "notification",
+        "pid":  22172,
+        "port":  19095,
+        "db":  "notification",
+        "url":  "http://localhost:19095",
+        "stdout":  "D:\\KIS\\runtime\\services\\notification.out.log",
+        "stderr":  "D:\\KIS\\runtime\\services\\notification.err.log"
+    },
+    {
+        "service":  "pricing",
+        "pid":  20296,
+        "port":  19096,
+        "db":  "pricing",
+        "url":  "http://localhost:19096",
+        "stdout":  "D:\\KIS\\runtime\\services\\pricing.out.log",
+        "stderr":  "D:\\KIS\\runtime\\services\\pricing.err.log"
+    },
+    {
+        "service":  "reporting-bi",
+        "pid":  31024,
+        "port":  19097,
+        "db":  "reporting_bi",
+        "url":  "http://localhost:19097",
+        "stdout":  "D:\\KIS\\runtime\\services\\reporting-bi.out.log",
+        "stderr":  "D:\\KIS\\runtime\\services\\reporting-bi.err.log"
+    },
+    {
+        "service":  "sales-deals",
+        "pid":  30956,
+        "port":  19098,
+        "db":  "sales_deals",
+        "url":  "http://localhost:19098",
+        "stdout":  "D:\\KIS\\runtime\\services\\sales-deals.out.log",
+        "stderr":  "D:\\KIS\\runtime\\services\\sales-deals.err.log"
+    },
+    {
+        "service":  "sales-documents",
+        "pid":  9224,
+        "port":  19099,
+        "db":  "sales_documents",
+        "url":  "http://localhost:19099",
+        "stdout":  "D:\\KIS\\runtime\\services\\sales-documents.out.log",
+        "stderr":  "D:\\KIS\\runtime\\services\\sales-documents.err.log"
+    },
+    {
+        "service":  "service-appointments",
+        "pid":  4536,
+        "port":  19100,
+        "db":  "service_appointments",
+        "url":  "http://localhost:19100",
+        "stdout":  "D:\\KIS\\runtime\\services\\service-appointments.out.log",
+        "stderr":  "D:\\KIS\\runtime\\services\\service-appointments.err.log"
+    },
+    {
+        "service":  "service-billing",
+        "pid":  4552,
+        "port":  19101,
+        "db":  "service_billing",
+        "url":  "http://localhost:19101",
+        "stdout":  "D:\\KIS\\runtime\\services\\service-billing.out.log",
+        "stderr":  "D:\\KIS\\runtime\\services\\service-billing.err.log"
+    },
+    {
+        "service":  "service-diagnostics",
+        "pid":  31716,
+        "port":  19102,
+        "db":  "service_diagnostics",
+        "url":  "http://localhost:19102",
+        "stdout":  "D:\\KIS\\runtime\\services\\service-diagnostics.out.log",
+        "stderr":  "D:\\KIS\\runtime\\services\\service-diagnostics.err.log"
+    },
+    {
+        "service":  "service-labor-catalog",
+        "pid":  3572,
+        "port":  19103,
+        "db":  "service_labor_catalog",
+        "url":  "http://localhost:19103",
+        "stdout":  "D:\\KIS\\runtime\\services\\service-labor-catalog.out.log",
+        "stderr":  "D:\\KIS\\runtime\\services\\service-labor-catalog.err.log"
+    },
+    {
+        "service":  "service-parts-usage",
+        "pid":  8376,
+        "port":  19104,
+        "db":  "service_parts_usage",
+        "url":  "http://localhost:19104",
+        "stdout":  "D:\\KIS\\runtime\\services\\service-parts-usage.out.log",
+        "stderr":  "D:\\KIS\\runtime\\services\\service-parts-usage.err.log"
+    },
+    {
+        "service":  "service-workorders",
+        "pid":  23708,
+        "port":  19105,
+        "db":  "service_workorders",
+        "url":  "http://localhost:19105",
+        "stdout":  "D:\\KIS\\runtime\\services\\service-workorders.out.log",
+        "stderr":  "D:\\KIS\\runtime\\services\\service-workorders.err.log"
+    }
+]

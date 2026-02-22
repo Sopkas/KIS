@@ -1,0 +1,13 @@
+# import config
+packagefile bytes=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b062\_pkg_.a
+packagefile errors=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b003\_pkg_.a
+packagefile fmt=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b042\_pkg_.a
+packagefile internal/byteorder=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b012\_pkg_.a
+packagefile internal/cpu=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b011\_pkg_.a
+packagefile io=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b028\_pkg_.a
+packagefile math=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b032\_pkg_.a
+packagefile math/bits=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b033\_pkg_.a
+packagefile math/rand=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b102\_pkg_.a
+packagefile strconv=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b037\_pkg_.a
+packagefile strings=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b065\_pkg_.a
+packagefile sync=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b029\_pkg_.a

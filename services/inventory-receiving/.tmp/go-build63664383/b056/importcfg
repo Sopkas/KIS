@@ -1,0 +1,11 @@
+# import config
+packagefile errors=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b003\_pkg_.a
+packagefile internal/race=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b024\_pkg_.a
+packagefile internal/syscall/windows=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b057\_pkg_.a
+packagefile io=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b028\_pkg_.a
+packagefile sync=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b029\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b031\_pkg_.a
+packagefile syscall=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b054\_pkg_.a
+packagefile time=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b049\_pkg_.a
+packagefile unicode/utf16=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b055\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b038\_pkg_.a

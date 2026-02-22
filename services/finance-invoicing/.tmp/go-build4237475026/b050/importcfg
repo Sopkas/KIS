@@ -1,0 +1,5 @@
+# import config
+packagefile internal/bisect=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b051\_pkg_.a
+packagefile internal/godebugs=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b015\_pkg_.a
+packagefile sync=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b029\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b031\_pkg_.a

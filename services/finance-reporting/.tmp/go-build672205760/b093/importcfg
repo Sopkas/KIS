@@ -1,0 +1,14 @@
+# import config
+packagefile bytes=D:\KIS\services\finance-reporting\.tmp\go-build672205760\b062\_pkg_.a
+packagefile crypto/internal/entropy=D:\KIS\services\finance-reporting\.tmp\go-build672205760\b094\_pkg_.a
+packagefile crypto/internal/fips140=D:\KIS\services\finance-reporting\.tmp\go-build672205760\b080\_pkg_.a
+packagefile crypto/internal/fips140/aes=D:\KIS\services\finance-reporting\.tmp\go-build672205760\b079\_pkg_.a
+packagefile crypto/internal/fips140/check=D:\KIS\services\finance-reporting\.tmp\go-build672205760\b083\_pkg_.a
+packagefile crypto/internal/fips140/subtle=D:\KIS\services\finance-reporting\.tmp\go-build672205760\b090\_pkg_.a
+packagefile crypto/internal/fips140deps/byteorder=D:\KIS\services\finance-reporting\.tmp\go-build672205760\b086\_pkg_.a
+packagefile crypto/internal/randutil=D:\KIS\services\finance-reporting\.tmp\go-build672205760\b096\_pkg_.a
+packagefile crypto/internal/sysrand=D:\KIS\services\finance-reporting\.tmp\go-build672205760\b095\_pkg_.a
+packagefile errors=D:\KIS\services\finance-reporting\.tmp\go-build672205760\b003\_pkg_.a
+packagefile io=D:\KIS\services\finance-reporting\.tmp\go-build672205760\b028\_pkg_.a
+packagefile math/bits=D:\KIS\services\finance-reporting\.tmp\go-build672205760\b033\_pkg_.a
+packagefile sync=D:\KIS\services\finance-reporting\.tmp\go-build672205760\b029\_pkg_.a

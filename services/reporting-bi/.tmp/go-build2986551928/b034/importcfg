@@ -1,0 +1,17 @@
+# import config
+packagefile errors=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b003\_pkg_.a
+packagefile internal/abi=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b005\_pkg_.a
+packagefile internal/bytealg=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b010\_pkg_.a
+packagefile internal/goarch=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b006\_pkg_.a
+packagefile internal/itoa=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b035\_pkg_.a
+packagefile internal/race=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b024\_pkg_.a
+packagefile internal/runtime/maps=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b021\_pkg_.a
+packagefile internal/runtime/sys=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b026\_pkg_.a
+packagefile internal/unsafeheader=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b008\_pkg_.a
+packagefile iter=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b036\_pkg_.a
+packagefile math=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b032\_pkg_.a
+packagefile runtime=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b009\_pkg_.a
+packagefile strconv=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b037\_pkg_.a
+packagefile sync=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b029\_pkg_.a
+packagefile unicode=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b039\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b038\_pkg_.a

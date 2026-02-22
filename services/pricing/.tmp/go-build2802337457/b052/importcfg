@@ -1,0 +1,6 @@
+# import config
+packagefile errors=D:\KIS\services\pricing\.tmp\go-build2802337457\b003\_pkg_.a
+packagefile internal/syscall/windows/sysdll=D:\KIS\services\pricing\.tmp\go-build2802337457\b053\_pkg_.a
+packagefile runtime=D:\KIS\services\pricing\.tmp\go-build2802337457\b009\_pkg_.a
+packagefile syscall=D:\KIS\services\pricing\.tmp\go-build2802337457\b054\_pkg_.a
+packagefile unicode/utf16=D:\KIS\services\pricing\.tmp\go-build2802337457\b055\_pkg_.a

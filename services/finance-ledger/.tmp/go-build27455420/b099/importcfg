@@ -1,0 +1,7 @@
+# import config
+packagefile errors=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b003\_pkg_.a
+packagefile hash=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b063\_pkg_.a
+packagefile internal/byteorder=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b012\_pkg_.a
+packagefile internal/cpu=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b011\_pkg_.a
+packagefile sync=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b029\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b031\_pkg_.a

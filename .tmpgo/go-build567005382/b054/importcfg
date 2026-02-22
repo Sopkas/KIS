@@ -1,0 +1,17 @@
+# import config
+packagefile errors=D:\KIS\.tmpgo\go-build567005382\b004\_pkg_.a
+packagefile internal/abi=D:\KIS\.tmpgo\go-build567005382\b006\_pkg_.a
+packagefile internal/bytealg=D:\KIS\.tmpgo\go-build567005382\b011\_pkg_.a
+packagefile internal/goarch=D:\KIS\.tmpgo\go-build567005382\b007\_pkg_.a
+packagefile internal/itoa=D:\KIS\.tmpgo\go-build567005382\b048\_pkg_.a
+packagefile internal/race=D:\KIS\.tmpgo\go-build567005382\b025\_pkg_.a
+packagefile internal/runtime/maps=D:\KIS\.tmpgo\go-build567005382\b022\_pkg_.a
+packagefile internal/runtime/sys=D:\KIS\.tmpgo\go-build567005382\b027\_pkg_.a
+packagefile internal/unsafeheader=D:\KIS\.tmpgo\go-build567005382\b009\_pkg_.a
+packagefile iter=D:\KIS\.tmpgo\go-build567005382\b040\_pkg_.a
+packagefile math=D:\KIS\.tmpgo\go-build567005382\b055\_pkg_.a
+packagefile runtime=D:\KIS\.tmpgo\go-build567005382\b010\_pkg_.a
+packagefile strconv=D:\KIS\.tmpgo\go-build567005382\b056\_pkg_.a
+packagefile sync=D:\KIS\.tmpgo\go-build567005382\b033\_pkg_.a
+packagefile unicode=D:\KIS\.tmpgo\go-build567005382\b057\_pkg_.a
+packagefile unicode/utf8=D:\KIS\.tmpgo\go-build567005382\b037\_pkg_.a

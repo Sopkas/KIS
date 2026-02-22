@@ -1,0 +1,7 @@
+# import config
+packagefile errors=D:\KIS\services\service-billing\.tmp\go-build2697063410\b003\_pkg_.a
+packagefile io=D:\KIS\services\service-billing\.tmp\go-build2697063410\b028\_pkg_.a
+packagefile math=D:\KIS\services\service-billing\.tmp\go-build2697063410\b032\_pkg_.a
+packagefile reflect=D:\KIS\services\service-billing\.tmp\go-build2697063410\b034\_pkg_.a
+packagefile slices=D:\KIS\services\service-billing\.tmp\go-build2697063410\b040\_pkg_.a
+packagefile sync=D:\KIS\services\service-billing\.tmp\go-build2697063410\b029\_pkg_.a

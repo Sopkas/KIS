@@ -1,0 +1,11 @@
+# import config
+importmap golang.org/x/text/secure/bidirule=vendor/golang.org/x/text/secure/bidirule
+importmap golang.org/x/text/unicode/bidi=vendor/golang.org/x/text/unicode/bidi
+importmap golang.org/x/text/unicode/norm=vendor/golang.org/x/text/unicode/norm
+packagefile fmt=D:\KIS\services\sales-documents\.tmp\go-build323604363\b042\_pkg_.a
+packagefile vendor/golang.org/x/text/secure/bidirule=D:\KIS\services\sales-documents\.tmp\go-build323604363\b159\_pkg_.a
+packagefile vendor/golang.org/x/text/unicode/bidi=D:\KIS\services\sales-documents\.tmp\go-build323604363\b161\_pkg_.a
+packagefile vendor/golang.org/x/text/unicode/norm=D:\KIS\services\sales-documents\.tmp\go-build323604363\b164\_pkg_.a
+packagefile math=D:\KIS\services\sales-documents\.tmp\go-build323604363\b032\_pkg_.a
+packagefile strings=D:\KIS\services\sales-documents\.tmp\go-build323604363\b065\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\sales-documents\.tmp\go-build323604363\b038\_pkg_.a

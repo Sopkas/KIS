@@ -1,0 +1,5 @@
+# import config
+packagefile crypto=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b062\_pkg_.a
+packagefile crypto/internal/boring=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b064\_pkg_.a
+packagefile crypto/internal/fips140/sha512=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b080\_pkg_.a
+packagefile hash=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b063\_pkg_.a

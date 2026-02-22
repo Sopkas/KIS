@@ -1,0 +1,13 @@
+# import config
+packagefile encoding/binary=D:\KIS\.gocache\48\48b594d3aee3f410f4f6c4a8f59a9045e44a02f0d8ab66cf8236ec84d0139e69-d
+packagefile fmt=D:\KIS\.gocache\76\7682397e85e51550dfe03761a7774528bbb6cae778ab319f1c4eaa61d21805ea-d
+packagefile github.com/nexus/kis/services/service-workorders/internal/transport/http=D:\KIS\.tmpgo\go-build2873067396\b060\_pkg_.a
+packagefile io=D:\KIS\.gocache\36\36bade4f40d1a31e3ce34a9b39fa37c841747439a318e81d8849611abae7a178-d
+packagefile log=D:\KIS\.gocache\f1\f164ff11a937ff8877ed474c5cde58badc6a43a231e2f566ffe8700c4415d5b4-d
+packagefile net=D:\KIS\.gocache\16\164519517941ad4ae5994387418f0f7b5b7cf37aa2fe4147031a4f568e13a203-d
+packagefile net/http=D:\KIS\.gocache\90\90a7c1f510c0bb3c07077cdf50c4a36e841f6f60585e9fe9f2150fa6beb5ba41-d
+packagefile net/url=D:\KIS\.gocache\4a\4a66492a18347623f6ff998c8076428ac1556b5119ee3aa166a3d7869261d422-d
+packagefile os=D:\KIS\.gocache\30\303c2b6895c4c4ff9756249a702d8c9f8777ecb624d7be2ee184881914d2e57b-d
+packagefile strings=D:\KIS\.gocache\a0\a019e9bc6099d3baa5ec1ae2b3d5d478e273ea19cab579d698b714eace587304-d
+packagefile time=D:\KIS\.gocache\92\92f8435f3c80149dd1ff5770c45d98d787008c2d138fb02c713b7b45d2b86fa8-d
+packagefile runtime=D:\KIS\.gocache\29\291f26a67aec2f67398ab6d639ca48ac5fbeb5b49d2cb185931d24ddbc0d774a-d

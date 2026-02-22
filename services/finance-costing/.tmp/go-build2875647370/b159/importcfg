@@ -1,0 +1,7 @@
+# import config
+importmap golang.org/x/text/transform=vendor/golang.org/x/text/transform
+importmap golang.org/x/text/unicode/bidi=vendor/golang.org/x/text/unicode/bidi
+packagefile errors=D:\KIS\services\finance-costing\.tmp\go-build2875647370\b003\_pkg_.a
+packagefile vendor/golang.org/x/text/transform=D:\KIS\services\finance-costing\.tmp\go-build2875647370\b160\_pkg_.a
+packagefile vendor/golang.org/x/text/unicode/bidi=D:\KIS\services\finance-costing\.tmp\go-build2875647370\b161\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\finance-costing\.tmp\go-build2875647370\b038\_pkg_.a

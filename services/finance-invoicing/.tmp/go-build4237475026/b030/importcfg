@@ -1,0 +1,5 @@
+# import config
+packagefile internal/abi=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b005\_pkg_.a
+packagefile internal/goarch=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b006\_pkg_.a
+packagefile internal/race=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b024\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b031\_pkg_.a

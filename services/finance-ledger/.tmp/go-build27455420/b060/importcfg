@@ -1,0 +1,11 @@
+# import config
+packagefile crypto/sha256=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b061\_pkg_.a
+packagefile encoding/hex=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b090\_pkg_.a
+packagefile encoding/json=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b091\_pkg_.a
+packagefile fmt=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b042\_pkg_.a
+packagefile math=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b032\_pkg_.a
+packagefile net/http=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b094\_pkg_.a
+packagefile sort=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b098\_pkg_.a
+packagefile strings=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b070\_pkg_.a
+packagefile sync=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b029\_pkg_.a
+packagefile time=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b049\_pkg_.a

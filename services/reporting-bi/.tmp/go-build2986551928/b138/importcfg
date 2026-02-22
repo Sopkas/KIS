@@ -1,0 +1,18 @@
+# import config
+packagefile crypto=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b077\_pkg_.a
+packagefile crypto/internal/boring=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b076\_pkg_.a
+packagefile crypto/internal/boring/bbig=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b113\_pkg_.a
+packagefile crypto/internal/fips140/bigmod=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b115\_pkg_.a
+packagefile crypto/internal/fips140/rsa=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b139\_pkg_.a
+packagefile crypto/internal/fips140hash=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b116\_pkg_.a
+packagefile crypto/internal/fips140only=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b098\_pkg_.a
+packagefile crypto/internal/randutil=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b096\_pkg_.a
+packagefile crypto/rand=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b075\_pkg_.a
+packagefile crypto/subtle=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b099\_pkg_.a
+packagefile errors=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b003\_pkg_.a
+packagefile fmt=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b042\_pkg_.a
+packagefile hash=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b072\_pkg_.a
+packagefile internal/godebug=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b050\_pkg_.a
+packagefile io=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b028\_pkg_.a
+packagefile math=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b032\_pkg_.a
+packagefile math/big=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b101\_pkg_.a

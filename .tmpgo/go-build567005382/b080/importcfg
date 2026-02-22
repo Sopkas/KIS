@@ -1,0 +1,6 @@
+# import config
+packagefile crypto/internal/fips140deps/godebug=D:\KIS\.tmpgo\go-build567005382\b081\_pkg_.a
+packagefile errors=D:\KIS\.tmpgo\go-build567005382\b004\_pkg_.a
+packagefile io=D:\KIS\.tmpgo\go-build567005382\b032\_pkg_.a
+packagefile runtime=D:\KIS\.tmpgo\go-build567005382\b010\_pkg_.a
+packagefile strings=D:\KIS\.tmpgo\go-build567005382\b065\_pkg_.a

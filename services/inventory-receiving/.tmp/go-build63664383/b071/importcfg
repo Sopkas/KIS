@@ -1,0 +1,7 @@
+# import config
+packagefile errors=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b003\_pkg_.a
+packagefile hash=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b072\_pkg_.a
+packagefile internal/byteorder=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b012\_pkg_.a
+packagefile internal/cpu=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b011\_pkg_.a
+packagefile sync=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b029\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b031\_pkg_.a

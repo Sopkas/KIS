@@ -1,0 +1,7 @@
+# import config
+packagefile internal/abi=D:\KIS\services\identity-access\.tmp\go-build278436703\b005\_pkg_.a
+packagefile internal/stringslite=D:\KIS\services\identity-access\.tmp\go-build278436703\b027\_pkg_.a
+packagefile internal/sync=D:\KIS\services\identity-access\.tmp\go-build278436703\b030\_pkg_.a
+packagefile runtime=D:\KIS\services\identity-access\.tmp\go-build278436703\b009\_pkg_.a
+packagefile sync=D:\KIS\services\identity-access\.tmp\go-build278436703\b029\_pkg_.a
+packagefile weak=D:\KIS\services\identity-access\.tmp\go-build278436703\b157\_pkg_.a

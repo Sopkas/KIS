@@ -1,0 +1,13 @@
+# import config
+packagefile bytes=D:\KIS\services\api-gateway\.tmp\go-build327906210\b062\_pkg_.a
+packagefile crypto/internal/fips140=D:\KIS\services\api-gateway\.tmp\go-build327906210\b080\_pkg_.a
+packagefile crypto/internal/fips140/alias=D:\KIS\services\api-gateway\.tmp\go-build327906210\b082\_pkg_.a
+packagefile crypto/internal/fips140/check=D:\KIS\services\api-gateway\.tmp\go-build327906210\b083\_pkg_.a
+packagefile crypto/internal/fips140/subtle=D:\KIS\services\api-gateway\.tmp\go-build327906210\b090\_pkg_.a
+packagefile crypto/internal/fips140deps/byteorder=D:\KIS\services\api-gateway\.tmp\go-build327906210\b086\_pkg_.a
+packagefile crypto/internal/fips140deps/cpu=D:\KIS\services\api-gateway\.tmp\go-build327906210\b087\_pkg_.a
+packagefile crypto/internal/fips140deps/godebug=D:\KIS\services\api-gateway\.tmp\go-build327906210\b081\_pkg_.a
+packagefile crypto/internal/impl=D:\KIS\services\api-gateway\.tmp\go-build327906210\b088\_pkg_.a
+packagefile errors=D:\KIS\services\api-gateway\.tmp\go-build327906210\b003\_pkg_.a
+packagefile math/bits=D:\KIS\services\api-gateway\.tmp\go-build327906210\b033\_pkg_.a
+packagefile strconv=D:\KIS\services\api-gateway\.tmp\go-build327906210\b037\_pkg_.a

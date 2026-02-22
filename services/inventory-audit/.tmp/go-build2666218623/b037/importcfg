@@ -1,0 +1,7 @@
+# import config
+packagefile errors=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b003\_pkg_.a
+packagefile internal/bytealg=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b010\_pkg_.a
+packagefile internal/stringslite=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b027\_pkg_.a
+packagefile math=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b032\_pkg_.a
+packagefile math/bits=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b033\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b038\_pkg_.a

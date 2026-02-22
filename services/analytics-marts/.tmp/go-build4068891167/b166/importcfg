@@ -1,0 +1,11 @@
+# import config
+packagefile bufio=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b068\_pkg_.a
+packagefile bytes=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b062\_pkg_.a
+packagefile errors=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b004\_pkg_.a
+packagefile fmt=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b003\_pkg_.a
+packagefile io=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b043\_pkg_.a
+packagefile math=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b034\_pkg_.a
+packagefile net=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b150\_pkg_.a
+packagefile strconv=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b036\_pkg_.a
+packagefile strings=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b066\_pkg_.a
+packagefile sync=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b038\_pkg_.a

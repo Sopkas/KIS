@@ -1,0 +1,8 @@
+# import config
+importmap golang.org/x/crypto/internal/alias=vendor/golang.org/x/crypto/internal/alias
+packagefile crypto/cipher=D:\KIS\.tmpgo\go-build567005382\b078\_pkg_.a
+packagefile encoding/binary=D:\KIS\.tmpgo\go-build567005382\b101\_pkg_.a
+packagefile errors=D:\KIS\.tmpgo\go-build567005382\b004\_pkg_.a
+packagefile vendor/golang.org/x/crypto/internal/alias=D:\KIS\.tmpgo\go-build567005382\b154\_pkg_.a
+packagefile math/bits=D:\KIS\.tmpgo\go-build567005382\b041\_pkg_.a
+packagefile runtime=D:\KIS\.tmpgo\go-build567005382\b010\_pkg_.a

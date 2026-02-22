@@ -1,0 +1,9 @@
+# import config
+packagefile bufio=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b095\_pkg_.a
+packagefile compress/flate=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b097\_pkg_.a
+packagefile encoding/binary=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b002\_pkg_.a
+packagefile errors=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b003\_pkg_.a
+packagefile fmt=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b042\_pkg_.a
+packagefile hash/crc32=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b099\_pkg_.a
+packagefile io=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b028\_pkg_.a
+packagefile time=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b049\_pkg_.a

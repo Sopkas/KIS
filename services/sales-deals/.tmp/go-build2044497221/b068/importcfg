@@ -1,0 +1,9 @@
+# import config
+packagefile bufio=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b067\_pkg_.a
+packagefile compress/flate=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b069\_pkg_.a
+packagefile encoding/binary=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b002\_pkg_.a
+packagefile errors=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b003\_pkg_.a
+packagefile fmt=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b042\_pkg_.a
+packagefile hash/crc32=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b071\_pkg_.a
+packagefile io=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b028\_pkg_.a
+packagefile time=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b049\_pkg_.a

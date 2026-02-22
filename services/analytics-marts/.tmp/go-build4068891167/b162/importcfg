@@ -1,0 +1,7 @@
+# import config
+packagefile bytes=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b062\_pkg_.a
+packagefile container/list=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b074\_pkg_.a
+packagefile fmt=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b003\_pkg_.a
+packagefile log=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b163\_pkg_.a
+packagefile sort=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b071\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b037\_pkg_.a

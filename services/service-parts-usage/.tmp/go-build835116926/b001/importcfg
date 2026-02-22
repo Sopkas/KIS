@@ -1,0 +1,14 @@
+# import config
+packagefile encoding/binary=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b002\_pkg_.a
+packagefile fmt=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b042\_pkg_.a
+packagefile github.com/nexus/kis/services/service-parts-usage/internal/transport/http=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b060\_pkg_.a
+packagefile io=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b028\_pkg_.a
+packagefile log=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b162\_pkg_.a
+packagefile net=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b149\_pkg_.a
+packagefile net/http=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b066\_pkg_.a
+packagefile net/url=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b156\_pkg_.a
+packagefile os=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b044\_pkg_.a
+packagefile strconv=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b037\_pkg_.a
+packagefile strings=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b065\_pkg_.a
+packagefile time=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b049\_pkg_.a
+packagefile runtime=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b009\_pkg_.a

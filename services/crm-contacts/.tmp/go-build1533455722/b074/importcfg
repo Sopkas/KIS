@@ -1,0 +1,6 @@
+# import config
+packagefile errors=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b003\_pkg_.a
+packagefile internal/reflectlite=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b004\_pkg_.a
+packagefile sync=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b029\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b031\_pkg_.a
+packagefile time=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b049\_pkg_.a

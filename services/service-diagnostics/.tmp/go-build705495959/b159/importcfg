@@ -1,0 +1,7 @@
+# import config
+importmap golang.org/x/text/transform=vendor/golang.org/x/text/transform
+importmap golang.org/x/text/unicode/bidi=vendor/golang.org/x/text/unicode/bidi
+packagefile errors=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b003\_pkg_.a
+packagefile vendor/golang.org/x/text/transform=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b160\_pkg_.a
+packagefile vendor/golang.org/x/text/unicode/bidi=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b161\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b038\_pkg_.a

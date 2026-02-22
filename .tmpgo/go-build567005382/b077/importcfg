@@ -1,0 +1,5 @@
+# import config
+packagefile crypto=D:\KIS\.tmpgo\go-build567005382\b075\_pkg_.a
+packagefile crypto/cipher=D:\KIS\.tmpgo\go-build567005382\b078\_pkg_.a
+packagefile crypto/internal/boring/sig=D:\KIS\.tmpgo\go-build567005382\b100\_pkg_.a
+packagefile hash=D:\KIS\.tmpgo\go-build567005382\b076\_pkg_.a

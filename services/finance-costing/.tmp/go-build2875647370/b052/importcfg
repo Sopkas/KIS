@@ -1,0 +1,6 @@
+# import config
+packagefile errors=D:\KIS\services\finance-costing\.tmp\go-build2875647370\b003\_pkg_.a
+packagefile internal/syscall/windows/sysdll=D:\KIS\services\finance-costing\.tmp\go-build2875647370\b053\_pkg_.a
+packagefile runtime=D:\KIS\services\finance-costing\.tmp\go-build2875647370\b009\_pkg_.a
+packagefile syscall=D:\KIS\services\finance-costing\.tmp\go-build2875647370\b054\_pkg_.a
+packagefile unicode/utf16=D:\KIS\services\finance-costing\.tmp\go-build2875647370\b055\_pkg_.a

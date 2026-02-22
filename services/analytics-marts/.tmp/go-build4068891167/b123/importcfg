@@ -1,0 +1,9 @@
+# import config
+packagefile crypto=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b078\_pkg_.a
+packagefile crypto/internal/fips140/ed25519=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b124\_pkg_.a
+packagefile crypto/internal/fips140only=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b099\_pkg_.a
+packagefile crypto/rand=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b076\_pkg_.a
+packagefile crypto/subtle=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b100\_pkg_.a
+packagefile errors=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b004\_pkg_.a
+packagefile io=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b043\_pkg_.a
+packagefile strconv=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b036\_pkg_.a

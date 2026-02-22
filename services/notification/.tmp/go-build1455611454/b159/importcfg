@@ -1,0 +1,7 @@
+# import config
+importmap golang.org/x/net/idna=vendor/golang.org/x/net/idna
+packagefile vendor/golang.org/x/net/idna=D:\KIS\services\notification\.tmp\go-build1455611454\b160\_pkg_.a
+packagefile net=D:\KIS\services\notification\.tmp\go-build1455611454\b151\_pkg_.a
+packagefile net/textproto=D:\KIS\services\notification\.tmp\go-build1455611454\b165\_pkg_.a
+packagefile strings=D:\KIS\services\notification\.tmp\go-build1455611454\b065\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\notification\.tmp\go-build1455611454\b038\_pkg_.a

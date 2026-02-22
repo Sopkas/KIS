@@ -1,0 +1,18 @@
+# import config
+packagefile bufio=D:\KIS\.tmpgo\go-build567005382\b072\_pkg_.a
+packagefile bytes=D:\KIS\.tmpgo\go-build567005382\b059\_pkg_.a
+packagefile crypto/rand=D:\KIS\.tmpgo\go-build567005382\b122\_pkg_.a
+packagefile errors=D:\KIS\.tmpgo\go-build567005382\b004\_pkg_.a
+packagefile fmt=D:\KIS\.tmpgo\go-build567005382\b063\_pkg_.a
+packagefile internal/godebug=D:\KIS\.tmpgo\go-build567005382\b043\_pkg_.a
+packagefile io=D:\KIS\.tmpgo\go-build567005382\b032\_pkg_.a
+packagefile maps=D:\KIS\.tmpgo\go-build567005382\b168\_pkg_.a
+packagefile math=D:\KIS\.tmpgo\go-build567005382\b055\_pkg_.a
+packagefile mime=D:\KIS\.tmpgo\go-build567005382\b188\_pkg_.a
+packagefile mime/quotedprintable=D:\KIS\.tmpgo\go-build567005382\b190\_pkg_.a
+packagefile net/textproto=D:\KIS\.tmpgo\go-build567005382\b185\_pkg_.a
+packagefile os=D:\KIS\.tmpgo\go-build567005382\b003\_pkg_.a
+packagefile path/filepath=D:\KIS\.tmpgo\go-build567005382\b068\_pkg_.a
+packagefile slices=D:\KIS\.tmpgo\go-build567005382\b038\_pkg_.a
+packagefile strconv=D:\KIS\.tmpgo\go-build567005382\b056\_pkg_.a
+packagefile strings=D:\KIS\.tmpgo\go-build567005382\b065\_pkg_.a

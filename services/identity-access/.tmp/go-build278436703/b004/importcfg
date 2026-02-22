@@ -1,0 +1,5 @@
+# import config
+packagefile internal/abi=D:\KIS\services\identity-access\.tmp\go-build278436703\b005\_pkg_.a
+packagefile internal/goarch=D:\KIS\services\identity-access\.tmp\go-build278436703\b006\_pkg_.a
+packagefile internal/unsafeheader=D:\KIS\services\identity-access\.tmp\go-build278436703\b008\_pkg_.a
+packagefile runtime=D:\KIS\services\identity-access\.tmp\go-build278436703\b009\_pkg_.a

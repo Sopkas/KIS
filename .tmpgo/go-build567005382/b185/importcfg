@@ -1,0 +1,11 @@
+# import config
+packagefile bufio=D:\KIS\.tmpgo\go-build567005382\b072\_pkg_.a
+packagefile bytes=D:\KIS\.tmpgo\go-build567005382\b059\_pkg_.a
+packagefile errors=D:\KIS\.tmpgo\go-build567005382\b004\_pkg_.a
+packagefile fmt=D:\KIS\.tmpgo\go-build567005382\b063\_pkg_.a
+packagefile io=D:\KIS\.tmpgo\go-build567005382\b032\_pkg_.a
+packagefile math=D:\KIS\.tmpgo\go-build567005382\b055\_pkg_.a
+packagefile net=D:\KIS\.tmpgo\go-build567005382\b169\_pkg_.a
+packagefile strconv=D:\KIS\.tmpgo\go-build567005382\b056\_pkg_.a
+packagefile strings=D:\KIS\.tmpgo\go-build567005382\b065\_pkg_.a
+packagefile sync=D:\KIS\.tmpgo\go-build567005382\b033\_pkg_.a

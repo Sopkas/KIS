@@ -1,0 +1,17 @@
+# import config
+packagefile errors=D:\KIS\services\pricing\.tmp\go-build2802337457\b003\_pkg_.a
+packagefile internal/abi=D:\KIS\services\pricing\.tmp\go-build2802337457\b005\_pkg_.a
+packagefile internal/bytealg=D:\KIS\services\pricing\.tmp\go-build2802337457\b010\_pkg_.a
+packagefile internal/goarch=D:\KIS\services\pricing\.tmp\go-build2802337457\b006\_pkg_.a
+packagefile internal/itoa=D:\KIS\services\pricing\.tmp\go-build2802337457\b035\_pkg_.a
+packagefile internal/race=D:\KIS\services\pricing\.tmp\go-build2802337457\b024\_pkg_.a
+packagefile internal/runtime/maps=D:\KIS\services\pricing\.tmp\go-build2802337457\b021\_pkg_.a
+packagefile internal/runtime/sys=D:\KIS\services\pricing\.tmp\go-build2802337457\b026\_pkg_.a
+packagefile internal/unsafeheader=D:\KIS\services\pricing\.tmp\go-build2802337457\b008\_pkg_.a
+packagefile iter=D:\KIS\services\pricing\.tmp\go-build2802337457\b036\_pkg_.a
+packagefile math=D:\KIS\services\pricing\.tmp\go-build2802337457\b032\_pkg_.a
+packagefile runtime=D:\KIS\services\pricing\.tmp\go-build2802337457\b009\_pkg_.a
+packagefile strconv=D:\KIS\services\pricing\.tmp\go-build2802337457\b037\_pkg_.a
+packagefile sync=D:\KIS\services\pricing\.tmp\go-build2802337457\b029\_pkg_.a
+packagefile unicode=D:\KIS\services\pricing\.tmp\go-build2802337457\b039\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\pricing\.tmp\go-build2802337457\b038\_pkg_.a

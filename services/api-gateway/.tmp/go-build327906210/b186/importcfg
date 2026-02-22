@@ -1,0 +1,7 @@
+# import config
+packagefile os=D:\KIS\services\api-gateway\.tmp\go-build327906210\b044\_pkg_.a
+packagefile reflect=D:\KIS\services\api-gateway\.tmp\go-build327906210\b034\_pkg_.a
+packagefile testing=D:\KIS\services\api-gateway\.tmp\go-build327906210\b182\_pkg_.a
+packagefile testing/internal/testdeps=D:\KIS\services\api-gateway\.tmp\go-build327906210\b188\_pkg_.a
+packagefile runtime=D:\KIS\services\api-gateway\.tmp\go-build327906210\b009\_pkg_.a
+packagefile github.com/nexus/kis/services/api-gateway/internal/transport/http=D:\KIS\services\api-gateway\.tmp\go-build327906210\b178\_pkg_.a

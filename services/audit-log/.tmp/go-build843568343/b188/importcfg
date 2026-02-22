@@ -1,0 +1,14 @@
+# import config
+packagefile bufio=D:\KIS\services\audit-log\.tmp\go-build843568343\b097\_pkg_.a
+packagefile context=D:\KIS\services\audit-log\.tmp\go-build843568343\b103\_pkg_.a
+packagefile internal/fuzz=D:\KIS\services\audit-log\.tmp\go-build843568343\b189\_pkg_.a
+packagefile internal/testlog=D:\KIS\services\audit-log\.tmp\go-build843568343\b059\_pkg_.a
+packagefile io=D:\KIS\services\audit-log\.tmp\go-build843568343\b028\_pkg_.a
+packagefile os=D:\KIS\services\audit-log\.tmp\go-build843568343\b044\_pkg_.a
+packagefile os/signal=D:\KIS\services\audit-log\.tmp\go-build843568343\b196\_pkg_.a
+packagefile reflect=D:\KIS\services\audit-log\.tmp\go-build843568343\b034\_pkg_.a
+packagefile regexp=D:\KIS\services\audit-log\.tmp\go-build843568343\b197\_pkg_.a
+packagefile runtime/pprof=D:\KIS\services\audit-log\.tmp\go-build843568343\b199\_pkg_.a
+packagefile strings=D:\KIS\services\audit-log\.tmp\go-build843568343\b070\_pkg_.a
+packagefile sync=D:\KIS\services\audit-log\.tmp\go-build843568343\b029\_pkg_.a
+packagefile time=D:\KIS\services\audit-log\.tmp\go-build843568343\b049\_pkg_.a

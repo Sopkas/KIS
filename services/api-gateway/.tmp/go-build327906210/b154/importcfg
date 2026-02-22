@@ -1,0 +1,7 @@
+# import config
+packagefile internal/abi=D:\KIS\services\api-gateway\.tmp\go-build327906210\b005\_pkg_.a
+packagefile internal/stringslite=D:\KIS\services\api-gateway\.tmp\go-build327906210\b027\_pkg_.a
+packagefile internal/sync=D:\KIS\services\api-gateway\.tmp\go-build327906210\b030\_pkg_.a
+packagefile runtime=D:\KIS\services\api-gateway\.tmp\go-build327906210\b009\_pkg_.a
+packagefile sync=D:\KIS\services\api-gateway\.tmp\go-build327906210\b029\_pkg_.a
+packagefile weak=D:\KIS\services\api-gateway\.tmp\go-build327906210\b155\_pkg_.a

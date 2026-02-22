@@ -1,0 +1,24 @@
+# import config
+importmap golang.org/x/net/dns/dnsmessage=vendor/golang.org/x/net/dns/dnsmessage
+packagefile cmp=D:\KIS\services\notification\.tmp\go-build1455611454\b041\_pkg_.a
+packagefile context=D:\KIS\services\notification\.tmp\go-build1455611454\b076\_pkg_.a
+packagefile errors=D:\KIS\services\notification\.tmp\go-build1455611454\b003\_pkg_.a
+packagefile vendor/golang.org/x/net/dns/dnsmessage=D:\KIS\services\notification\.tmp\go-build1455611454\b152\_pkg_.a
+packagefile internal/bytealg=D:\KIS\services\notification\.tmp\go-build1455611454\b010\_pkg_.a
+packagefile internal/godebug=D:\KIS\services\notification\.tmp\go-build1455611454\b050\_pkg_.a
+packagefile internal/itoa=D:\KIS\services\notification\.tmp\go-build1455611454\b035\_pkg_.a
+packagefile internal/nettrace=D:\KIS\services\notification\.tmp\go-build1455611454\b153\_pkg_.a
+packagefile internal/poll=D:\KIS\services\notification\.tmp\go-build1455611454\b056\_pkg_.a
+packagefile internal/singleflight=D:\KIS\services\notification\.tmp\go-build1455611454\b154\_pkg_.a
+packagefile internal/stringslite=D:\KIS\services\notification\.tmp\go-build1455611454\b027\_pkg_.a
+packagefile internal/syscall/windows=D:\KIS\services\notification\.tmp\go-build1455611454\b057\_pkg_.a
+packagefile io=D:\KIS\services\notification\.tmp\go-build1455611454\b028\_pkg_.a
+packagefile io/fs=D:\KIS\services\notification\.tmp\go-build1455611454\b046\_pkg_.a
+packagefile net/netip=D:\KIS\services\notification\.tmp\go-build1455611454\b155\_pkg_.a
+packagefile os=D:\KIS\services\notification\.tmp\go-build1455611454\b044\_pkg_.a
+packagefile runtime=D:\KIS\services\notification\.tmp\go-build1455611454\b009\_pkg_.a
+packagefile slices=D:\KIS\services\notification\.tmp\go-build1455611454\b040\_pkg_.a
+packagefile sync=D:\KIS\services\notification\.tmp\go-build1455611454\b029\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\notification\.tmp\go-build1455611454\b031\_pkg_.a
+packagefile syscall=D:\KIS\services\notification\.tmp\go-build1455611454\b054\_pkg_.a
+packagefile time=D:\KIS\services\notification\.tmp\go-build1455611454\b049\_pkg_.a

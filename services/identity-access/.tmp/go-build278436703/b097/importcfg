@@ -1,0 +1,6 @@
+# import config
+packagefile internal/syscall/windows=D:\KIS\services\identity-access\.tmp\go-build278436703\b057\_pkg_.a
+packagefile os=D:\KIS\services\identity-access\.tmp\go-build278436703\b044\_pkg_.a
+packagefile sync=D:\KIS\services\identity-access\.tmp\go-build278436703\b029\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\identity-access\.tmp\go-build278436703\b031\_pkg_.a
+packagefile time=D:\KIS\services\identity-access\.tmp\go-build278436703\b049\_pkg_.a

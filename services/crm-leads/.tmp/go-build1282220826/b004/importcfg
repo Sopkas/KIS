@@ -1,0 +1,5 @@
+# import config
+packagefile internal/abi=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b005\_pkg_.a
+packagefile internal/goarch=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b006\_pkg_.a
+packagefile internal/unsafeheader=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b008\_pkg_.a
+packagefile runtime=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b009\_pkg_.a

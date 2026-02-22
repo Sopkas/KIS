@@ -1,0 +1,5 @@
+# import config
+packagefile internal/abi=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b005\_pkg_.a
+packagefile internal/goarch=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b006\_pkg_.a
+packagefile internal/race=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b024\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b031\_pkg_.a

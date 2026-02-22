@@ -1,0 +1,16 @@
+# import config
+packagefile encoding/json=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b061\_pkg_.a
+packagefile fmt=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b003\_pkg_.a
+packagefile net/http=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b067\_pkg_.a
+packagefile net/http/httptest=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b176\_pkg_.a
+packagefile strings=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b066\_pkg_.a
+packagefile testing=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b179\_pkg_.a
+packagefile encoding/json=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b061\_pkg_.a
+packagefile fmt=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b003\_pkg_.a
+packagefile math=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b034\_pkg_.a
+packagefile net/http=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b067\_pkg_.a
+packagefile sort=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b071\_pkg_.a
+packagefile strings=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b066\_pkg_.a
+packagefile sync=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b038\_pkg_.a
+packagefile time=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b049\_pkg_.a
+packagefile github.com/nexus/kis/services/analytics-marts/internal/transport/http=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b183\_pkg_.a

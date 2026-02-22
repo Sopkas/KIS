@@ -1,0 +1,10 @@
+# import config
+packagefile cmp=D:\KIS\services\pricing\.tmp\go-build2802337457\b041\_pkg_.a
+packagefile errors=D:\KIS\services\pricing\.tmp\go-build2802337457\b003\_pkg_.a
+packagefile internal/bytealg=D:\KIS\services\pricing\.tmp\go-build2802337457\b010\_pkg_.a
+packagefile internal/byteorder=D:\KIS\services\pricing\.tmp\go-build2802337457\b012\_pkg_.a
+packagefile internal/itoa=D:\KIS\services\pricing\.tmp\go-build2802337457\b035\_pkg_.a
+packagefile math=D:\KIS\services\pricing\.tmp\go-build2802337457\b032\_pkg_.a
+packagefile math/bits=D:\KIS\services\pricing\.tmp\go-build2802337457\b033\_pkg_.a
+packagefile strconv=D:\KIS\services\pricing\.tmp\go-build2802337457\b037\_pkg_.a
+packagefile unique=D:\KIS\services\pricing\.tmp\go-build2802337457\b154\_pkg_.a

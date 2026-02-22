@@ -1,0 +1,13 @@
+# import config
+packagefile bytes=D:\KIS\services\audit-log\.tmp\go-build843568343\b066\_pkg_.a
+packagefile errors=D:\KIS\services\audit-log\.tmp\go-build843568343\b003\_pkg_.a
+packagefile fmt=D:\KIS\services\audit-log\.tmp\go-build843568343\b042\_pkg_.a
+packagefile go/ast=D:\KIS\services\audit-log\.tmp\go-build843568343\b190\_pkg_.a
+packagefile go/build/constraint=D:\KIS\services\audit-log\.tmp\go-build843568343\b194\_pkg_.a
+packagefile go/scanner=D:\KIS\services\audit-log\.tmp\go-build843568343\b191\_pkg_.a
+packagefile go/token=D:\KIS\services\audit-log\.tmp\go-build843568343\b192\_pkg_.a
+packagefile io=D:\KIS\services\audit-log\.tmp\go-build843568343\b028\_pkg_.a
+packagefile io/fs=D:\KIS\services\audit-log\.tmp\go-build843568343\b046\_pkg_.a
+packagefile os=D:\KIS\services\audit-log\.tmp\go-build843568343\b044\_pkg_.a
+packagefile path/filepath=D:\KIS\services\audit-log\.tmp\go-build843568343\b171\_pkg_.a
+packagefile strings=D:\KIS\services\audit-log\.tmp\go-build843568343\b070\_pkg_.a

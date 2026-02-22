@@ -1,0 +1,11 @@
+# import config
+packagefile errors=D:\KIS\.tmpgo\go-build567005382\b004\_pkg_.a
+packagefile internal/race=D:\KIS\.tmpgo\go-build567005382\b025\_pkg_.a
+packagefile internal/syscall/windows=D:\KIS\.tmpgo\go-build567005382\b051\_pkg_.a
+packagefile io=D:\KIS\.tmpgo\go-build567005382\b032\_pkg_.a
+packagefile sync=D:\KIS\.tmpgo\go-build567005382\b033\_pkg_.a
+packagefile sync/atomic=D:\KIS\.tmpgo\go-build567005382\b035\_pkg_.a
+packagefile syscall=D:\KIS\.tmpgo\go-build567005382\b047\_pkg_.a
+packagefile time=D:\KIS\.tmpgo\go-build567005382\b042\_pkg_.a
+packagefile unicode/utf16=D:\KIS\.tmpgo\go-build567005382\b049\_pkg_.a
+packagefile unicode/utf8=D:\KIS\.tmpgo\go-build567005382\b037\_pkg_.a

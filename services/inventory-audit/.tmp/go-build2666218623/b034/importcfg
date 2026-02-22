@@ -1,0 +1,17 @@
+# import config
+packagefile errors=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b003\_pkg_.a
+packagefile internal/abi=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b005\_pkg_.a
+packagefile internal/bytealg=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b010\_pkg_.a
+packagefile internal/goarch=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b006\_pkg_.a
+packagefile internal/itoa=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b035\_pkg_.a
+packagefile internal/race=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b024\_pkg_.a
+packagefile internal/runtime/maps=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b021\_pkg_.a
+packagefile internal/runtime/sys=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b026\_pkg_.a
+packagefile internal/unsafeheader=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b008\_pkg_.a
+packagefile iter=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b036\_pkg_.a
+packagefile math=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b032\_pkg_.a
+packagefile runtime=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b009\_pkg_.a
+packagefile strconv=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b037\_pkg_.a
+packagefile sync=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b029\_pkg_.a
+packagefile unicode=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b039\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\inventory-audit\.tmp\go-build2666218623\b038\_pkg_.a

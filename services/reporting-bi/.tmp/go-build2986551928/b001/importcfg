@@ -1,0 +1,14 @@
+# import config
+packagefile encoding/binary=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b002\_pkg_.a
+packagefile fmt=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b042\_pkg_.a
+packagefile github.com/nexus/kis/services/reporting-bi/internal/transport/http=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b060\_pkg_.a
+packagefile io=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b028\_pkg_.a
+packagefile log=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b162\_pkg_.a
+packagefile net=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b149\_pkg_.a
+packagefile net/http=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b066\_pkg_.a
+packagefile net/url=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b156\_pkg_.a
+packagefile os=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b044\_pkg_.a
+packagefile strconv=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b037\_pkg_.a
+packagefile strings=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b065\_pkg_.a
+packagefile time=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b049\_pkg_.a
+packagefile runtime=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b009\_pkg_.a

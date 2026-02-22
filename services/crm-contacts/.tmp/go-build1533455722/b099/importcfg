@@ -1,0 +1,4 @@
+# import config
+packagefile crypto/internal/fips140/subtle=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b090\_pkg_.a
+packagefile internal/runtime/sys=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b026\_pkg_.a
+packagefile runtime=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b009\_pkg_.a

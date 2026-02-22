@@ -1,0 +1,9 @@
+# import config
+packagefile crypto/internal/fips140/check=D:\KIS\services\finance-reporting\.tmp\go-build672205760\b083\_pkg_.a
+packagefile crypto/internal/fips140/nistec/fiat=D:\KIS\services\finance-reporting\.tmp\go-build672205760\b109\_pkg_.a
+packagefile crypto/internal/fips140/subtle=D:\KIS\services\finance-reporting\.tmp\go-build672205760\b090\_pkg_.a
+packagefile crypto/internal/fips140deps/byteorder=D:\KIS\services\finance-reporting\.tmp\go-build672205760\b086\_pkg_.a
+packagefile errors=D:\KIS\services\finance-reporting\.tmp\go-build672205760\b003\_pkg_.a
+packagefile math/bits=D:\KIS\services\finance-reporting\.tmp\go-build672205760\b033\_pkg_.a
+packagefile runtime=D:\KIS\services\finance-reporting\.tmp\go-build672205760\b009\_pkg_.a
+packagefile sync=D:\KIS\services\finance-reporting\.tmp\go-build672205760\b029\_pkg_.a

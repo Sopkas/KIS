@@ -1,0 +1,9 @@
+# import config
+packagefile fmt=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b042\_pkg_.a
+packagefile io=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b028\_pkg_.a
+packagefile log/internal=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b163\_pkg_.a
+packagefile os=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b044\_pkg_.a
+packagefile runtime=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b009\_pkg_.a
+packagefile sync=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b029\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b031\_pkg_.a
+packagefile time=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b049\_pkg_.a

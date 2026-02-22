@@ -1,0 +1,18 @@
+# import config
+packagefile internal/abi=D:\KIS\services\sales-documents\.tmp\go-build323604363\b005\_pkg_.a
+packagefile internal/bytealg=D:\KIS\services\sales-documents\.tmp\go-build323604363\b010\_pkg_.a
+packagefile internal/byteorder=D:\KIS\services\sales-documents\.tmp\go-build323604363\b012\_pkg_.a
+packagefile internal/chacha8rand=D:\KIS\services\sales-documents\.tmp\go-build323604363\b013\_pkg_.a
+packagefile internal/coverage/rtcov=D:\KIS\services\sales-documents\.tmp\go-build323604363\b014\_pkg_.a
+packagefile internal/cpu=D:\KIS\services\sales-documents\.tmp\go-build323604363\b011\_pkg_.a
+packagefile internal/goarch=D:\KIS\services\sales-documents\.tmp\go-build323604363\b006\_pkg_.a
+packagefile internal/godebugs=D:\KIS\services\sales-documents\.tmp\go-build323604363\b015\_pkg_.a
+packagefile internal/goexperiment=D:\KIS\services\sales-documents\.tmp\go-build323604363\b016\_pkg_.a
+packagefile internal/goos=D:\KIS\services\sales-documents\.tmp\go-build323604363\b017\_pkg_.a
+packagefile internal/profilerecord=D:\KIS\services\sales-documents\.tmp\go-build323604363\b018\_pkg_.a
+packagefile internal/runtime/atomic=D:\KIS\services\sales-documents\.tmp\go-build323604363\b019\_pkg_.a
+packagefile internal/runtime/exithook=D:\KIS\services\sales-documents\.tmp\go-build323604363\b020\_pkg_.a
+packagefile internal/runtime/maps=D:\KIS\services\sales-documents\.tmp\go-build323604363\b021\_pkg_.a
+packagefile internal/runtime/math=D:\KIS\services\sales-documents\.tmp\go-build323604363\b025\_pkg_.a
+packagefile internal/runtime/sys=D:\KIS\services\sales-documents\.tmp\go-build323604363\b026\_pkg_.a
+packagefile internal/stringslite=D:\KIS\services\sales-documents\.tmp\go-build323604363\b027\_pkg_.a

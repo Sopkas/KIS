@@ -1,0 +1,18 @@
+# import config
+packagefile bufio=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b067\_pkg_.a
+packagefile bytes=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b062\_pkg_.a
+packagefile crypto/rand=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b075\_pkg_.a
+packagefile errors=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b003\_pkg_.a
+packagefile fmt=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b042\_pkg_.a
+packagefile internal/godebug=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b050\_pkg_.a
+packagefile io=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b028\_pkg_.a
+packagefile maps=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b148\_pkg_.a
+packagefile math=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b032\_pkg_.a
+packagefile mime=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b168\_pkg_.a
+packagefile mime/quotedprintable=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b170\_pkg_.a
+packagefile net/textproto=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b165\_pkg_.a
+packagefile os=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b044\_pkg_.a
+packagefile path/filepath=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b171\_pkg_.a
+packagefile slices=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b040\_pkg_.a
+packagefile strconv=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b037\_pkg_.a
+packagefile strings=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b065\_pkg_.a

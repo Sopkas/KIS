@@ -1,0 +1,7 @@
+# import config
+packagefile errors=D:\KIS\services\identity-access\.tmp\go-build278436703\b003\_pkg_.a
+packagefile hash=D:\KIS\services\identity-access\.tmp\go-build278436703\b074\_pkg_.a
+packagefile internal/byteorder=D:\KIS\services\identity-access\.tmp\go-build278436703\b012\_pkg_.a
+packagefile internal/cpu=D:\KIS\services\identity-access\.tmp\go-build278436703\b011\_pkg_.a
+packagefile sync=D:\KIS\services\identity-access\.tmp\go-build278436703\b029\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\identity-access\.tmp\go-build278436703\b031\_pkg_.a

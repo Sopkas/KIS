@@ -1,0 +1,6 @@
+# import config
+packagefile errors=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b003\_pkg_.a
+packagefile internal/byteorder=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b012\_pkg_.a
+packagefile internal/chacha8rand=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b013\_pkg_.a
+packagefile math=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b032\_pkg_.a
+packagefile math/bits=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b033\_pkg_.a

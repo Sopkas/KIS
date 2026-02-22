@@ -1,0 +1,6 @@
+# import config
+packagefile internal/syscall/windows=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b057\_pkg_.a
+packagefile os=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b044\_pkg_.a
+packagefile sync=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b029\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b031\_pkg_.a
+packagefile time=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b049\_pkg_.a

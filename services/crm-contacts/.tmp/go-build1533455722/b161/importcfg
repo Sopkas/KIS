@@ -1,0 +1,7 @@
+# import config
+packagefile bytes=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b062\_pkg_.a
+packagefile container/list=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b073\_pkg_.a
+packagefile fmt=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b042\_pkg_.a
+packagefile log=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b162\_pkg_.a
+packagefile sort=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b070\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b038\_pkg_.a

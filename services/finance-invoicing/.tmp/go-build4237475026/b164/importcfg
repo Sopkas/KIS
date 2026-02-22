@@ -1,0 +1,8 @@
+# import config
+importmap golang.org/x/text/transform=vendor/golang.org/x/text/transform
+packagefile encoding/binary=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b002\_pkg_.a
+packagefile fmt=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b042\_pkg_.a
+packagefile vendor/golang.org/x/text/transform=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b160\_pkg_.a
+packagefile io=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b028\_pkg_.a
+packagefile sync=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b029\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b038\_pkg_.a

@@ -1,0 +1,6 @@
+# import config
+packagefile errors=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b003\_pkg_.a
+packagefile internal/syscall/windows/sysdll=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b053\_pkg_.a
+packagefile runtime=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b009\_pkg_.a
+packagefile sync=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b029\_pkg_.a
+packagefile syscall=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b054\_pkg_.a

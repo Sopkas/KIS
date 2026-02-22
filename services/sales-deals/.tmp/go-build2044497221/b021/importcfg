@@ -1,0 +1,8 @@
+# import config
+packagefile internal/abi=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b005\_pkg_.a
+packagefile internal/asan=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b022\_pkg_.a
+packagefile internal/goarch=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b006\_pkg_.a
+packagefile internal/msan=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b023\_pkg_.a
+packagefile internal/race=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b024\_pkg_.a
+packagefile internal/runtime/math=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b025\_pkg_.a
+packagefile internal/runtime/sys=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b026\_pkg_.a

@@ -1,0 +1,9 @@
+# import config
+packagefile crypto=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b077\_pkg_.a
+packagefile crypto/internal/boring=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b076\_pkg_.a
+packagefile crypto/internal/fips140only=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b098\_pkg_.a
+packagefile errors=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b003\_pkg_.a
+packagefile hash=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b072\_pkg_.a
+packagefile internal/byteorder=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b012\_pkg_.a
+packagefile internal/cpu=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b011\_pkg_.a
+packagefile math/bits=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b033\_pkg_.a

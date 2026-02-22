@@ -1,0 +1,10 @@
+# import config
+packagefile crypto/internal/boring=D:\KIS\services\service-appointments\.tmp\go-build3758311467\b076\_pkg_.a
+packagefile crypto/internal/fips140=D:\KIS\services\service-appointments\.tmp\go-build3758311467\b080\_pkg_.a
+packagefile crypto/internal/fips140/drbg=D:\KIS\services\service-appointments\.tmp\go-build3758311467\b093\_pkg_.a
+packagefile crypto/internal/fips140only=D:\KIS\services\service-appointments\.tmp\go-build3758311467\b098\_pkg_.a
+packagefile crypto/internal/randutil=D:\KIS\services\service-appointments\.tmp\go-build3758311467\b096\_pkg_.a
+packagefile crypto/internal/sysrand=D:\KIS\services\service-appointments\.tmp\go-build3758311467\b095\_pkg_.a
+packagefile errors=D:\KIS\services\service-appointments\.tmp\go-build3758311467\b003\_pkg_.a
+packagefile io=D:\KIS\services\service-appointments\.tmp\go-build3758311467\b028\_pkg_.a
+packagefile math/big=D:\KIS\services\service-appointments\.tmp\go-build3758311467\b101\_pkg_.a

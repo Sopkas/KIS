@@ -1,0 +1,18 @@
+# import config
+packagefile crypto=D:\KIS\.tmpgo\go-build567005382\b075\_pkg_.a
+packagefile crypto/internal/boring=D:\KIS\.tmpgo\go-build567005382\b077\_pkg_.a
+packagefile crypto/internal/boring/bbig=D:\KIS\.tmpgo\go-build567005382\b134\_pkg_.a
+packagefile crypto/internal/fips140/bigmod=D:\KIS\.tmpgo\go-build567005382\b136\_pkg_.a
+packagefile crypto/internal/fips140/rsa=D:\KIS\.tmpgo\go-build567005382\b160\_pkg_.a
+packagefile crypto/internal/fips140hash=D:\KIS\.tmpgo\go-build567005382\b137\_pkg_.a
+packagefile crypto/internal/fips140only=D:\KIS\.tmpgo\go-build567005382\b098\_pkg_.a
+packagefile crypto/internal/randutil=D:\KIS\.tmpgo\go-build567005382\b096\_pkg_.a
+packagefile crypto/rand=D:\KIS\.tmpgo\go-build567005382\b122\_pkg_.a
+packagefile crypto/subtle=D:\KIS\.tmpgo\go-build567005382\b099\_pkg_.a
+packagefile errors=D:\KIS\.tmpgo\go-build567005382\b004\_pkg_.a
+packagefile fmt=D:\KIS\.tmpgo\go-build567005382\b063\_pkg_.a
+packagefile hash=D:\KIS\.tmpgo\go-build567005382\b076\_pkg_.a
+packagefile internal/godebug=D:\KIS\.tmpgo\go-build567005382\b043\_pkg_.a
+packagefile io=D:\KIS\.tmpgo\go-build567005382\b032\_pkg_.a
+packagefile math=D:\KIS\.tmpgo\go-build567005382\b055\_pkg_.a
+packagefile math/big=D:\KIS\.tmpgo\go-build567005382\b123\_pkg_.a

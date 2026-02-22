@@ -1,0 +1,11 @@
+# import config
+packagefile bufio=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b067\_pkg_.a
+packagefile bytes=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b062\_pkg_.a
+packagefile errors=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b003\_pkg_.a
+packagefile fmt=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b042\_pkg_.a
+packagefile io=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b028\_pkg_.a
+packagefile math=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b032\_pkg_.a
+packagefile net=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b149\_pkg_.a
+packagefile strconv=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b037\_pkg_.a
+packagefile strings=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b065\_pkg_.a
+packagefile sync=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b029\_pkg_.a

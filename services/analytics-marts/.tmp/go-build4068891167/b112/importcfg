@@ -1,0 +1,20 @@
+# import config
+importmap golang.org/x/crypto/cryptobyte=vendor/golang.org/x/crypto/cryptobyte
+importmap golang.org/x/crypto/cryptobyte/asn1=vendor/golang.org/x/crypto/cryptobyte/asn1
+packagefile crypto=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b078\_pkg_.a
+packagefile crypto/ecdh=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b107\_pkg_.a
+packagefile crypto/elliptic=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b113\_pkg_.a
+packagefile crypto/internal/boring=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b077\_pkg_.a
+packagefile crypto/internal/boring/bbig=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b114\_pkg_.a
+packagefile crypto/internal/fips140/ecdsa=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b115\_pkg_.a
+packagefile crypto/internal/fips140hash=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b117\_pkg_.a
+packagefile crypto/internal/fips140only=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b099\_pkg_.a
+packagefile crypto/internal/randutil=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b097\_pkg_.a
+packagefile crypto/sha512=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b119\_pkg_.a
+packagefile crypto/subtle=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b100\_pkg_.a
+packagefile errors=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b004\_pkg_.a
+packagefile vendor/golang.org/x/crypto/cryptobyte=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b120\_pkg_.a
+packagefile vendor/golang.org/x/crypto/cryptobyte/asn1=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b122\_pkg_.a
+packagefile io=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b043\_pkg_.a
+packagefile math/big=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b102\_pkg_.a
+packagefile math/rand/v2=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b098\_pkg_.a

@@ -1,0 +1,4 @@
+# import config
+packagefile errors=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b003\_pkg_.a
+packagefile internal/bytealg=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b010\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b038\_pkg_.a

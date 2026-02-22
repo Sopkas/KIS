@@ -1,0 +1,13 @@
+# import config
+packagefile bytes=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b062\_pkg_.a
+packagefile errors=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b003\_pkg_.a
+packagefile fmt=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b042\_pkg_.a
+packagefile math=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b032\_pkg_.a
+packagefile math/big=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b101\_pkg_.a
+packagefile reflect=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b034\_pkg_.a
+packagefile slices=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b040\_pkg_.a
+packagefile strconv=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b037\_pkg_.a
+packagefile strings=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b065\_pkg_.a
+packagefile time=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b049\_pkg_.a
+packagefile unicode/utf16=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b055\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b038\_pkg_.a

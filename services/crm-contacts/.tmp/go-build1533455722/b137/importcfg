@@ -1,0 +1,5 @@
+# import config
+packagefile crypto/internal/fips140/alias=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b082\_pkg_.a
+packagefile crypto/internal/fips140only=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b098\_pkg_.a
+packagefile errors=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b003\_pkg_.a
+packagefile strconv=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b037\_pkg_.a

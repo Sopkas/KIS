@@ -1,0 +1,7 @@
+# import config
+packagefile os=D:\KIS\services\audit-log\.tmp\go-build843568343\b044\_pkg_.a
+packagefile reflect=D:\KIS\services\audit-log\.tmp\go-build843568343\b034\_pkg_.a
+packagefile testing=D:\KIS\services\audit-log\.tmp\go-build843568343\b182\_pkg_.a
+packagefile testing/internal/testdeps=D:\KIS\services\audit-log\.tmp\go-build843568343\b188\_pkg_.a
+packagefile runtime=D:\KIS\services\audit-log\.tmp\go-build843568343\b009\_pkg_.a
+packagefile github.com/nexus/kis/services/audit-log/internal/transport/http=D:\KIS\services\audit-log\.tmp\go-build843568343\b178\_pkg_.a

@@ -1,0 +1,10 @@
+# import config
+packagefile bytes=D:\KIS\services\audit-log\.tmp\go-build843568343\b066\_pkg_.a
+packagefile fmt=D:\KIS\services\audit-log\.tmp\go-build843568343\b042\_pkg_.a
+packagefile go/token=D:\KIS\services\audit-log\.tmp\go-build843568343\b192\_pkg_.a
+packagefile io=D:\KIS\services\audit-log\.tmp\go-build843568343\b028\_pkg_.a
+packagefile path/filepath=D:\KIS\services\audit-log\.tmp\go-build843568343\b171\_pkg_.a
+packagefile sort=D:\KIS\services\audit-log\.tmp\go-build843568343\b100\_pkg_.a
+packagefile strconv=D:\KIS\services\audit-log\.tmp\go-build843568343\b037\_pkg_.a
+packagefile unicode=D:\KIS\services\audit-log\.tmp\go-build843568343\b039\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\audit-log\.tmp\go-build843568343\b038\_pkg_.a

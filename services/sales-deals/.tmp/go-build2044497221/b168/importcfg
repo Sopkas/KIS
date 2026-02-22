@@ -1,0 +1,13 @@
+# import config
+packagefile bytes=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b062\_pkg_.a
+packagefile encoding/base64=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b064\_pkg_.a
+packagefile errors=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b003\_pkg_.a
+packagefile fmt=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b042\_pkg_.a
+packagefile internal/syscall/windows/registry=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b052\_pkg_.a
+packagefile io=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b028\_pkg_.a
+packagefile maps=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b148\_pkg_.a
+packagefile slices=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b040\_pkg_.a
+packagefile strings=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b065\_pkg_.a
+packagefile sync=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b029\_pkg_.a
+packagefile unicode=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b039\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\sales-deals\.tmp\go-build2044497221\b038\_pkg_.a

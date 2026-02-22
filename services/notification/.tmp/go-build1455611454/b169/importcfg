@@ -1,0 +1,18 @@
+# import config
+packagefile bufio=D:\KIS\services\notification\.tmp\go-build1455611454\b069\_pkg_.a
+packagefile bytes=D:\KIS\services\notification\.tmp\go-build1455611454\b062\_pkg_.a
+packagefile crypto/rand=D:\KIS\services\notification\.tmp\go-build1455611454\b077\_pkg_.a
+packagefile errors=D:\KIS\services\notification\.tmp\go-build1455611454\b003\_pkg_.a
+packagefile fmt=D:\KIS\services\notification\.tmp\go-build1455611454\b042\_pkg_.a
+packagefile internal/godebug=D:\KIS\services\notification\.tmp\go-build1455611454\b050\_pkg_.a
+packagefile io=D:\KIS\services\notification\.tmp\go-build1455611454\b028\_pkg_.a
+packagefile maps=D:\KIS\services\notification\.tmp\go-build1455611454\b150\_pkg_.a
+packagefile math=D:\KIS\services\notification\.tmp\go-build1455611454\b032\_pkg_.a
+packagefile mime=D:\KIS\services\notification\.tmp\go-build1455611454\b168\_pkg_.a
+packagefile mime/quotedprintable=D:\KIS\services\notification\.tmp\go-build1455611454\b170\_pkg_.a
+packagefile net/textproto=D:\KIS\services\notification\.tmp\go-build1455611454\b165\_pkg_.a
+packagefile os=D:\KIS\services\notification\.tmp\go-build1455611454\b044\_pkg_.a
+packagefile path/filepath=D:\KIS\services\notification\.tmp\go-build1455611454\b171\_pkg_.a
+packagefile slices=D:\KIS\services\notification\.tmp\go-build1455611454\b040\_pkg_.a
+packagefile strconv=D:\KIS\services\notification\.tmp\go-build1455611454\b037\_pkg_.a
+packagefile strings=D:\KIS\services\notification\.tmp\go-build1455611454\b065\_pkg_.a

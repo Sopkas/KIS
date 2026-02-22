@@ -1,0 +1,13 @@
+# import config
+packagefile bytes=D:\KIS\services\masterdata-catalog\.tmp\go-build1250628718\b062\_pkg_.a
+packagefile encoding/base64=D:\KIS\services\masterdata-catalog\.tmp\go-build1250628718\b064\_pkg_.a
+packagefile errors=D:\KIS\services\masterdata-catalog\.tmp\go-build1250628718\b003\_pkg_.a
+packagefile fmt=D:\KIS\services\masterdata-catalog\.tmp\go-build1250628718\b042\_pkg_.a
+packagefile internal/syscall/windows/registry=D:\KIS\services\masterdata-catalog\.tmp\go-build1250628718\b052\_pkg_.a
+packagefile io=D:\KIS\services\masterdata-catalog\.tmp\go-build1250628718\b028\_pkg_.a
+packagefile maps=D:\KIS\services\masterdata-catalog\.tmp\go-build1250628718\b148\_pkg_.a
+packagefile slices=D:\KIS\services\masterdata-catalog\.tmp\go-build1250628718\b040\_pkg_.a
+packagefile strings=D:\KIS\services\masterdata-catalog\.tmp\go-build1250628718\b065\_pkg_.a
+packagefile sync=D:\KIS\services\masterdata-catalog\.tmp\go-build1250628718\b029\_pkg_.a
+packagefile unicode=D:\KIS\services\masterdata-catalog\.tmp\go-build1250628718\b039\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\masterdata-catalog\.tmp\go-build1250628718\b038\_pkg_.a

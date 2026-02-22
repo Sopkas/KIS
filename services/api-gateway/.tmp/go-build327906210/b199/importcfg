@@ -1,0 +1,24 @@
+# import config
+packagefile bufio=D:\KIS\services\api-gateway\.tmp\go-build327906210\b067\_pkg_.a
+packagefile bytes=D:\KIS\services\api-gateway\.tmp\go-build327906210\b062\_pkg_.a
+packagefile cmp=D:\KIS\services\api-gateway\.tmp\go-build327906210\b041\_pkg_.a
+packagefile compress/gzip=D:\KIS\services\api-gateway\.tmp\go-build327906210\b068\_pkg_.a
+packagefile context=D:\KIS\services\api-gateway\.tmp\go-build327906210\b074\_pkg_.a
+packagefile encoding/binary=D:\KIS\services\api-gateway\.tmp\go-build327906210\b002\_pkg_.a
+packagefile errors=D:\KIS\services\api-gateway\.tmp\go-build327906210\b003\_pkg_.a
+packagefile fmt=D:\KIS\services\api-gateway\.tmp\go-build327906210\b042\_pkg_.a
+packagefile internal/abi=D:\KIS\services\api-gateway\.tmp\go-build327906210\b005\_pkg_.a
+packagefile internal/profilerecord=D:\KIS\services\api-gateway\.tmp\go-build327906210\b018\_pkg_.a
+packagefile internal/syscall/windows=D:\KIS\services\api-gateway\.tmp\go-build327906210\b057\_pkg_.a
+packagefile io=D:\KIS\services\api-gateway\.tmp\go-build327906210\b028\_pkg_.a
+packagefile math=D:\KIS\services\api-gateway\.tmp\go-build327906210\b032\_pkg_.a
+packagefile os=D:\KIS\services\api-gateway\.tmp\go-build327906210\b044\_pkg_.a
+packagefile runtime=D:\KIS\services\api-gateway\.tmp\go-build327906210\b009\_pkg_.a
+packagefile slices=D:\KIS\services\api-gateway\.tmp\go-build327906210\b040\_pkg_.a
+packagefile sort=D:\KIS\services\api-gateway\.tmp\go-build327906210\b070\_pkg_.a
+packagefile strconv=D:\KIS\services\api-gateway\.tmp\go-build327906210\b037\_pkg_.a
+packagefile strings=D:\KIS\services\api-gateway\.tmp\go-build327906210\b065\_pkg_.a
+packagefile sync=D:\KIS\services\api-gateway\.tmp\go-build327906210\b029\_pkg_.a
+packagefile syscall=D:\KIS\services\api-gateway\.tmp\go-build327906210\b054\_pkg_.a
+packagefile text/tabwriter=D:\KIS\services\api-gateway\.tmp\go-build327906210\b200\_pkg_.a
+packagefile time=D:\KIS\services\api-gateway\.tmp\go-build327906210\b049\_pkg_.a

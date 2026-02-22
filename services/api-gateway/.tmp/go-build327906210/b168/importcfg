@@ -1,0 +1,13 @@
+# import config
+packagefile bytes=D:\KIS\services\api-gateway\.tmp\go-build327906210\b062\_pkg_.a
+packagefile encoding/base64=D:\KIS\services\api-gateway\.tmp\go-build327906210\b064\_pkg_.a
+packagefile errors=D:\KIS\services\api-gateway\.tmp\go-build327906210\b003\_pkg_.a
+packagefile fmt=D:\KIS\services\api-gateway\.tmp\go-build327906210\b042\_pkg_.a
+packagefile internal/syscall/windows/registry=D:\KIS\services\api-gateway\.tmp\go-build327906210\b052\_pkg_.a
+packagefile io=D:\KIS\services\api-gateway\.tmp\go-build327906210\b028\_pkg_.a
+packagefile maps=D:\KIS\services\api-gateway\.tmp\go-build327906210\b148\_pkg_.a
+packagefile slices=D:\KIS\services\api-gateway\.tmp\go-build327906210\b040\_pkg_.a
+packagefile strings=D:\KIS\services\api-gateway\.tmp\go-build327906210\b065\_pkg_.a
+packagefile sync=D:\KIS\services\api-gateway\.tmp\go-build327906210\b029\_pkg_.a
+packagefile unicode=D:\KIS\services\api-gateway\.tmp\go-build327906210\b039\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\api-gateway\.tmp\go-build327906210\b038\_pkg_.a

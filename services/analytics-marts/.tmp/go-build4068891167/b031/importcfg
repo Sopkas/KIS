@@ -1,0 +1,17 @@
+# import config
+packagefile errors=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b004\_pkg_.a
+packagefile internal/abi=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b006\_pkg_.a
+packagefile internal/bytealg=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b011\_pkg_.a
+packagefile internal/goarch=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b007\_pkg_.a
+packagefile internal/itoa=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b032\_pkg_.a
+packagefile internal/race=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b025\_pkg_.a
+packagefile internal/runtime/maps=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b022\_pkg_.a
+packagefile internal/runtime/sys=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b027\_pkg_.a
+packagefile internal/unsafeheader=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b009\_pkg_.a
+packagefile iter=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b033\_pkg_.a
+packagefile math=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b034\_pkg_.a
+packagefile runtime=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b010\_pkg_.a
+packagefile strconv=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b036\_pkg_.a
+packagefile sync=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b038\_pkg_.a
+packagefile unicode=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b041\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b037\_pkg_.a

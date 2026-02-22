@@ -1,0 +1,4 @@
+# import config
+packagefile errors=D:\KIS\services\service-appointments\.tmp\go-build3758311467\b003\_pkg_.a
+packagefile internal/bytealg=D:\KIS\services\service-appointments\.tmp\go-build3758311467\b010\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\service-appointments\.tmp\go-build3758311467\b038\_pkg_.a

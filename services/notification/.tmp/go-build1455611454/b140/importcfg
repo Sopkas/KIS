@@ -1,0 +1,18 @@
+# import config
+packagefile crypto=D:\KIS\services\notification\.tmp\go-build1455611454\b079\_pkg_.a
+packagefile crypto/internal/boring=D:\KIS\services\notification\.tmp\go-build1455611454\b078\_pkg_.a
+packagefile crypto/internal/boring/bbig=D:\KIS\services\notification\.tmp\go-build1455611454\b115\_pkg_.a
+packagefile crypto/internal/fips140/bigmod=D:\KIS\services\notification\.tmp\go-build1455611454\b117\_pkg_.a
+packagefile crypto/internal/fips140/rsa=D:\KIS\services\notification\.tmp\go-build1455611454\b141\_pkg_.a
+packagefile crypto/internal/fips140hash=D:\KIS\services\notification\.tmp\go-build1455611454\b118\_pkg_.a
+packagefile crypto/internal/fips140only=D:\KIS\services\notification\.tmp\go-build1455611454\b100\_pkg_.a
+packagefile crypto/internal/randutil=D:\KIS\services\notification\.tmp\go-build1455611454\b098\_pkg_.a
+packagefile crypto/rand=D:\KIS\services\notification\.tmp\go-build1455611454\b077\_pkg_.a
+packagefile crypto/subtle=D:\KIS\services\notification\.tmp\go-build1455611454\b101\_pkg_.a
+packagefile errors=D:\KIS\services\notification\.tmp\go-build1455611454\b003\_pkg_.a
+packagefile fmt=D:\KIS\services\notification\.tmp\go-build1455611454\b042\_pkg_.a
+packagefile hash=D:\KIS\services\notification\.tmp\go-build1455611454\b074\_pkg_.a
+packagefile internal/godebug=D:\KIS\services\notification\.tmp\go-build1455611454\b050\_pkg_.a
+packagefile io=D:\KIS\services\notification\.tmp\go-build1455611454\b028\_pkg_.a
+packagefile math=D:\KIS\services\notification\.tmp\go-build1455611454\b032\_pkg_.a
+packagefile math/big=D:\KIS\services\notification\.tmp\go-build1455611454\b103\_pkg_.a

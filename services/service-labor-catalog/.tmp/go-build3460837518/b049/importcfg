@@ -1,0 +1,10 @@
+# import config
+packagefile errors=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b003\_pkg_.a
+packagefile internal/bytealg=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b010\_pkg_.a
+packagefile internal/godebug=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b050\_pkg_.a
+packagefile internal/stringslite=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b027\_pkg_.a
+packagefile internal/syscall/windows/registry=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b052\_pkg_.a
+packagefile math/bits=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b033\_pkg_.a
+packagefile runtime=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b009\_pkg_.a
+packagefile sync=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b029\_pkg_.a
+packagefile syscall=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b054\_pkg_.a

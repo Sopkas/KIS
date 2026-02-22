@@ -1,0 +1,7 @@
+# import config
+packagefile errors=D:\KIS\services\notification\.tmp\go-build1455611454\b003\_pkg_.a
+packagefile internal/bytealg=D:\KIS\services\notification\.tmp\go-build1455611454\b010\_pkg_.a
+packagefile internal/stringslite=D:\KIS\services\notification\.tmp\go-build1455611454\b027\_pkg_.a
+packagefile math=D:\KIS\services\notification\.tmp\go-build1455611454\b032\_pkg_.a
+packagefile math/bits=D:\KIS\services\notification\.tmp\go-build1455611454\b033\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\notification\.tmp\go-build1455611454\b038\_pkg_.a

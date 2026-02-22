@@ -1,0 +1,5 @@
+# import config
+packagefile crypto/internal/fips140/alias=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b082\_pkg_.a
+packagefile crypto/internal/fips140only=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b098\_pkg_.a
+packagefile errors=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b003\_pkg_.a
+packagefile strconv=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b037\_pkg_.a

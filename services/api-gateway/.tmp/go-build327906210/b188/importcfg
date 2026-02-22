@@ -1,0 +1,14 @@
+# import config
+packagefile bufio=D:\KIS\services\api-gateway\.tmp\go-build327906210\b067\_pkg_.a
+packagefile context=D:\KIS\services\api-gateway\.tmp\go-build327906210\b074\_pkg_.a
+packagefile internal/fuzz=D:\KIS\services\api-gateway\.tmp\go-build327906210\b189\_pkg_.a
+packagefile internal/testlog=D:\KIS\services\api-gateway\.tmp\go-build327906210\b059\_pkg_.a
+packagefile io=D:\KIS\services\api-gateway\.tmp\go-build327906210\b028\_pkg_.a
+packagefile os=D:\KIS\services\api-gateway\.tmp\go-build327906210\b044\_pkg_.a
+packagefile os/signal=D:\KIS\services\api-gateway\.tmp\go-build327906210\b196\_pkg_.a
+packagefile reflect=D:\KIS\services\api-gateway\.tmp\go-build327906210\b034\_pkg_.a
+packagefile regexp=D:\KIS\services\api-gateway\.tmp\go-build327906210\b197\_pkg_.a
+packagefile runtime/pprof=D:\KIS\services\api-gateway\.tmp\go-build327906210\b199\_pkg_.a
+packagefile strings=D:\KIS\services\api-gateway\.tmp\go-build327906210\b065\_pkg_.a
+packagefile sync=D:\KIS\services\api-gateway\.tmp\go-build327906210\b029\_pkg_.a
+packagefile time=D:\KIS\services\api-gateway\.tmp\go-build327906210\b049\_pkg_.a

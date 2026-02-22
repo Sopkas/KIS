@@ -1,0 +1,6 @@
+# import config
+packagefile errors=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b003\_pkg_.a
+packagefile internal/syscall/windows/sysdll=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b053\_pkg_.a
+packagefile runtime=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b009\_pkg_.a
+packagefile syscall=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b054\_pkg_.a
+packagefile unicode/utf16=D:\KIS\services\finance-ledger\.tmp\go-build27455420\b055\_pkg_.a

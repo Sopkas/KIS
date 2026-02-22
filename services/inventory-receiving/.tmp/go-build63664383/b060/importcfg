@@ -1,0 +1,8 @@
+# import config
+packagefile encoding/json=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b061\_pkg_.a
+packagefile fmt=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b042\_pkg_.a
+packagefile net/http=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b066\_pkg_.a
+packagefile sort=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b070\_pkg_.a
+packagefile strings=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b065\_pkg_.a
+packagefile sync=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b029\_pkg_.a
+packagefile time=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b049\_pkg_.a

@@ -1,0 +1,13 @@
+# import config
+packagefile bytes=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b062\_pkg_.a
+packagefile crypto/internal/fips140=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b080\_pkg_.a
+packagefile crypto/internal/fips140/alias=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b082\_pkg_.a
+packagefile crypto/internal/fips140/check=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b083\_pkg_.a
+packagefile crypto/internal/fips140/subtle=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b090\_pkg_.a
+packagefile crypto/internal/fips140deps/byteorder=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b086\_pkg_.a
+packagefile crypto/internal/fips140deps/cpu=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b087\_pkg_.a
+packagefile crypto/internal/fips140deps/godebug=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b081\_pkg_.a
+packagefile crypto/internal/impl=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b088\_pkg_.a
+packagefile errors=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b003\_pkg_.a
+packagefile math/bits=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b033\_pkg_.a
+packagefile strconv=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b037\_pkg_.a

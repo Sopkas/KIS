@@ -1,0 +1,6 @@
+# import config
+packagefile errors=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b004\_pkg_.a
+packagefile internal/reflectlite=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b005\_pkg_.a
+packagefile sync=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b038\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b040\_pkg_.a
+packagefile time=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b049\_pkg_.a

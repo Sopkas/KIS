@@ -1,0 +1,8 @@
+# import config
+packagefile context=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b074\_pkg_.a
+packagefile crypto/tls=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b103\_pkg_.a
+packagefile internal/nettrace=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b151\_pkg_.a
+packagefile net=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b149\_pkg_.a
+packagefile net/textproto=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b165\_pkg_.a
+packagefile reflect=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b034\_pkg_.a
+packagefile time=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b049\_pkg_.a

@@ -1,0 +1,11 @@
+# import config
+packagefile bufio=D:\KIS\services\identity-access\.tmp\go-build278436703\b069\_pkg_.a
+packagefile bytes=D:\KIS\services\identity-access\.tmp\go-build278436703\b062\_pkg_.a
+packagefile errors=D:\KIS\services\identity-access\.tmp\go-build278436703\b003\_pkg_.a
+packagefile fmt=D:\KIS\services\identity-access\.tmp\go-build278436703\b042\_pkg_.a
+packagefile io=D:\KIS\services\identity-access\.tmp\go-build278436703\b028\_pkg_.a
+packagefile math=D:\KIS\services\identity-access\.tmp\go-build278436703\b032\_pkg_.a
+packagefile net=D:\KIS\services\identity-access\.tmp\go-build278436703\b151\_pkg_.a
+packagefile strconv=D:\KIS\services\identity-access\.tmp\go-build278436703\b037\_pkg_.a
+packagefile strings=D:\KIS\services\identity-access\.tmp\go-build278436703\b065\_pkg_.a
+packagefile sync=D:\KIS\services\identity-access\.tmp\go-build278436703\b029\_pkg_.a

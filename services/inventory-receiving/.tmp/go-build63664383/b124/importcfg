@@ -1,0 +1,8 @@
+# import config
+packagefile crypto/internal/fips140/check=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b083\_pkg_.a
+packagefile crypto/internal/fips140/edwards25519/field=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b110\_pkg_.a
+packagefile crypto/internal/fips140/subtle=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b090\_pkg_.a
+packagefile crypto/internal/fips140deps/byteorder=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b086\_pkg_.a
+packagefile errors=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b003\_pkg_.a
+packagefile math/bits=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b033\_pkg_.a
+packagefile sync=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b029\_pkg_.a

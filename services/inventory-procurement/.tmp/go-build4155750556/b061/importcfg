@@ -1,0 +1,17 @@
+# import config
+packagefile bytes=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b062\_pkg_.a
+packagefile cmp=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b041\_pkg_.a
+packagefile encoding=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b063\_pkg_.a
+packagefile encoding/base64=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b064\_pkg_.a
+packagefile errors=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b003\_pkg_.a
+packagefile fmt=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b042\_pkg_.a
+packagefile io=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b028\_pkg_.a
+packagefile math=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b032\_pkg_.a
+packagefile reflect=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b034\_pkg_.a
+packagefile slices=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b040\_pkg_.a
+packagefile strconv=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b037\_pkg_.a
+packagefile strings=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b065\_pkg_.a
+packagefile sync=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b029\_pkg_.a
+packagefile unicode=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b039\_pkg_.a
+packagefile unicode/utf16=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b055\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b038\_pkg_.a

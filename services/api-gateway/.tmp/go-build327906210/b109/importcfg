@@ -1,0 +1,5 @@
+# import config
+packagefile crypto/internal/fips140/check=D:\KIS\services\api-gateway\.tmp\go-build327906210\b083\_pkg_.a
+packagefile crypto/internal/fips140/subtle=D:\KIS\services\api-gateway\.tmp\go-build327906210\b090\_pkg_.a
+packagefile errors=D:\KIS\services\api-gateway\.tmp\go-build327906210\b003\_pkg_.a
+packagefile math/bits=D:\KIS\services\api-gateway\.tmp\go-build327906210\b033\_pkg_.a

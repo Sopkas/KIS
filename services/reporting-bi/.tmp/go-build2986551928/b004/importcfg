@@ -1,0 +1,5 @@
+# import config
+packagefile internal/abi=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b005\_pkg_.a
+packagefile internal/goarch=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b006\_pkg_.a
+packagefile internal/unsafeheader=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b008\_pkg_.a
+packagefile runtime=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b009\_pkg_.a

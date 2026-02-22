@@ -1,0 +1,5 @@
+# import config
+packagefile internal/godebug=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b050\_pkg_.a
+packagefile math=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b032\_pkg_.a
+packagefile sync=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b029\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b031\_pkg_.a

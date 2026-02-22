@@ -1,0 +1,15 @@
+# import config
+packagefile bytes=D:\KIS\services\audit-log\.tmp\go-build843568343\b066\_pkg_.a
+packagefile context=D:\KIS\services\audit-log\.tmp\go-build843568343\b103\_pkg_.a
+packagefile errors=D:\KIS\services\audit-log\.tmp\go-build843568343\b003\_pkg_.a
+packagefile internal/godebug=D:\KIS\services\audit-log\.tmp\go-build843568343\b050\_pkg_.a
+packagefile internal/syscall/execenv=D:\KIS\services\audit-log\.tmp\go-build843568343\b058\_pkg_.a
+packagefile io=D:\KIS\services\audit-log\.tmp\go-build843568343\b028\_pkg_.a
+packagefile io/fs=D:\KIS\services\audit-log\.tmp\go-build843568343\b046\_pkg_.a
+packagefile os=D:\KIS\services\audit-log\.tmp\go-build843568343\b044\_pkg_.a
+packagefile path/filepath=D:\KIS\services\audit-log\.tmp\go-build843568343\b171\_pkg_.a
+packagefile runtime=D:\KIS\services\audit-log\.tmp\go-build843568343\b009\_pkg_.a
+packagefile strconv=D:\KIS\services\audit-log\.tmp\go-build843568343\b037\_pkg_.a
+packagefile strings=D:\KIS\services\audit-log\.tmp\go-build843568343\b070\_pkg_.a
+packagefile syscall=D:\KIS\services\audit-log\.tmp\go-build843568343\b054\_pkg_.a
+packagefile time=D:\KIS\services\audit-log\.tmp\go-build843568343\b049\_pkg_.a

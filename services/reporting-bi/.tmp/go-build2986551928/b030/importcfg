@@ -1,0 +1,5 @@
+# import config
+packagefile internal/abi=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b005\_pkg_.a
+packagefile internal/goarch=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b006\_pkg_.a
+packagefile internal/race=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b024\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b031\_pkg_.a

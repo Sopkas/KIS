@@ -1,0 +1,14 @@
+# import config
+packagefile bytes=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b062\_pkg_.a
+packagefile crypto/internal/entropy=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b094\_pkg_.a
+packagefile crypto/internal/fips140=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b080\_pkg_.a
+packagefile crypto/internal/fips140/aes=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b079\_pkg_.a
+packagefile crypto/internal/fips140/check=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b083\_pkg_.a
+packagefile crypto/internal/fips140/subtle=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b090\_pkg_.a
+packagefile crypto/internal/fips140deps/byteorder=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b086\_pkg_.a
+packagefile crypto/internal/randutil=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b096\_pkg_.a
+packagefile crypto/internal/sysrand=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b095\_pkg_.a
+packagefile errors=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b003\_pkg_.a
+packagefile io=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b028\_pkg_.a
+packagefile math/bits=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b033\_pkg_.a
+packagefile sync=D:\KIS\services\service-parts-usage\.tmp\go-build835116926\b029\_pkg_.a

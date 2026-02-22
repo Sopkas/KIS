@@ -1,0 +1,6 @@
+# import config
+packagefile internal/syscall/windows=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b057\_pkg_.a
+packagefile os=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b044\_pkg_.a
+packagefile sync=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b029\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b031\_pkg_.a
+packagefile time=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b049\_pkg_.a

@@ -1,0 +1,18 @@
+# import config
+packagefile bufio=D:\KIS\services\pricing\.tmp\go-build2802337457\b067\_pkg_.a
+packagefile bytes=D:\KIS\services\pricing\.tmp\go-build2802337457\b062\_pkg_.a
+packagefile crypto/rand=D:\KIS\services\pricing\.tmp\go-build2802337457\b075\_pkg_.a
+packagefile errors=D:\KIS\services\pricing\.tmp\go-build2802337457\b003\_pkg_.a
+packagefile fmt=D:\KIS\services\pricing\.tmp\go-build2802337457\b042\_pkg_.a
+packagefile internal/godebug=D:\KIS\services\pricing\.tmp\go-build2802337457\b050\_pkg_.a
+packagefile io=D:\KIS\services\pricing\.tmp\go-build2802337457\b028\_pkg_.a
+packagefile maps=D:\KIS\services\pricing\.tmp\go-build2802337457\b148\_pkg_.a
+packagefile math=D:\KIS\services\pricing\.tmp\go-build2802337457\b032\_pkg_.a
+packagefile mime=D:\KIS\services\pricing\.tmp\go-build2802337457\b168\_pkg_.a
+packagefile mime/quotedprintable=D:\KIS\services\pricing\.tmp\go-build2802337457\b170\_pkg_.a
+packagefile net/textproto=D:\KIS\services\pricing\.tmp\go-build2802337457\b165\_pkg_.a
+packagefile os=D:\KIS\services\pricing\.tmp\go-build2802337457\b044\_pkg_.a
+packagefile path/filepath=D:\KIS\services\pricing\.tmp\go-build2802337457\b171\_pkg_.a
+packagefile slices=D:\KIS\services\pricing\.tmp\go-build2802337457\b040\_pkg_.a
+packagefile strconv=D:\KIS\services\pricing\.tmp\go-build2802337457\b037\_pkg_.a
+packagefile strings=D:\KIS\services\pricing\.tmp\go-build2802337457\b065\_pkg_.a

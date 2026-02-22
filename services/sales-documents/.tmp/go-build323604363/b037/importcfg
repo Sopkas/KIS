@@ -1,0 +1,7 @@
+# import config
+packagefile errors=D:\KIS\services\sales-documents\.tmp\go-build323604363\b003\_pkg_.a
+packagefile internal/bytealg=D:\KIS\services\sales-documents\.tmp\go-build323604363\b010\_pkg_.a
+packagefile internal/stringslite=D:\KIS\services\sales-documents\.tmp\go-build323604363\b027\_pkg_.a
+packagefile math=D:\KIS\services\sales-documents\.tmp\go-build323604363\b032\_pkg_.a
+packagefile math/bits=D:\KIS\services\sales-documents\.tmp\go-build323604363\b033\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\sales-documents\.tmp\go-build323604363\b038\_pkg_.a

@@ -1,0 +1,8 @@
+# import config
+packagefile crypto/internal/fips140/drbg=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b093\_pkg_.a
+packagefile crypto/internal/fips140/sha256=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b085\_pkg_.a
+packagefile crypto/internal/fips140/sha3=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b089\_pkg_.a
+packagefile crypto/internal/fips140/sha512=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b091\_pkg_.a
+packagefile hash=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b072\_pkg_.a
+packagefile internal/godebug=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b050\_pkg_.a
+packagefile io=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b028\_pkg_.a

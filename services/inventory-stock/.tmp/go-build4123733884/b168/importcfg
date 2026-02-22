@@ -1,0 +1,13 @@
+# import config
+packagefile bytes=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b062\_pkg_.a
+packagefile encoding/base64=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b064\_pkg_.a
+packagefile errors=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b003\_pkg_.a
+packagefile fmt=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b042\_pkg_.a
+packagefile internal/syscall/windows/registry=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b052\_pkg_.a
+packagefile io=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b028\_pkg_.a
+packagefile maps=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b148\_pkg_.a
+packagefile slices=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b040\_pkg_.a
+packagefile strings=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b065\_pkg_.a
+packagefile sync=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b029\_pkg_.a
+packagefile unicode=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b039\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b038\_pkg_.a

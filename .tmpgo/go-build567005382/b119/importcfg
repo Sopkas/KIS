@@ -1,0 +1,15 @@
+# import config
+packagefile encoding/json=D:\KIS\.tmpgo\go-build567005382\b102\_pkg_.a
+packagefile net/http=D:\KIS\.tmpgo\go-build567005382\b120\_pkg_.a
+packagefile net/http/httptest=D:\KIS\.tmpgo\go-build567005382\b194\_pkg_.a
+packagefile strings=D:\KIS\.tmpgo\go-build567005382\b065\_pkg_.a
+packagefile testing=D:\KIS\.tmpgo\go-build567005382\b058\_pkg_.a
+packagefile encoding/json=D:\KIS\.tmpgo\go-build567005382\b102\_pkg_.a
+packagefile fmt=D:\KIS\.tmpgo\go-build567005382\b063\_pkg_.a
+packagefile math=D:\KIS\.tmpgo\go-build567005382\b055\_pkg_.a
+packagefile net/http=D:\KIS\.tmpgo\go-build567005382\b120\_pkg_.a
+packagefile sort=D:\KIS\.tmpgo\go-build567005382\b107\_pkg_.a
+packagefile strconv=D:\KIS\.tmpgo\go-build567005382\b056\_pkg_.a
+packagefile strings=D:\KIS\.tmpgo\go-build567005382\b065\_pkg_.a
+packagefile sync=D:\KIS\.tmpgo\go-build567005382\b033\_pkg_.a
+packagefile time=D:\KIS\.tmpgo\go-build567005382\b042\_pkg_.a

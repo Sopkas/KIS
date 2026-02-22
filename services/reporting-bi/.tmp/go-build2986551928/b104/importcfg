@@ -1,0 +1,5 @@
+# import config
+packagefile crypto/cipher=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b078\_pkg_.a
+packagefile crypto/internal/boring=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b076\_pkg_.a
+packagefile crypto/internal/fips140/aes=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b079\_pkg_.a
+packagefile strconv=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b037\_pkg_.a

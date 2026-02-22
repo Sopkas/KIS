@@ -1,0 +1,4 @@
+# import config
+packagefile crypto/internal/fips140/subtle=D:\KIS\services\service-appointments\.tmp\go-build3758311467\b090\_pkg_.a
+packagefile internal/runtime/sys=D:\KIS\services\service-appointments\.tmp\go-build3758311467\b026\_pkg_.a
+packagefile runtime=D:\KIS\services\service-appointments\.tmp\go-build3758311467\b009\_pkg_.a

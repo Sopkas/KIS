@@ -1,0 +1,6 @@
+# import config
+packagefile errors=D:\KIS\.tmpgo\go-build567005382\b004\_pkg_.a
+packagefile internal/reflectlite=D:\KIS\.tmpgo\go-build567005382\b005\_pkg_.a
+packagefile sync=D:\KIS\.tmpgo\go-build567005382\b033\_pkg_.a
+packagefile sync/atomic=D:\KIS\.tmpgo\go-build567005382\b035\_pkg_.a
+packagefile time=D:\KIS\.tmpgo\go-build567005382\b042\_pkg_.a

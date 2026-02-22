@@ -1,0 +1,5 @@
+# import config
+packagefile os=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b044\_pkg_.a
+packagefile runtime=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b009\_pkg_.a
+packagefile strconv=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b037\_pkg_.a
+packagefile strings=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b065\_pkg_.a

@@ -1,0 +1,18 @@
+# import config
+packagefile bufio=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b068\_pkg_.a
+packagefile bytes=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b062\_pkg_.a
+packagefile crypto/rand=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b076\_pkg_.a
+packagefile errors=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b004\_pkg_.a
+packagefile fmt=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b003\_pkg_.a
+packagefile internal/godebug=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b050\_pkg_.a
+packagefile io=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b043\_pkg_.a
+packagefile maps=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b149\_pkg_.a
+packagefile math=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b034\_pkg_.a
+packagefile mime=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b169\_pkg_.a
+packagefile mime/quotedprintable=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b171\_pkg_.a
+packagefile net/textproto=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b166\_pkg_.a
+packagefile os=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b044\_pkg_.a
+packagefile path/filepath=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b172\_pkg_.a
+packagefile slices=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b042\_pkg_.a
+packagefile strconv=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b036\_pkg_.a
+packagefile strings=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b066\_pkg_.a

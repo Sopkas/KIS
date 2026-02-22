@@ -1,0 +1,5 @@
+# import config
+packagefile internal/abi=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b005\_pkg_.a
+packagefile internal/goarch=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b006\_pkg_.a
+packagefile internal/race=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b024\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b031\_pkg_.a

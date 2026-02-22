@@ -1,0 +1,5 @@
+# import config
+packagefile crypto=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b077\_pkg_.a
+packagefile crypto/internal/boring=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b076\_pkg_.a
+packagefile crypto/internal/fips140/sha256=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b085\_pkg_.a
+packagefile hash=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b072\_pkg_.a

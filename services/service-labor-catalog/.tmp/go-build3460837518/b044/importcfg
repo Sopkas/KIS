@@ -1,0 +1,19 @@
+# import config
+packagefile errors=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b003\_pkg_.a
+packagefile internal/bytealg=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b010\_pkg_.a
+packagefile internal/filepathlite=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b045\_pkg_.a
+packagefile internal/godebug=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b050\_pkg_.a
+packagefile internal/itoa=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b035\_pkg_.a
+packagefile internal/poll=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b056\_pkg_.a
+packagefile internal/stringslite=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b027\_pkg_.a
+packagefile internal/syscall/execenv=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b058\_pkg_.a
+packagefile internal/syscall/windows=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b057\_pkg_.a
+packagefile internal/testlog=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b059\_pkg_.a
+packagefile io=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b028\_pkg_.a
+packagefile io/fs=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b046\_pkg_.a
+packagefile runtime=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b009\_pkg_.a
+packagefile slices=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b040\_pkg_.a
+packagefile sync=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b029\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b031\_pkg_.a
+packagefile syscall=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b054\_pkg_.a
+packagefile time=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b049\_pkg_.a

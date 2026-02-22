@@ -1,0 +1,7 @@
+# import config
+packagefile crypto/internal/boring=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b076\_pkg_.a
+packagefile crypto/internal/fips140/hmac=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b084\_pkg_.a
+packagefile crypto/internal/fips140hash=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b116\_pkg_.a
+packagefile crypto/internal/fips140only=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b098\_pkg_.a
+packagefile crypto/subtle=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b099\_pkg_.a
+packagefile hash=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b072\_pkg_.a

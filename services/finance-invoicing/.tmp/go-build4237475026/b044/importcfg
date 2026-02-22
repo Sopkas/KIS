@@ -1,0 +1,19 @@
+# import config
+packagefile errors=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b003\_pkg_.a
+packagefile internal/bytealg=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b010\_pkg_.a
+packagefile internal/filepathlite=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b045\_pkg_.a
+packagefile internal/godebug=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b050\_pkg_.a
+packagefile internal/itoa=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b035\_pkg_.a
+packagefile internal/poll=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b056\_pkg_.a
+packagefile internal/stringslite=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b027\_pkg_.a
+packagefile internal/syscall/execenv=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b058\_pkg_.a
+packagefile internal/syscall/windows=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b057\_pkg_.a
+packagefile internal/testlog=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b059\_pkg_.a
+packagefile io=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b028\_pkg_.a
+packagefile io/fs=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b046\_pkg_.a
+packagefile runtime=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b009\_pkg_.a
+packagefile slices=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b040\_pkg_.a
+packagefile sync=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b029\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b031\_pkg_.a
+packagefile syscall=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b054\_pkg_.a
+packagefile time=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b049\_pkg_.a

@@ -1,0 +1,4 @@
+# import config
+packagefile crypto/subtle=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b099\_pkg_.a
+packagefile encoding/binary=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b002\_pkg_.a
+packagefile math/bits=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b033\_pkg_.a

@@ -1,0 +1,9 @@
+# import config
+packagefile errors=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b003\_pkg_.a
+packagefile internal/bytealg=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b010\_pkg_.a
+packagefile internal/oserror=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b047\_pkg_.a
+packagefile io=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b028\_pkg_.a
+packagefile path=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b048\_pkg_.a
+packagefile slices=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b040\_pkg_.a
+packagefile time=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b049\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b038\_pkg_.a

@@ -1,0 +1,8 @@
+# import config
+packagefile bytes=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b062\_pkg_.a
+packagefile crypto/internal/fips140=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b080\_pkg_.a
+packagefile crypto/internal/fips140/subtle=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b090\_pkg_.a
+packagefile crypto/internal/fips140deps/byteorder=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b086\_pkg_.a
+packagefile crypto/internal/fips140deps/cpu=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b087\_pkg_.a
+packagefile errors=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b003\_pkg_.a
+packagefile math/bits=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b033\_pkg_.a

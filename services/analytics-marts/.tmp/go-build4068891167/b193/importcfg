@@ -1,0 +1,15 @@
+# import config
+packagefile bytes=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b062\_pkg_.a
+packagefile context=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b075\_pkg_.a
+packagefile errors=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b004\_pkg_.a
+packagefile internal/godebug=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b050\_pkg_.a
+packagefile internal/syscall/execenv=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b058\_pkg_.a
+packagefile io=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b043\_pkg_.a
+packagefile io/fs=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b046\_pkg_.a
+packagefile os=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b044\_pkg_.a
+packagefile path/filepath=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b172\_pkg_.a
+packagefile runtime=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b010\_pkg_.a
+packagefile strconv=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b036\_pkg_.a
+packagefile strings=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b066\_pkg_.a
+packagefile syscall=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b054\_pkg_.a
+packagefile time=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b049\_pkg_.a

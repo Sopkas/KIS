@@ -1,0 +1,11 @@
+# import config
+packagefile errors=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b003\_pkg_.a
+packagefile internal/race=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b024\_pkg_.a
+packagefile internal/syscall/windows=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b057\_pkg_.a
+packagefile io=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b028\_pkg_.a
+packagefile sync=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b029\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b031\_pkg_.a
+packagefile syscall=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b054\_pkg_.a
+packagefile time=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b049\_pkg_.a
+packagefile unicode/utf16=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b055\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b038\_pkg_.a

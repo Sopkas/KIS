@@ -1,0 +1,11 @@
+# import config
+packagefile errors=D:\KIS\services\finance-costing\.tmp\go-build2875647370\b003\_pkg_.a
+packagefile internal/bytealg=D:\KIS\services\finance-costing\.tmp\go-build2875647370\b010\_pkg_.a
+packagefile internal/filepathlite=D:\KIS\services\finance-costing\.tmp\go-build2875647370\b045\_pkg_.a
+packagefile io/fs=D:\KIS\services\finance-costing\.tmp\go-build2875647370\b046\_pkg_.a
+packagefile os=D:\KIS\services\finance-costing\.tmp\go-build2875647370\b044\_pkg_.a
+packagefile runtime=D:\KIS\services\finance-costing\.tmp\go-build2875647370\b009\_pkg_.a
+packagefile slices=D:\KIS\services\finance-costing\.tmp\go-build2875647370\b040\_pkg_.a
+packagefile strings=D:\KIS\services\finance-costing\.tmp\go-build2875647370\b065\_pkg_.a
+packagefile syscall=D:\KIS\services\finance-costing\.tmp\go-build2875647370\b054\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\finance-costing\.tmp\go-build2875647370\b038\_pkg_.a

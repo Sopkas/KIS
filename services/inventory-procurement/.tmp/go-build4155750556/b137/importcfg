@@ -1,0 +1,5 @@
+# import config
+packagefile crypto/internal/fips140/alias=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b082\_pkg_.a
+packagefile crypto/internal/fips140only=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b098\_pkg_.a
+packagefile errors=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b003\_pkg_.a
+packagefile strconv=D:\KIS\services\inventory-procurement\.tmp\go-build4155750556\b037\_pkg_.a

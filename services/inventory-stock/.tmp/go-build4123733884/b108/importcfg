@@ -1,0 +1,9 @@
+# import config
+packagefile crypto/internal/fips140/check=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b083\_pkg_.a
+packagefile crypto/internal/fips140/nistec/fiat=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b109\_pkg_.a
+packagefile crypto/internal/fips140/subtle=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b090\_pkg_.a
+packagefile crypto/internal/fips140deps/byteorder=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b086\_pkg_.a
+packagefile errors=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b003\_pkg_.a
+packagefile math/bits=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b033\_pkg_.a
+packagefile runtime=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b009\_pkg_.a
+packagefile sync=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b029\_pkg_.a

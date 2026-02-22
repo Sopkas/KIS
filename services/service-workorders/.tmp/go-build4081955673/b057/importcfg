@@ -1,0 +1,6 @@
+# import config
+packagefile errors=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b003\_pkg_.a
+packagefile internal/syscall/windows/sysdll=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b053\_pkg_.a
+packagefile runtime=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b009\_pkg_.a
+packagefile sync=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b029\_pkg_.a
+packagefile syscall=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b054\_pkg_.a

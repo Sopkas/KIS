@@ -1,0 +1,14 @@
+# import config
+packagefile bufio=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b068\_pkg_.a
+packagefile context=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b075\_pkg_.a
+packagefile internal/fuzz=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b187\_pkg_.a
+packagefile internal/testlog=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b059\_pkg_.a
+packagefile io=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b043\_pkg_.a
+packagefile os=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b044\_pkg_.a
+packagefile os/signal=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b194\_pkg_.a
+packagefile reflect=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b031\_pkg_.a
+packagefile regexp=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b195\_pkg_.a
+packagefile runtime/pprof=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b197\_pkg_.a
+packagefile strings=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b066\_pkg_.a
+packagefile sync=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b038\_pkg_.a
+packagefile time=D:\KIS\services\analytics-marts\.tmp\go-build4068891167\b049\_pkg_.a

@@ -1,0 +1,4 @@
+# import config
+packagefile internal/reflectlite=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b004\_pkg_.a
+packagefile math/bits=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b033\_pkg_.a
+packagefile slices=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b040\_pkg_.a

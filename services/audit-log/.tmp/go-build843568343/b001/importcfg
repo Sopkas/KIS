@@ -1,0 +1,14 @@
+# import config
+packagefile encoding/binary=D:\KIS\services\audit-log\.tmp\go-build843568343\b002\_pkg_.a
+packagefile fmt=D:\KIS\services\audit-log\.tmp\go-build843568343\b042\_pkg_.a
+packagefile github.com/nexus/kis/services/audit-log/internal/transport/http=D:\KIS\services\audit-log\.tmp\go-build843568343\b060\_pkg_.a
+packagefile io=D:\KIS\services\audit-log\.tmp\go-build843568343\b028\_pkg_.a
+packagefile log=D:\KIS\services\audit-log\.tmp\go-build843568343\b094\_pkg_.a
+packagefile net=D:\KIS\services\audit-log\.tmp\go-build843568343\b151\_pkg_.a
+packagefile net/http=D:\KIS\services\audit-log\.tmp\go-build843568343\b096\_pkg_.a
+packagefile net/url=D:\KIS\services\audit-log\.tmp\go-build843568343\b158\_pkg_.a
+packagefile os=D:\KIS\services\audit-log\.tmp\go-build843568343\b044\_pkg_.a
+packagefile strconv=D:\KIS\services\audit-log\.tmp\go-build843568343\b037\_pkg_.a
+packagefile strings=D:\KIS\services\audit-log\.tmp\go-build843568343\b070\_pkg_.a
+packagefile time=D:\KIS\services\audit-log\.tmp\go-build843568343\b049\_pkg_.a
+packagefile runtime=D:\KIS\services\audit-log\.tmp\go-build843568343\b009\_pkg_.a

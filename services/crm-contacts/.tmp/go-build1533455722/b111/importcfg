@@ -1,0 +1,20 @@
+# import config
+importmap golang.org/x/crypto/cryptobyte=vendor/golang.org/x/crypto/cryptobyte
+importmap golang.org/x/crypto/cryptobyte/asn1=vendor/golang.org/x/crypto/cryptobyte/asn1
+packagefile crypto=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b077\_pkg_.a
+packagefile crypto/ecdh=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b106\_pkg_.a
+packagefile crypto/elliptic=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b112\_pkg_.a
+packagefile crypto/internal/boring=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b076\_pkg_.a
+packagefile crypto/internal/boring/bbig=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b113\_pkg_.a
+packagefile crypto/internal/fips140/ecdsa=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b114\_pkg_.a
+packagefile crypto/internal/fips140hash=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b116\_pkg_.a
+packagefile crypto/internal/fips140only=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b098\_pkg_.a
+packagefile crypto/internal/randutil=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b096\_pkg_.a
+packagefile crypto/sha512=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b118\_pkg_.a
+packagefile crypto/subtle=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b099\_pkg_.a
+packagefile errors=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b003\_pkg_.a
+packagefile vendor/golang.org/x/crypto/cryptobyte=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b119\_pkg_.a
+packagefile vendor/golang.org/x/crypto/cryptobyte/asn1=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b121\_pkg_.a
+packagefile io=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b028\_pkg_.a
+packagefile math/big=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b101\_pkg_.a
+packagefile math/rand/v2=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b097\_pkg_.a

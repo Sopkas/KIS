@@ -1,0 +1,6 @@
+# import config
+packagefile bytes=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b062\_pkg_.a
+packagefile errors=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b003\_pkg_.a
+packagefile io=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b028\_pkg_.a
+packagefile strings=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b065\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b038\_pkg_.a

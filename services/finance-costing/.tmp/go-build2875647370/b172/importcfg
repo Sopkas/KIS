@@ -1,0 +1,8 @@
+# import config
+packagefile context=D:\KIS\services\finance-costing\.tmp\go-build2875647370\b074\_pkg_.a
+packagefile crypto/tls=D:\KIS\services\finance-costing\.tmp\go-build2875647370\b103\_pkg_.a
+packagefile internal/nettrace=D:\KIS\services\finance-costing\.tmp\go-build2875647370\b151\_pkg_.a
+packagefile net=D:\KIS\services\finance-costing\.tmp\go-build2875647370\b149\_pkg_.a
+packagefile net/textproto=D:\KIS\services\finance-costing\.tmp\go-build2875647370\b165\_pkg_.a
+packagefile reflect=D:\KIS\services\finance-costing\.tmp\go-build2875647370\b034\_pkg_.a
+packagefile time=D:\KIS\services\finance-costing\.tmp\go-build2875647370\b049\_pkg_.a

@@ -1,0 +1,9 @@
+# import config
+packagefile crypto=D:\KIS\.tmpgo\go-build567005382\b075\_pkg_.a
+packagefile crypto/internal/fips140/ed25519=D:\KIS\.tmpgo\go-build567005382\b144\_pkg_.a
+packagefile crypto/internal/fips140only=D:\KIS\.tmpgo\go-build567005382\b098\_pkg_.a
+packagefile crypto/rand=D:\KIS\.tmpgo\go-build567005382\b122\_pkg_.a
+packagefile crypto/subtle=D:\KIS\.tmpgo\go-build567005382\b099\_pkg_.a
+packagefile errors=D:\KIS\.tmpgo\go-build567005382\b004\_pkg_.a
+packagefile io=D:\KIS\.tmpgo\go-build567005382\b032\_pkg_.a
+packagefile strconv=D:\KIS\.tmpgo\go-build567005382\b056\_pkg_.a

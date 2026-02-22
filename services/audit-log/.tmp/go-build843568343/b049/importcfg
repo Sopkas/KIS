@@ -1,0 +1,10 @@
+# import config
+packagefile errors=D:\KIS\services\audit-log\.tmp\go-build843568343\b003\_pkg_.a
+packagefile internal/bytealg=D:\KIS\services\audit-log\.tmp\go-build843568343\b010\_pkg_.a
+packagefile internal/godebug=D:\KIS\services\audit-log\.tmp\go-build843568343\b050\_pkg_.a
+packagefile internal/stringslite=D:\KIS\services\audit-log\.tmp\go-build843568343\b027\_pkg_.a
+packagefile internal/syscall/windows/registry=D:\KIS\services\audit-log\.tmp\go-build843568343\b052\_pkg_.a
+packagefile math/bits=D:\KIS\services\audit-log\.tmp\go-build843568343\b033\_pkg_.a
+packagefile runtime=D:\KIS\services\audit-log\.tmp\go-build843568343\b009\_pkg_.a
+packagefile sync=D:\KIS\services\audit-log\.tmp\go-build843568343\b029\_pkg_.a
+packagefile syscall=D:\KIS\services\audit-log\.tmp\go-build843568343\b054\_pkg_.a

@@ -1,0 +1,19 @@
+# import config
+packagefile errors=D:\KIS\services\service-billing\.tmp\go-build2697063410\b003\_pkg_.a
+packagefile internal/bytealg=D:\KIS\services\service-billing\.tmp\go-build2697063410\b010\_pkg_.a
+packagefile internal/filepathlite=D:\KIS\services\service-billing\.tmp\go-build2697063410\b045\_pkg_.a
+packagefile internal/godebug=D:\KIS\services\service-billing\.tmp\go-build2697063410\b050\_pkg_.a
+packagefile internal/itoa=D:\KIS\services\service-billing\.tmp\go-build2697063410\b035\_pkg_.a
+packagefile internal/poll=D:\KIS\services\service-billing\.tmp\go-build2697063410\b056\_pkg_.a
+packagefile internal/stringslite=D:\KIS\services\service-billing\.tmp\go-build2697063410\b027\_pkg_.a
+packagefile internal/syscall/execenv=D:\KIS\services\service-billing\.tmp\go-build2697063410\b058\_pkg_.a
+packagefile internal/syscall/windows=D:\KIS\services\service-billing\.tmp\go-build2697063410\b057\_pkg_.a
+packagefile internal/testlog=D:\KIS\services\service-billing\.tmp\go-build2697063410\b059\_pkg_.a
+packagefile io=D:\KIS\services\service-billing\.tmp\go-build2697063410\b028\_pkg_.a
+packagefile io/fs=D:\KIS\services\service-billing\.tmp\go-build2697063410\b046\_pkg_.a
+packagefile runtime=D:\KIS\services\service-billing\.tmp\go-build2697063410\b009\_pkg_.a
+packagefile slices=D:\KIS\services\service-billing\.tmp\go-build2697063410\b040\_pkg_.a
+packagefile sync=D:\KIS\services\service-billing\.tmp\go-build2697063410\b029\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\service-billing\.tmp\go-build2697063410\b031\_pkg_.a
+packagefile syscall=D:\KIS\services\service-billing\.tmp\go-build2697063410\b054\_pkg_.a
+packagefile time=D:\KIS\services\service-billing\.tmp\go-build2697063410\b049\_pkg_.a

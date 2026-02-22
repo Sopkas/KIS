@@ -1,0 +1,5 @@
+# import config
+packagefile os=D:\KIS\services\service-billing\.tmp\go-build2697063410\b044\_pkg_.a
+packagefile runtime=D:\KIS\services\service-billing\.tmp\go-build2697063410\b009\_pkg_.a
+packagefile strconv=D:\KIS\services\service-billing\.tmp\go-build2697063410\b037\_pkg_.a
+packagefile strings=D:\KIS\services\service-billing\.tmp\go-build2697063410\b065\_pkg_.a

@@ -1,0 +1,11 @@
+# import config
+importmap golang.org/x/net/idna=vendor/golang.org/x/net/idna
+packagefile errors=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b003\_pkg_.a
+packagefile fmt=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b042\_pkg_.a
+packagefile vendor/golang.org/x/net/idna=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b158\_pkg_.a
+packagefile net=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b149\_pkg_.a
+packagefile net/netip=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b153\_pkg_.a
+packagefile net/url=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b156\_pkg_.a
+packagefile os=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b044\_pkg_.a
+packagefile strings=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b065\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\inventory-receiving\.tmp\go-build63664383\b038\_pkg_.a

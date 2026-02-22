@@ -1,0 +1,5 @@
+# import config
+packagefile internal/abi=D:\KIS\services\pricing\.tmp\go-build2802337457\b005\_pkg_.a
+packagefile internal/goarch=D:\KIS\services\pricing\.tmp\go-build2802337457\b006\_pkg_.a
+packagefile internal/unsafeheader=D:\KIS\services\pricing\.tmp\go-build2802337457\b008\_pkg_.a
+packagefile runtime=D:\KIS\services\pricing\.tmp\go-build2802337457\b009\_pkg_.a

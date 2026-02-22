@@ -1,0 +1,7 @@
+# import config
+packagefile crypto/internal/boring=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b076\_pkg_.a
+packagefile crypto/internal/fips140/hmac=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b084\_pkg_.a
+packagefile crypto/internal/fips140hash=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b116\_pkg_.a
+packagefile crypto/internal/fips140only=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b098\_pkg_.a
+packagefile crypto/subtle=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b099\_pkg_.a
+packagefile hash=D:\KIS\services\finance-invoicing\.tmp\go-build4237475026\b072\_pkg_.a

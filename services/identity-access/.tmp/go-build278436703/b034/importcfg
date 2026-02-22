@@ -1,0 +1,17 @@
+# import config
+packagefile errors=D:\KIS\services\identity-access\.tmp\go-build278436703\b003\_pkg_.a
+packagefile internal/abi=D:\KIS\services\identity-access\.tmp\go-build278436703\b005\_pkg_.a
+packagefile internal/bytealg=D:\KIS\services\identity-access\.tmp\go-build278436703\b010\_pkg_.a
+packagefile internal/goarch=D:\KIS\services\identity-access\.tmp\go-build278436703\b006\_pkg_.a
+packagefile internal/itoa=D:\KIS\services\identity-access\.tmp\go-build278436703\b035\_pkg_.a
+packagefile internal/race=D:\KIS\services\identity-access\.tmp\go-build278436703\b024\_pkg_.a
+packagefile internal/runtime/maps=D:\KIS\services\identity-access\.tmp\go-build278436703\b021\_pkg_.a
+packagefile internal/runtime/sys=D:\KIS\services\identity-access\.tmp\go-build278436703\b026\_pkg_.a
+packagefile internal/unsafeheader=D:\KIS\services\identity-access\.tmp\go-build278436703\b008\_pkg_.a
+packagefile iter=D:\KIS\services\identity-access\.tmp\go-build278436703\b036\_pkg_.a
+packagefile math=D:\KIS\services\identity-access\.tmp\go-build278436703\b032\_pkg_.a
+packagefile runtime=D:\KIS\services\identity-access\.tmp\go-build278436703\b009\_pkg_.a
+packagefile strconv=D:\KIS\services\identity-access\.tmp\go-build278436703\b037\_pkg_.a
+packagefile sync=D:\KIS\services\identity-access\.tmp\go-build278436703\b029\_pkg_.a
+packagefile unicode=D:\KIS\services\identity-access\.tmp\go-build278436703\b039\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\identity-access\.tmp\go-build278436703\b038\_pkg_.a

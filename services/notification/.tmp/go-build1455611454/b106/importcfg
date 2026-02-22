@@ -1,0 +1,5 @@
+# import config
+packagefile crypto/cipher=D:\KIS\services\notification\.tmp\go-build1455611454\b080\_pkg_.a
+packagefile crypto/internal/boring=D:\KIS\services\notification\.tmp\go-build1455611454\b078\_pkg_.a
+packagefile crypto/internal/fips140/aes=D:\KIS\services\notification\.tmp\go-build1455611454\b081\_pkg_.a
+packagefile strconv=D:\KIS\services\notification\.tmp\go-build1455611454\b037\_pkg_.a

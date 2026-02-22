@@ -1,0 +1,13 @@
+# import config
+packagefile bytes=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b062\_pkg_.a
+packagefile errors=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b003\_pkg_.a
+packagefile fmt=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b042\_pkg_.a
+packagefile math=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b032\_pkg_.a
+packagefile math/big=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b101\_pkg_.a
+packagefile reflect=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b034\_pkg_.a
+packagefile slices=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b040\_pkg_.a
+packagefile strconv=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b037\_pkg_.a
+packagefile strings=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b065\_pkg_.a
+packagefile time=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b049\_pkg_.a
+packagefile unicode/utf16=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b055\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\crm-leads\.tmp\go-build1282220826\b038\_pkg_.a

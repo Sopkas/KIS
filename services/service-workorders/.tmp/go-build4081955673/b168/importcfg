@@ -1,0 +1,13 @@
+# import config
+packagefile bytes=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b062\_pkg_.a
+packagefile encoding/base64=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b064\_pkg_.a
+packagefile errors=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b003\_pkg_.a
+packagefile fmt=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b042\_pkg_.a
+packagefile internal/syscall/windows/registry=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b052\_pkg_.a
+packagefile io=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b028\_pkg_.a
+packagefile maps=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b148\_pkg_.a
+packagefile slices=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b040\_pkg_.a
+packagefile strings=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b065\_pkg_.a
+packagefile sync=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b029\_pkg_.a
+packagefile unicode=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b039\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\service-workorders\.tmp\go-build4081955673\b038\_pkg_.a

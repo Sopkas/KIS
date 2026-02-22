@@ -1,0 +1,5 @@
+# import config
+packagefile encoding/binary=D:\KIS\services\service-appointments\.tmp\go-build3758311467\b002\_pkg_.a
+packagefile io=D:\KIS\services\service-appointments\.tmp\go-build3758311467\b028\_pkg_.a
+packagefile slices=D:\KIS\services\service-appointments\.tmp\go-build3758311467\b040\_pkg_.a
+packagefile strconv=D:\KIS\services\service-appointments\.tmp\go-build3758311467\b037\_pkg_.a

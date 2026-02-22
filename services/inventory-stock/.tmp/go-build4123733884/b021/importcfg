@@ -1,0 +1,8 @@
+# import config
+packagefile internal/abi=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b005\_pkg_.a
+packagefile internal/asan=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b022\_pkg_.a
+packagefile internal/goarch=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b006\_pkg_.a
+packagefile internal/msan=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b023\_pkg_.a
+packagefile internal/race=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b024\_pkg_.a
+packagefile internal/runtime/math=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b025\_pkg_.a
+packagefile internal/runtime/sys=D:\KIS\services\inventory-stock\.tmp\go-build4123733884\b026\_pkg_.a

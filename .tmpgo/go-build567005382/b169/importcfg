@@ -1,0 +1,24 @@
+# import config
+importmap golang.org/x/net/dns/dnsmessage=vendor/golang.org/x/net/dns/dnsmessage
+packagefile cmp=D:\KIS\.tmpgo\go-build567005382\b039\_pkg_.a
+packagefile context=D:\KIS\.tmpgo\go-build567005382\b060\_pkg_.a
+packagefile errors=D:\KIS\.tmpgo\go-build567005382\b004\_pkg_.a
+packagefile vendor/golang.org/x/net/dns/dnsmessage=D:\KIS\.tmpgo\go-build567005382\b170\_pkg_.a
+packagefile internal/bytealg=D:\KIS\.tmpgo\go-build567005382\b011\_pkg_.a
+packagefile internal/godebug=D:\KIS\.tmpgo\go-build567005382\b043\_pkg_.a
+packagefile internal/itoa=D:\KIS\.tmpgo\go-build567005382\b048\_pkg_.a
+packagefile internal/nettrace=D:\KIS\.tmpgo\go-build567005382\b171\_pkg_.a
+packagefile internal/poll=D:\KIS\.tmpgo\go-build567005382\b050\_pkg_.a
+packagefile internal/singleflight=D:\KIS\.tmpgo\go-build567005382\b172\_pkg_.a
+packagefile internal/stringslite=D:\KIS\.tmpgo\go-build567005382\b028\_pkg_.a
+packagefile internal/syscall/windows=D:\KIS\.tmpgo\go-build567005382\b051\_pkg_.a
+packagefile io=D:\KIS\.tmpgo\go-build567005382\b032\_pkg_.a
+packagefile io/fs=D:\KIS\.tmpgo\go-build567005382\b030\_pkg_.a
+packagefile net/netip=D:\KIS\.tmpgo\go-build567005382\b173\_pkg_.a
+packagefile os=D:\KIS\.tmpgo\go-build567005382\b003\_pkg_.a
+packagefile runtime=D:\KIS\.tmpgo\go-build567005382\b010\_pkg_.a
+packagefile slices=D:\KIS\.tmpgo\go-build567005382\b038\_pkg_.a
+packagefile sync=D:\KIS\.tmpgo\go-build567005382\b033\_pkg_.a
+packagefile sync/atomic=D:\KIS\.tmpgo\go-build567005382\b035\_pkg_.a
+packagefile syscall=D:\KIS\.tmpgo\go-build567005382\b047\_pkg_.a
+packagefile time=D:\KIS\.tmpgo\go-build567005382\b042\_pkg_.a

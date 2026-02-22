@@ -1,0 +1,11 @@
+# import config
+packagefile errors=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b003\_pkg_.a
+packagefile internal/abi=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b005\_pkg_.a
+packagefile internal/bytealg=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b010\_pkg_.a
+packagefile internal/stringslite=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b027\_pkg_.a
+packagefile io=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b028\_pkg_.a
+packagefile iter=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b036\_pkg_.a
+packagefile math/bits=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b033\_pkg_.a
+packagefile sync=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b029\_pkg_.a
+packagefile unicode=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b039\_pkg_.a
+packagefile unicode/utf8=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b038\_pkg_.a

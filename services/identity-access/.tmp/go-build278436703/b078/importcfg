@@ -1,0 +1,5 @@
+# import config
+packagefile crypto=D:\KIS\services\identity-access\.tmp\go-build278436703\b079\_pkg_.a
+packagefile crypto/cipher=D:\KIS\services\identity-access\.tmp\go-build278436703\b080\_pkg_.a
+packagefile crypto/internal/boring/sig=D:\KIS\services\identity-access\.tmp\go-build278436703\b102\_pkg_.a
+packagefile hash=D:\KIS\services\identity-access\.tmp\go-build278436703\b074\_pkg_.a

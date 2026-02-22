@@ -1,0 +1,5 @@
+# import config
+packagefile crypto=D:\KIS\services\service-billing\.tmp\go-build2697063410\b077\_pkg_.a
+packagefile crypto/internal/boring=D:\KIS\services\service-billing\.tmp\go-build2697063410\b076\_pkg_.a
+packagefile crypto/internal/fips140/sha256=D:\KIS\services\service-billing\.tmp\go-build2697063410\b085\_pkg_.a
+packagefile hash=D:\KIS\services\service-billing\.tmp\go-build2697063410\b072\_pkg_.a

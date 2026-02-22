@@ -1,0 +1,9 @@
+# import config
+packagefile bufio=D:\KIS\.tmpgo\go-build567005382\b072\_pkg_.a
+packagefile compress/flate=D:\KIS\.tmpgo\go-build567005382\b116\_pkg_.a
+packagefile encoding/binary=D:\KIS\.tmpgo\go-build567005382\b101\_pkg_.a
+packagefile errors=D:\KIS\.tmpgo\go-build567005382\b004\_pkg_.a
+packagefile fmt=D:\KIS\.tmpgo\go-build567005382\b063\_pkg_.a
+packagefile hash/crc32=D:\KIS\.tmpgo\go-build567005382\b117\_pkg_.a
+packagefile io=D:\KIS\.tmpgo\go-build567005382\b032\_pkg_.a
+packagefile time=D:\KIS\.tmpgo\go-build567005382\b042\_pkg_.a

@@ -1,0 +1,7 @@
+# import config
+packagefile errors=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b003\_pkg_.a
+packagefile hash=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b072\_pkg_.a
+packagefile internal/byteorder=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b012\_pkg_.a
+packagefile internal/cpu=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b011\_pkg_.a
+packagefile sync=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b029\_pkg_.a
+packagefile sync/atomic=D:\KIS\services\service-diagnostics\.tmp\go-build705495959\b031\_pkg_.a

@@ -1,0 +1,7 @@
+# import config
+packagefile bytes=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b062\_pkg_.a
+packagefile crypto/internal/fips140=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b080\_pkg_.a
+packagefile crypto/internal/fips140/check=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b083\_pkg_.a
+packagefile crypto/internal/fips140/hmac=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b084\_pkg_.a
+packagefile crypto/internal/fips140/sha256=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b085\_pkg_.a
+packagefile errors=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b003\_pkg_.a

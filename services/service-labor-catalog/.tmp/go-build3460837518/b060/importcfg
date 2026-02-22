@@ -1,0 +1,7 @@
+# import config
+packagefile encoding/json=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b061\_pkg_.a
+packagefile fmt=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b042\_pkg_.a
+packagefile net/http=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b066\_pkg_.a
+packagefile strings=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b065\_pkg_.a
+packagefile sync=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b029\_pkg_.a
+packagefile time=D:\KIS\services\service-labor-catalog\.tmp\go-build3460837518\b049\_pkg_.a

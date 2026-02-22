@@ -1,0 +1,8 @@
+# import config
+packagefile internal/abi=D:\KIS\.tmpgo\go-build567005382\b006\_pkg_.a
+packagefile internal/asan=D:\KIS\.tmpgo\go-build567005382\b023\_pkg_.a
+packagefile internal/goarch=D:\KIS\.tmpgo\go-build567005382\b007\_pkg_.a
+packagefile internal/msan=D:\KIS\.tmpgo\go-build567005382\b024\_pkg_.a
+packagefile internal/race=D:\KIS\.tmpgo\go-build567005382\b025\_pkg_.a
+packagefile internal/runtime/math=D:\KIS\.tmpgo\go-build567005382\b026\_pkg_.a
+packagefile internal/runtime/sys=D:\KIS\.tmpgo\go-build567005382\b027\_pkg_.a

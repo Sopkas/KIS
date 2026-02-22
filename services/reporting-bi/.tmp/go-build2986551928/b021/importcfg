@@ -1,0 +1,8 @@
+# import config
+packagefile internal/abi=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b005\_pkg_.a
+packagefile internal/asan=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b022\_pkg_.a
+packagefile internal/goarch=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b006\_pkg_.a
+packagefile internal/msan=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b023\_pkg_.a
+packagefile internal/race=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b024\_pkg_.a
+packagefile internal/runtime/math=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b025\_pkg_.a
+packagefile internal/runtime/sys=D:\KIS\services\reporting-bi\.tmp\go-build2986551928\b026\_pkg_.a

@@ -1,0 +1,11 @@
+# import config
+packagefile bufio=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b067\_pkg_.a
+packagefile bytes=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b062\_pkg_.a
+packagefile errors=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b003\_pkg_.a
+packagefile fmt=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b042\_pkg_.a
+packagefile io=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b028\_pkg_.a
+packagefile math=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b032\_pkg_.a
+packagefile net=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b149\_pkg_.a
+packagefile strconv=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b037\_pkg_.a
+packagefile strings=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b065\_pkg_.a
+packagefile sync=D:\KIS\services\crm-contacts\.tmp\go-build1533455722\b029\_pkg_.a
